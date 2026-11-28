@@ -10,15 +10,6 @@
    "expires": "2027-01-07"
   },
   {
-   "label": "El Señor de los Anillos",
-   "program": "Entradas.com",
-   "aliases": [
-    "The Lord of the Rings in Concert"
-   ],
-   "host": "awin1.com/cread.php?awinmid=24761&awinaffid=2958081&ued=https%3A%2F%2Fwww.entradas.com%2Fevent%2Fel-senor-de-los-anillos-en-concierto-malaga-fycma-palacio-de-ferias-y-congresos-de-malaga-22324777%2F",
-   "expires": "2026-11-28"
-  },
-  {
    "label": "Jay Wheeler",
    "program": "Ticketmaster",
    "aliases": [],

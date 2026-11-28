@@ -46,18 +46,18 @@
     <div class="head">
       <img src="/assets/malaga-live-logo.png" alt="Málaga Live">
       <div>
-        <div class="ttl">List your event</div>
-        <div class="sub">Add your music event to the Málaga Live daily calendar.</div>
+        <div class="ttl" data-k="title">List your event</div>
+        <div class="sub" data-k="sub">Add your music event to the Málaga Live daily calendar.</div>
       </div>
-      <div class="price"><b>€9.99</b><span>per event</span></div>
+      <div class="price"><b>€9.99</b><span data-k="per">per event</span></div>
     </div>
 
     <form id="ev" autocomplete="off">
-      <div class="f wide"><label for="act">Event / act name</label><input id="act" maxlength="160" required></div>
-      <div class="f"><label for="venue">Venue</label><input id="venue" maxlength="120" required></div>
-      <div class="f"><label for="town">Town</label>
+      <div class="f wide"><label for="act" data-k="l_act">Event / act name</label><input id="act" maxlength="160" required></div>
+      <div class="f"><label for="venue" data-k="l_venue">Venue</label><input id="venue" maxlength="120" required></div>
+      <div class="f"><label for="town" data-k="l_town">Town</label>
         <select id="town" required>
-          <option value="" selected disabled>Select town…</option>
+          <option value="" selected disabled data-k="o_town">Select town…</option>
           <option>Málaga city</option><option>Torremolinos</option><option>Benalmádena</option>
           <option>Fuengirola</option><option>Mijas</option><option>Marbella</option><option>Estepona</option>
           <option>Rincón de la Victoria</option><option>Vélez-Málaga / Torre del Mar</option>
@@ -65,30 +65,30 @@
           <option>Ronda</option><option>Antequera</option><option>Other</option>
         </select>
       </div>
-      <div class="f"><label for="date">Date</label><input id="date" type="date" required></div>
-      <div class="f"><label for="time">Start time</label><input id="time" type="time" required></div>
-      <div class="f"><label for="genre">Genre</label>
+      <div class="f"><label for="date" data-k="l_date">Date</label><input id="date" type="date" required></div>
+      <div class="f"><label for="time" data-k="l_time">Start time</label><input id="time" type="time" required></div>
+      <div class="f"><label for="genre" data-k="l_genre">Genre</label>
         <select id="genre" required>
-          <option value="" selected disabled>Select genre…</option>
+          <option value="" selected disabled data-k="o_genre">Select genre…</option>
           <option>Flamenco</option><option>Rock</option><option>Pop</option><option>Jazz &amp; Soul</option>
           <option>Blues</option><option>Indie</option><option>Electronic</option><option>Hip-hop</option>
           <option>Classical</option><option>Tribute</option><option>Singer-songwriter</option>
           <option>Folk</option><option>World</option><option>Other</option>
         </select>
       </div>
-      <div class="f"><label for="price">Price (from)</label><input id="price" maxlength="40" placeholder="€12" required></div>
-      <div class="f wide"><label for="ticket">Ticket / info link</label><input id="ticket" type="url" placeholder="https://…" required></div>
-      <div class="f"><label for="name">Your name</label><input id="name" maxlength="80" required></div>
-      <div class="f"><label for="email">Your email (receipt)</label><input id="email" type="email" required></div>
+      <div class="f"><label for="price" data-k="l_price">Price (from)</label><input id="price" maxlength="40" placeholder="€12" required></div>
+      <div class="f wide"><label for="ticket" data-k="l_ticket">Ticket / info link</label><input id="ticket" type="url" placeholder="https://…" required></div>
+      <div class="f"><label for="name" data-k="l_name">Your name</label><input id="name" maxlength="80" required></div>
+      <div class="f"><label for="email" data-k="l_email">Your email (receipt)</label><input id="email" type="email" required></div>
 
-      <p class="note">Each event is reviewed before it appears on the calendar, and listed only after payment clears. One payment of €9.99 lists one event, and the listing is removed automatically after the event date. <b>The €9.99 listing fee is non-refundable.</b></p>
-      <label class="confirm"><input type="checkbox" id="confirm"><span>I have reviewed every field above and confirm all the information is accurate. I understand the €9.99 listing fee is non-refundable.</span></label>
+      <p class="note" data-k="note" data-html="1">Each event is reviewed before it appears on the calendar, and listed only after payment clears. One payment of €9.99 lists one event, and the listing is removed automatically after the event date. <b>The €9.99 listing fee is non-refundable.</b></p>
+      <label class="confirm"><input type="checkbox" id="confirm"><span data-k="confirm">I have reviewed every field above and confirm all the information is accurate. I understand the €9.99 listing fee is non-refundable.</span></label>
       <div class="cfrow"><div class="cf-turnstile" data-sitekey="0x4AAAAAADp1Y1TESrBWaogl" data-theme="light"></div></div>
       <div class="msg" id="msg"></div>
       <div class="foot">
-        <button id="go" type="submit" disabled>Continue to secure payment →</button>
-        <span class="secure">🔒 Secure checkout by <b>Stripe</b> · €9.99 per event · non-refundable</span>
-        <a class="back" href="/">← Back to Málaga Live</a>
+        <button id="go" type="submit" disabled data-k="btn">Continue to secure payment →</button>
+        <span class="secure" data-k="secure" data-html="1">🔒 Secure checkout by <b>Stripe</b> · €9.99 per event · non-refundable</span>
+        <a class="back" href="/" data-k="back">← Back to Málaga Live</a>
       </div>
     </form>
   </main>
@@ -96,36 +96,52 @@
 <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 <script>
 (function(){
-  var f=document.getElementById('ev'), go=document.getElementById('go'), msg=document.getElementById('msg'),
-      confirm=document.getElementById('confirm');
+  var T={
+    en:{title:"List your event",sub:"Add your music event to the Málaga Live daily calendar.",per:"per event",l_act:"Event / act name",l_venue:"Venue",l_town:"Town",l_date:"Date",l_time:"Start time",l_genre:"Genre",l_price:"Price (from)",l_ticket:"Ticket / info link",l_name:"Your name",l_email:"Your email (receipt)",o_town:"Select town…",o_genre:"Select genre…",note:"Each event is reviewed before it appears on the calendar, and listed only after payment clears. One payment of €9.99 lists one event, and the listing is removed automatically after the event date. <b>The €9.99 listing fee is non-refundable.</b>",confirm:"I have reviewed every field above and confirm all the information is accurate. I understand the €9.99 listing fee is non-refundable.",btn:"Continue to secure payment →",secure:"🔒 Secure checkout by <b>Stripe</b> · €9.99 per event · non-refundable",back:"← Back to Málaga Live",e_fields:"Please complete every required field.",e_confirm:"Please confirm the details are accurate before continuing.",e_captcha:"Please complete the security check, then try again.",e_go:"Taking you to secure payment…",e_badlink:"That ticket / info link isn’t working (the page returned an error). Please check the link and try again.",e_checkout:"Could not start checkout. Please try again.",e_net:"Network error. Please try again."},
+    es:{title:"Publica tu evento",sub:"Añade tu evento de música al calendario diario de Málaga Live.",per:"por evento",l_act:"Nombre del evento / artista",l_venue:"Sala",l_town:"Localidad",l_date:"Fecha",l_time:"Hora de inicio",l_genre:"Género",l_price:"Precio (desde)",l_ticket:"Enlace de entradas / info",l_name:"Tu nombre",l_email:"Tu correo (recibo)",o_town:"Elige localidad…",o_genre:"Elige género…",note:"Cada evento se revisa antes de aparecer en el calendario y se publica solo tras confirmarse el pago. Un pago de 9,99 € publica un evento, y el anuncio se retira automáticamente tras la fecha del evento. <b>La tarifa de 9,99 € no es reembolsable.</b>",confirm:"He revisado todos los campos y confirmo que la información es correcta. Entiendo que la tarifa de 9,99 € no es reembolsable.",btn:"Continuar al pago seguro →",secure:"🔒 Pago seguro con <b>Stripe</b> · 9,99 € por evento · no reembolsable",back:"← Volver a Málaga Live",e_fields:"Completa todos los campos obligatorios.",e_confirm:"Confirma que los datos son correctos antes de continuar.",e_captcha:"Completa la verificación de seguridad e inténtalo de nuevo.",e_go:"Te llevamos al pago seguro…",e_badlink:"Ese enlace de entradas / info no funciona (la página devolvió un error). Revísalo e inténtalo de nuevo.",e_checkout:"No se pudo iniciar el pago. Inténtalo de nuevo.",e_net:"Error de red. Inténtalo de nuevo."},
+    de:{title:"Veranstaltung eintragen",sub:"Füge dein Musik-Event zum täglichen Kalender von Málaga Live hinzu.",per:"pro Event",l_act:"Event- / Künstlername",l_venue:"Veranstaltungsort",l_town:"Ort",l_date:"Datum",l_time:"Beginn",l_genre:"Genre",l_price:"Preis (ab)",l_ticket:"Ticket- / Info-Link",l_name:"Dein Name",l_email:"Deine E-Mail (Beleg)",o_town:"Ort wählen…",o_genre:"Genre wählen…",note:"Jedes Event wird geprüft, bevor es im Kalender erscheint, und erst nach Zahlungseingang veröffentlicht. Eine Zahlung von 9,99 € listet ein Event, und der Eintrag wird nach dem Veranstaltungsdatum automatisch entfernt. <b>Die Gebühr von 9,99 € ist nicht erstattungsfähig.</b>",confirm:"Ich habe alle Felder geprüft und bestätige, dass die Angaben korrekt sind. Mir ist bewusst, dass die Gebühr von 9,99 € nicht erstattungsfähig ist.",btn:"Weiter zur sicheren Zahlung →",secure:"🔒 Sichere Zahlung über <b>Stripe</b> · 9,99 € pro Event · nicht erstattungsfähig",back:"← Zurück zu Málaga Live",e_fields:"Bitte fülle alle Pflichtfelder aus.",e_confirm:"Bitte bestätige, dass die Angaben korrekt sind.",e_captcha:"Bitte schließe die Sicherheitsprüfung ab und versuche es erneut.",e_go:"Weiter zur sicheren Zahlung…",e_badlink:"Dieser Ticket- / Info-Link funktioniert nicht (die Seite gab einen Fehler zurück). Bitte prüfe ihn und versuche es erneut.",e_checkout:"Zahlung konnte nicht gestartet werden. Bitte versuche es erneut.",e_net:"Netzwerkfehler. Bitte versuche es erneut."},
+    fr:{title:"Publier votre événement",sub:"Ajoutez votre événement musical au calendrier quotidien de Málaga Live.",per:"par événement",l_act:"Nom de l’événement / artiste",l_venue:"Salle",l_town:"Ville",l_date:"Date",l_time:"Heure de début",l_genre:"Genre",l_price:"Prix (à partir de)",l_ticket:"Lien billets / info",l_name:"Votre nom",l_email:"Votre e-mail (reçu)",o_town:"Choisir une ville…",o_genre:"Choisir un genre…",note:"Chaque événement est vérifié avant d’apparaître au calendrier et n’est publié qu’après le paiement. Un paiement de 9,99 € publie un événement, et l’annonce est retirée automatiquement après la date de l’événement. <b>Les frais de 9,99 € ne sont pas remboursables.</b>",confirm:"J’ai vérifié tous les champs et confirme que les informations sont exactes. Je comprends que les frais de 9,99 € ne sont pas remboursables.",btn:"Continuer vers le paiement sécurisé →",secure:"🔒 Paiement sécurisé par <b>Stripe</b> · 9,99 € par événement · non remboursable",back:"← Retour à Málaga Live",e_fields:"Veuillez remplir tous les champs obligatoires.",e_confirm:"Veuillez confirmer que les informations sont exactes avant de continuer.",e_captcha:"Veuillez compléter la vérification de sécurité, puis réessayer.",e_go:"Redirection vers le paiement sécurisé…",e_badlink:"Ce lien billets / info ne fonctionne pas (la page a renvoyé une erreur). Vérifiez-le et réessayez.",e_checkout:"Impossible de démarrer le paiement. Veuillez réessayer.",e_net:"Erreur réseau. Veuillez réessayer."},
+    sv:{title:"Lägg upp ditt evenemang",sub:"Lägg till ditt musikevenemang i Málaga Lives dagliga kalender.",per:"per evenemang",l_act:"Evenemangs- / artistnamn",l_venue:"Scen",l_town:"Ort",l_date:"Datum",l_time:"Starttid",l_genre:"Genre",l_price:"Pris (från)",l_ticket:"Biljett- / infolänk",l_name:"Ditt namn",l_email:"Din e-post (kvitto)",o_town:"Välj ort…",o_genre:"Välj genre…",note:"Varje evenemang granskas innan det visas i kalendern och publiceras först när betalningen är klar. En betalning på 9,99 € listar ett evenemang, och annonsen tas bort automatiskt efter evenemangsdatumet. <b>Avgiften på 9,99 € återbetalas inte.</b>",confirm:"Jag har granskat alla fält och bekräftar att uppgifterna stämmer. Jag förstår att avgiften på 9,99 € inte återbetalas.",btn:"Fortsätt till säker betalning →",secure:"🔒 Säker betalning via <b>Stripe</b> · 9,99 € per evenemang · återbetalas inte",back:"← Tillbaka till Málaga Live",e_fields:"Fyll i alla obligatoriska fält.",e_confirm:"Bekräfta att uppgifterna stämmer innan du fortsätter.",e_captcha:"Slutför säkerhetskontrollen och försök igen.",e_go:"Tar dig till säker betalning…",e_badlink:"Den där biljett- / infolänken fungerar inte (sidan gav ett fel). Kontrollera länken och försök igen.",e_checkout:"Det gick inte att starta betalningen. Försök igen.",e_net:"Nätverksfel. Försök igen."},
+    no:{title:"Legg til arrangementet ditt",sub:"Legg arrangementet ditt til i Málaga Lives daglige kalender.",per:"per arrangement",l_act:"Arrangements- / artistnavn",l_venue:"Scene",l_town:"Sted",l_date:"Dato",l_time:"Starttid",l_genre:"Sjanger",l_price:"Pris (fra)",l_ticket:"Billett- / infolenke",l_name:"Navnet ditt",l_email:"E-posten din (kvittering)",o_town:"Velg sted…",o_genre:"Velg sjanger…",note:"Hvert arrangement gjennomgås før det vises i kalenderen, og publiseres først når betalingen er fullført. Én betaling på 9,99 € gir én oppføring, og annonsen fjernes automatisk etter arrangementsdatoen. <b>Avgiften på 9,99 € refunderes ikke.</b>",confirm:"Jeg har gjennomgått alle feltene og bekrefter at opplysningene stemmer. Jeg forstår at avgiften på 9,99 € ikke refunderes.",btn:"Fortsett til sikker betaling →",secure:"🔒 Sikker betaling med <b>Stripe</b> · 9,99 € per arrangement · refunderes ikke",back:"← Tilbake til Málaga Live",e_fields:"Fyll ut alle obligatoriske felt.",e_confirm:"Bekreft at opplysningene stemmer før du fortsetter.",e_captcha:"Fullfør sikkerhetssjekken og prøv igjen.",e_go:"Tar deg til sikker betaling…",e_badlink:"Denne billett- / infolenken virker ikke (siden ga en feil). Sjekk lenken og prøv igjen.",e_checkout:"Kunne ikke starte betalingen. Prøv igjen.",e_net:"Nettverksfeil. Prøv igjen."},
+    da:{title:"Tilføj dit arrangement",sub:"Tilføj dit musikarrangement til Málaga Lives daglige kalender.",per:"pr. arrangement",l_act:"Arrangement- / kunstnernavn",l_venue:"Spillested",l_town:"By",l_date:"Dato",l_time:"Starttidspunkt",l_genre:"Genre",l_price:"Pris (fra)",l_ticket:"Billet- / infolink",l_name:"Dit navn",l_email:"Din e-mail (kvittering)",o_town:"Vælg by…",o_genre:"Vælg genre…",note:"Hvert arrangement gennemgås, før det vises i kalenderen, og offentliggøres først, når betalingen er gennemført. Én betaling på 9,99 € viser ét arrangement, og annoncen fjernes automatisk efter arrangementsdatoen. <b>Gebyret på 9,99 € refunderes ikke.</b>",confirm:"Jeg har gennemgået alle felter og bekræfter, at oplysningerne er korrekte. Jeg forstår, at gebyret på 9,99 € ikke refunderes.",btn:"Fortsæt til sikker betaling →",secure:"🔒 Sikker betaling via <b>Stripe</b> · 9,99 € pr. arrangement · refunderes ikke",back:"← Tilbage til Málaga Live",e_fields:"Udfyld alle obligatoriske felter.",e_confirm:"Bekræft, at oplysningerne er korrekte, før du fortsætter.",e_captcha:"Gennemfør sikkerhedstjekket, og prøv igen.",e_go:"Fører dig til sikker betaling…",e_badlink:"Dette billet- / infolink virker ikke (siden returnerede en fejl). Tjek linket, og prøv igen.",e_checkout:"Betalingen kunne ikke startes. Prøv igen.",e_net:"Netværksfejl. Prøv igen."},
+    fi:{title:"Lisää tapahtumasi",sub:"Lisää musiikkitapahtumasi Málaga Liven päivittäiseen kalenteriin.",per:"/ tapahtuma",l_act:"Tapahtuman / artistin nimi",l_venue:"Paikka",l_town:"Kaupunki",l_date:"Päivä",l_time:"Alkamisaika",l_genre:"Genre",l_price:"Hinta (alkaen)",l_ticket:"Lippu- / infolinkki",l_name:"Nimesi",l_email:"Sähköpostisi (kuitti)",o_town:"Valitse kaupunki…",o_genre:"Valitse genre…",note:"Jokainen tapahtuma tarkistetaan ennen kuin se näkyy kalenterissa, ja julkaistaan vasta maksun jälkeen. Yksi 9,99 €:n maksu lisää yhden tapahtuman, ja ilmoitus poistetaan automaattisesti tapahtumapäivän jälkeen. <b>9,99 €:n maksua ei palauteta.</b>",confirm:"Olen tarkistanut kaikki kentät ja vahvistan, että tiedot ovat oikein. Ymmärrän, että 9,99 €:n maksua ei palauteta.",btn:"Jatka turvalliseen maksuun →",secure:"🔒 Turvallinen maksu <b>Stripella</b> · 9,99 € / tapahtuma · ei palautusta",back:"← Takaisin Málaga Liveen",e_fields:"Täytä kaikki pakolliset kentät.",e_confirm:"Vahvista, että tiedot ovat oikein, ennen kuin jatkat.",e_captcha:"Suorita turvatarkistus ja yritä uudelleen.",e_go:"Siirrytään turvalliseen maksuun…",e_badlink:"Tämä lippu- / infolinkki ei toimi (sivu palautti virheen). Tarkista linkki ja yritä uudelleen.",e_checkout:"Maksua ei voitu aloittaa. Yritä uudelleen.",e_net:"Verkkovirhe. Yritä uudelleen."}
+  };
   var _l=(new URLSearchParams(location.search).get('lang')||'').toLowerCase();
   var lang=(['en','es','de','fr','sv','no','da','fi'].indexOf(_l)>=0)?_l:'en';
+  var L=T[lang]||T.en;
+  document.documentElement.lang=lang;
+  document.querySelectorAll('[data-k]').forEach(function(el){
+    var v=L[el.getAttribute('data-k')]; if(v==null) return;
+    if(el.getAttribute('data-html')) el.innerHTML=v; else el.textContent=v;
+  });
+
+  var f=document.getElementById('ev'), go=document.getElementById('go'), msg=document.getElementById('msg'),
+      confirm=document.getElementById('confirm');
   function show(t,ok){ msg.textContent=t; msg.className='msg '+(ok?'ok':'err'); }
   function v(id){ var el=document.getElementById(id); return el?(el.value||'').trim():''; }
-  // The button stays disabled until the user ticks the final-review confirmation.
   confirm.addEventListener('change',function(){ go.disabled=!confirm.checked; });
   f.addEventListener('submit',function(e){
     e.preventDefault();
-    if(!confirm.checked){ show('Please confirm the details are accurate before continuing.'); return; }
+    if(!confirm.checked){ show(L.e_confirm); return; }
     var tk=(document.querySelector('[name=cf-turnstile-response]')||{}).value||'';
-    if(!tk){ show('Please complete the security check, then try again.'); return; }
+    if(!tk){ show(L.e_captcha); return; }
     var body={
       act:v('act'), venue:v('venue'), town:v('town'), date:v('date'),
       time:v('time'), genre:v('genre'), price:v('price'), free:false,
       ticket_url:v('ticket'), name:v('name'), email:v('email'), lang:lang, turnstile:tk
     };
     if(!body.act||!body.venue||!body.town||!body.date||!body.time||!body.genre||!body.price||!body.ticket_url||!body.name||!body.email){
-      show('Please complete every required field.'); return; }
-    go.disabled=true; show('Taking you to secure payment…',true);
+      show(L.e_fields); return; }
+    go.disabled=true; show(L.e_go,true);
     fetch('/.netlify/functions/event-listing',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)})
       .then(function(r){return r.json();})
       .then(function(j){
         if(j&&j.url){ location.href=j.url; return; }
         go.disabled=false;
-        if(j&&j.error==='badlink'){ show('That ticket / info link isn’t working (the page returned an error). Please check the link and try again.'); }
-        else { show(j&&j.error?('Could not start checkout: '+j.error):'Could not start checkout. Please try again.'); }
+        if(j&&j.error==='badlink'){ show(L.e_badlink); }
+        else { show(j&&j.error?(L.e_checkout+' ('+j.error+')'):L.e_checkout); }
       })
-      .catch(function(){ go.disabled=false; show('Network error. Please try again.'); });
+      .catch(function(){ go.disabled=false; show(L.e_net); });
   });
 })();
 </script>
