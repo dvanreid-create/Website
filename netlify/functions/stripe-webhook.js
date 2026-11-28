@@ -163,6 +163,26 @@ exports.handler = async (event) => {
   }
 
   // =========================================================================
+  // D) EVENT LISTING — "List my event" one-time €9.99. Flip Paid=TRUE on the
+  //    Event Listings row. Status stays "Pending review" — Sofia approves/declines
+  //    manually, and merge_paid_events.py only injects Approved + Paid rows.
+  // =========================================================================
+  if (evt.type === "checkout.session.completed" &&
+      (((evt.data.object || {}).metadata || {}).flow === "event_listing")) {
+    const s = evt.data.object || {};
+    const recId = (s.metadata && s.metadata.airtable_id) || s.client_reference_id;
+    if (!recId) { console.warn("event: no airtable_id on session", s.id); return { statusCode: 200, body: "ok (no rec)" }; }
+    const EV_TABLE = process.env.PAID_EVENTS_TABLE || "Event Listings";
+    const r = await AT(encodeURIComponent(EV_TABLE) + "/" + recId, {
+      method: "PATCH",
+      headers: { Authorization: "Bearer " + token, "Content-Type": "application/json" },
+      body: JSON.stringify({ fields: { "Paid": true }, typecast: true })
+    });
+    if (!r.ok) { console.error("event-listing patch failed", r.status, await r.text()); return { statusCode: 502, body: "airtable" }; }
+    return { statusCode: 200, body: "event paid" };
+  }
+
+  // =========================================================================
   // A) MLE SCORE — one-time payment (unchanged)
   // =========================================================================
   if (evt.type === "checkout.session.completed") {
