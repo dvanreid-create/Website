@@ -183,6 +183,26 @@ exports.handler = async (event) => {
   }
 
   // =========================================================================
+  // D2) MLTV VIDEO LISTING — one-time €19.99, flips "Paid" = TRUE on the Video Listings row.
+  //     Still "Pending review" until Sofia approves; merge_paid_videos.py only injects
+  //     Approved + Paid rows within their 7-day window.
+  // =========================================================================
+  if (evt.type === "checkout.session.completed" &&
+      (((evt.data.object || {}).metadata || {}).flow === "video_listing")) {
+    const s = evt.data.object || {};
+    const recId = (s.metadata && s.metadata.airtable_id) || s.client_reference_id;
+    if (!recId) { console.warn("video: no airtable_id on session", s.id); return { statusCode: 200, body: "ok (no rec)" }; }
+    const VID_TABLE = process.env.VIDEO_LISTINGS_TABLE || "Video Listings";
+    const r = await AT(encodeURIComponent(VID_TABLE) + "/" + recId, {
+      method: "PATCH",
+      headers: { Authorization: "Bearer " + token, "Content-Type": "application/json" },
+      body: JSON.stringify({ fields: { "Paid": true }, typecast: true })
+    });
+    if (!r.ok) { console.error("video-listing patch failed", r.status, await r.text()); return { statusCode: 502, body: "airtable" }; }
+    return { statusCode: 200, body: "video paid" };
+  }
+
+  // =========================================================================
   // A) MLE SCORE — one-time payment (unchanged)
   // =========================================================================
   if (evt.type === "checkout.session.completed") {
