@@ -35,6 +35,15 @@ AT_TOKEN = (os.environ.get("AIRTABLE_TOKEN") or "").strip()
 AT_BASE  = (os.environ.get("PAID_EVENTS_BASE") or "appRFxS65uKsCxc03").strip()  # ML CRM base
 AT_TABLE = (os.environ.get("PAID_EVENTS_TABLE") or "Event Listings").strip()
 
+# Auto-drop: a listing shows up to and including its event date, then falls off.
+# Events whose date is before TODAY (Málaga local time) are never injected, so the
+# next nightly rebuild silently removes a listing the day after the event.
+try:
+    from zoneinfo import ZoneInfo
+    TODAY = datetime.datetime.now(ZoneInfo("Europe/Madrid")).date()
+except Exception:
+    TODAY = datetime.date.today()
+
 
 def log(*a): sys.stderr.write("[paid-events] " + " ".join(str(x) for x in a) + "\n")
 
@@ -43,7 +52,8 @@ def _norm(e):
     """Validate + normalise one submission to the calendar's field names. Returns dict or None."""
     try:
         date = str(e.get("date") or "").strip()[:10]
-        datetime.date.fromisoformat(date)                       # hard date validation
+        if datetime.date.fromisoformat(date) < TODAY:           # auto-drop past events
+            return None
     except Exception:
         return None
     act   = str(e.get("act") or "").strip()

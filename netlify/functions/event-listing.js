@@ -41,15 +41,15 @@ exports.handler = async (event) => {
   const date   = t(d.date).slice(0, 10);
   const time   = t(d.time).slice(0, 12);
   const genre  = t(d.genre).slice(0, 60);
-  const free   = !!d.free;
-  const price  = free ? "" : t(d.price).slice(0, 40);
+  const free   = false;                       // free events are not accepted — paid listings only
+  const price  = t(d.price).slice(0, 40);
   const ticket = t(d.ticket_url || d.ticket).slice(0, 500);
   const name   = t(d.name).slice(0, 80);
   const email  = t(d.email);
   const lang   = LANGS.indexOf(t(d.lang).toLowerCase()) >= 0 ? t(d.lang).toLowerCase() : "en";
 
   // ---- validation (mirrors the form's required set) ----
-  if (!act || !venue || !town || !date || !time || !genre || !ticket || !name || !email)
+  if (!act || !venue || !town || !date || !time || !genre || !price || !ticket || !name || !email)
     return json(400, { error: "missing required fields" });
   if (!/^\d{4}-\d{2}-\d{2}$/.test(date) || isNaN(Date.parse(date))) return json(400, { error: "bad date" });
   if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return json(400, { error: "bad email" });
