@@ -69,11 +69,35 @@ exports.handler = async (event) => {
     if (!okTs) return json(400, { error: "captcha" });
   }
 
+  // ---- ticket-link reachability check ----
+  // GET the link (browser UA, 8s timeout). A clearly-dead link (404/410) is REJECTED before
+  // any row or payment, so the venue fixes it first. A site that blocks bots (401/403/429) or a
+  // network/timeout error is NOT blocked — it is recorded as "could not verify" for Sofia to judge.
+  let linkStatus = "unchecked";
+  try {
+    const ac = new AbortController();
+    const timer = setTimeout(() => ac.abort(), 8000);
+    let resp;
+    try {
+      resp = await fetch(ticket, {
+        method: "GET", redirect: "follow", signal: ac.signal,
+        headers: { "User-Agent": "Mozilla/5.0 (compatible; MalagaLiveBot/1.0; +https://malagalivepulse.com)" }
+      });
+    } finally { clearTimeout(timer); }
+    const code = resp.status;
+    if (code === 404 || code === 410) return json(400, { error: "badlink", status: code });
+    if (code >= 200 && code < 400)            linkStatus = "OK (" + code + ")";
+    else if (code === 401 || code === 403 || code === 429) linkStatus = "could not verify — site blocked the check (" + code + ")";
+    else                                       linkStatus = "could not verify — HTTP " + code;
+  } catch (e) {
+    linkStatus = "could not verify — " + (e && e.name === "AbortError" ? "timeout" : "unreachable");
+  }
+
   // ---- 1) create the Pending-review row ----
   let recordId;
   const fields = {
     "Act": act, "Venue": venue, "Town": town, "Date": date, "Time": time, "Genre": genre,
-    "Price": price || undefined, "Free": free, "Ticket link": ticket,
+    "Price": price || undefined, "Free": free, "Ticket link": ticket, "Link check": linkStatus,
     "Contact name": name, "Contact email": email,
     "Status": "Pending review", "Paid": false, "Language": lang, "Fee": CENTS / 100
   };

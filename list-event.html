@@ -119,7 +119,12 @@
     go.disabled=true; show('Taking you to secure payment…',true);
     fetch('/.netlify/functions/event-listing',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)})
       .then(function(r){return r.json();})
-      .then(function(j){ if(j&&j.url){ location.href=j.url; } else { go.disabled=false; show(j&&j.error?('Could not start checkout: '+j.error):'Could not start checkout. Please try again.'); } })
+      .then(function(j){
+        if(j&&j.url){ location.href=j.url; return; }
+        go.disabled=false;
+        if(j&&j.error==='badlink'){ show('That ticket / info link isn’t working (the page returned an error). Please check the link and try again.'); }
+        else { show(j&&j.error?('Could not start checkout: '+j.error):'Could not start checkout. Please try again.'); }
+      })
       .catch(function(){ go.disabled=false; show('Network error. Please try again.'); });
   });
 })();
