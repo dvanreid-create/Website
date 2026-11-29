@@ -19,7 +19,24 @@ import os, sys, re, json, datetime, urllib.parse, urllib.request
 HERE    = os.path.dirname(os.path.abspath(__file__))
 TV_JSON = os.path.join(HERE, "tv.json")
 
-AT_TOKEN = (os.environ.get("AIRTABLE_TOKEN") or "").strip()
+def _airtable_token():
+    """Env first; else the box secret file (cron jobs don't get AIRTABLE_TOKEN in their env — the
+    mailers read it from this same file). Lets the merge work on the cron path, not just the push path."""
+    t = (os.environ.get("AIRTABLE_TOKEN") or "").strip()
+    if t:
+        return t
+    root = os.environ.get("ML_ROOT") or os.path.dirname(HERE)
+    sec = os.environ.get("ML_SECRET") or os.path.join(root, "Metricool-API-token_SECRET_keep-private.txt")
+    try:
+        for ln in open(sec, encoding="utf-8"):
+            ln = ln.strip()
+            if ln.startswith("AIRTABLE_TOKEN="):
+                return ln.split("=", 1)[1].strip()
+    except Exception:
+        pass
+    return ""
+
+AT_TOKEN = _airtable_token()
 AT_BASE  = (os.environ.get("VIDEO_LISTINGS_BASE") or "appRFxS65uKsCxc03").strip()
 AT_TABLE = (os.environ.get("VIDEO_LISTINGS_TABLE") or "Video Listings").strip()
 
