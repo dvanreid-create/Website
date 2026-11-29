@@ -163,9 +163,11 @@ exports.handler = async (event) => {
   }
 
   // =========================================================================
-  // D) EVENT LISTING — "List my event" one-time €9.99. Flip Paid=TRUE on the
-  //    Event Listings row. Status stays "Pending review" — Sofia approves/declines
-  //    manually, and merge_paid_events.py only injects Approved + Paid rows.
+  // D) EVENT LISTING — "List my event" one-time €9.99. AUTHORIZE-ONLY flow (DLR 2026-11-28):
+  //    the card is only AUTHORIZED at checkout, not charged. So here we DO NOT set Paid — we just
+  //    record the PaymentIntent id and mark "Capture state = authorized". The money is captured ONLY
+  //    when Sofia marks the row Approved (listing-sweep.js captures -> sets Paid=TRUE), or voided if
+  //    Declined. merge_paid_events.py still injects only Approved + Paid (now = actually-captured) rows.
   // =========================================================================
   if (evt.type === "checkout.session.completed" &&
       (((evt.data.object || {}).metadata || {}).flow === "event_listing")) {
@@ -173,19 +175,20 @@ exports.handler = async (event) => {
     const recId = (s.metadata && s.metadata.airtable_id) || s.client_reference_id;
     if (!recId) { console.warn("event: no airtable_id on session", s.id); return { statusCode: 200, body: "ok (no rec)" }; }
     const EV_TABLE = process.env.PAID_EVENTS_TABLE || "Event Listings";
+    const pi = typeof s.payment_intent === "string" ? s.payment_intent : ((s.payment_intent || {}).id || "");
     const r = await AT(encodeURIComponent(EV_TABLE) + "/" + recId, {
       method: "PATCH",
       headers: { Authorization: "Bearer " + token, "Content-Type": "application/json" },
-      body: JSON.stringify({ fields: { "Paid": true }, typecast: true })
+      body: JSON.stringify({ fields: { "Stripe PI": pi, "Capture state": "authorized" }, typecast: true })
     });
     if (!r.ok) { console.error("event-listing patch failed", r.status, await r.text()); return { statusCode: 502, body: "airtable" }; }
-    return { statusCode: 200, body: "event paid" };
+    return { statusCode: 200, body: "event authorized" };
   }
 
   // =========================================================================
-  // D2) MLTV VIDEO LISTING — one-time €19.99, flips "Paid" = TRUE on the Video Listings row.
-  //     Still "Pending review" until Sofia approves; merge_paid_videos.py only injects
-  //     Approved + Paid rows within their 7-day window.
+  // D2) MLTV VIDEO LISTING — one-time €19.99. AUTHORIZE-ONLY (DLR 2026-11-28): record the PaymentIntent
+  //     + "Capture state = authorized"; do NOT set Paid. listing-sweep.js captures on Approved (sets
+  //     Paid=TRUE) / voids on Declined. merge_paid_videos.py injects only Approved + Paid (captured) rows.
   // =========================================================================
   if (evt.type === "checkout.session.completed" &&
       (((evt.data.object || {}).metadata || {}).flow === "video_listing")) {
@@ -193,13 +196,14 @@ exports.handler = async (event) => {
     const recId = (s.metadata && s.metadata.airtable_id) || s.client_reference_id;
     if (!recId) { console.warn("video: no airtable_id on session", s.id); return { statusCode: 200, body: "ok (no rec)" }; }
     const VID_TABLE = process.env.VIDEO_LISTINGS_TABLE || "Video Listings";
+    const pi = typeof s.payment_intent === "string" ? s.payment_intent : ((s.payment_intent || {}).id || "");
     const r = await AT(encodeURIComponent(VID_TABLE) + "/" + recId, {
       method: "PATCH",
       headers: { Authorization: "Bearer " + token, "Content-Type": "application/json" },
-      body: JSON.stringify({ fields: { "Paid": true }, typecast: true })
+      body: JSON.stringify({ fields: { "Stripe PI": pi, "Capture state": "authorized" }, typecast: true })
     });
     if (!r.ok) { console.error("video-listing patch failed", r.status, await r.text()); return { statusCode: 502, body: "airtable" }; }
-    return { statusCode: 200, body: "video paid" };
+    return { statusCode: 200, body: "video authorized" };
   }
 
   // =========================================================================

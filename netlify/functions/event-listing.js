@@ -115,6 +115,10 @@ exports.handler = async (event) => {
   // ---- 2) Stripe Checkout, ONE-TIME €9.99 ----
   const p = new URLSearchParams();
   p.append("mode", "payment");
+  // AUTHORIZE ONLY — do NOT charge at checkout. The card is authorized (a hold); the money is captured
+  // ONLY after Sofia marks the row "Approved" (listing-sweep.js captures) and voided if declined. This is
+  // what makes the form's promise true: "charged ONLY if approved". (DLR 2026-11-28, legal.)
+  p.append("payment_intent_data[capture_method]", "manual");
   p.append("managed_payments[enabled]", "false");
   p.append("payment_method_types[0]", "card");
   p.append("billing_address_collection", "required");
