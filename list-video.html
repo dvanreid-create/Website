@@ -53,17 +53,26 @@
   .scrolltrack{position:absolute;top:0;left:0;right:0;animation:scrollup 45s linear infinite;}
   .scrolltrack div{font-size:12px;color:var(--sea);font-weight:600;padding:2.5px 0;line-height:1.5;}
   @keyframes scrollup{from{transform:translateY(0)}to{transform:translateY(-50%)}}
+  @keyframes scrollleft{from{transform:translateX(0)}to{transform:translateX(-50%)}}
   .scroller:hover .scrolltrack{animation-play-state:paused;}
   /* Phones (DLR 2026-11-29): stack the card above the (hidden) rail, and STACK THE HEADER so the price
      stops overflowing. Measured at 390px: the non-wrapping .head flex row (wide 66px wordmark + title +
      .price with margin-left:auto) pushed .price to x450, 60px past the 390 viewport, shrinking the page. */
   @media(max-width:760px){
     .shell{display:block}
-    .rail{width:auto;margin-top:14px;}
-    .scroller{min-height:200px;max-height:240px;}
     .head{flex-direction:column;align-items:flex-start;gap:8px;}
     .head img{height:44px;padding-right:0;border-right:none;}
     .price{margin-left:0;text-align:left;}
+    /* Countries (DLR 2026-11-29): JS lifts the rail to sit right under the logo; here it becomes a
+       single HORIZONTAL ticker instead of the desktop vertical column. */
+    .rail{width:auto;margin:12px 0 2px;padding:12px 14px;}
+    .rail .reach{margin-bottom:8px;}
+    .scroller{min-height:0;max-height:none;flex:none;
+      -webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);
+      mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);}
+    .scrolltrack{position:static;display:flex;flex-wrap:nowrap;width:max-content;animation-name:scrollleft;}
+    .scrolltrack div{padding:0;line-height:1.4;}
+    .scrolltrack div::after{content:"·";margin:0 9px;color:var(--line);}
   }
 </style>
 </head>
@@ -183,6 +192,20 @@
   }
   paintReach(CC_DEFAULT);
   fetch('/assets/ml_countries.json',{cache:'no-store'}).then(function(r){return r.ok?r.json():null;}).then(function(d){ if(d&&d.count) paintReach(d); }).catch(function(){});
+
+  // Mobile only: lift the country rail to sit directly under the logo (it renders as a horizontal
+  // ticker via the <=760px CSS). On desktop it stays the right-hand vertical rail.
+  (function(){
+    var rail=document.querySelector('.rail'), head=document.querySelector('.head');
+    if(!rail||!head||!window.matchMedia) return;
+    var mq=window.matchMedia('(max-width:760px)'), moved=false, par=rail.parentNode, nxt=rail.nextSibling;
+    function apply(){
+      if(mq.matches){ if(!moved){ head.parentNode.insertBefore(rail, head.nextSibling); moved=true; } }
+      else if(moved){ par.insertBefore(rail, nxt); moved=false; }
+    }
+    apply();
+    if(mq.addEventListener) mq.addEventListener('change',apply); else if(mq.addListener) mq.addListener(apply);
+  })();
 
   var f=document.getElementById('ev'), go=document.getElementById('go'), msg=document.getElementById('msg'),
       confirm=document.getElementById('confirm');
