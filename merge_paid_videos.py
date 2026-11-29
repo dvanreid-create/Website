@@ -107,6 +107,11 @@ def main():
             continue
         seen.add(c["yt"]); paid.append(c)
 
+    # Paid videos lead the strip in ALPHABETICAL order (DLR 2026-11-28): the 6-clip pill window and the
+    # side "All videos" list both take the promoted clips in the order they sit at the front of tv.json,
+    # so sorting here is what makes the paid pills/list read A→Z. (The page JS re-sorts too, belt-and-braces.)
+    paid.sort(key=lambda c: c["act"].strip().lower())
+
     if not os.path.exists(TV_JSON):
         if not paid:
             log("no tv.json and nothing approved+paid — nothing to do")

@@ -220,6 +220,29 @@ body.mlov-lock{overflow:hidden;}
 .mltv-chip{flex:0 0 auto;min-width:118px;text-align:center;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:20px;padding:5px 12px;color:#cfe0ea;font-size:11.5px;font-weight:600;white-space:nowrap;}
 .mltv-chip.cur{background:var(--coral);color:#fff;border-color:var(--coral);}
 
+/* "All videos" scroll list beside MLTV (DLR 2026-11-28). The MLTV box is UNTOUCHED — it stays
+   flex:1 1 auto / max-width:680 as above. The list is a 250px flank (same width as the paid-ad tile),
+   added only when at least one paid video exists. With box(680)+gap(28)+list(250)=958 it fits the 960
+   row, so the box never shrinks. If the paid-AD tile is ALSO showing, the row widens to 1232 (the grid
+   cell width) with a 26px gap: 680+26+250+26+250=1232 — box still exactly 680. The wrap is the flex
+   item (short content) so align-self:stretch sizes it to the box's height; the list is absolutely
+   positioned inside and scrolls within that height. */
+.mltv-row.has-vidlist{max-width:960px;}
+.mltv-row.has-vidlist.has-ad{max-width:1232px;gap:26px;}
+.mltv-vidlist{flex:0 0 250px;align-self:stretch;position:relative;min-height:300px;}
+.mltv-vidlist .mvl{position:absolute;inset:0;background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 8px 24px rgba(20,40,60,.07);display:flex;flex-direction:column;overflow:hidden;}
+.mvl-h{margin:0;padding:11px 13px 8px;font-size:11px;letter-spacing:.5px;text-transform:uppercase;color:var(--coral);font-weight:800;border-bottom:1px solid var(--line);flex:none;}
+.mvl-roll{flex:1;min-height:0;overflow-y:auto;padding:4px 0;}
+.mvl-seg{padding:7px 12px 3px;font-size:9px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;color:#9aa6b0;}
+.mvl-row{display:flex;align-items:center;gap:8px;padding:5px 11px;cursor:pointer;border-left:3px solid transparent;}
+.mvl-row:hover{background:#f7f8f9;}
+.mvl-row.cur{background:#fff3ec;border-left-color:var(--coral);}
+.mvl-row img{width:44px;height:26px;object-fit:cover;border-radius:4px;flex:none;background:#ddd;}
+.mvl-row .nm{font-size:12px;font-weight:600;color:var(--navy);line-height:1.15;}
+.mvl-row .pz{display:inline-block;margin-top:2px;font-size:8px;font-weight:700;letter-spacing:.4px;background:var(--coral);color:#fff;padding:1px 5px;border-radius:6px;}
+@media(max-width:1000px){.mltv-row.has-vidlist,.mltv-row.has-vidlist.has-ad{max-width:680px;gap:20px;}
+  .mltv-vidlist{flex:0 0 auto;align-self:stretch;height:320px;min-height:0;}}
+
 .evbar{display:flex;align-items:baseline;gap:10px;margin:6px 0 12px;}
 .evbar .n{font-size:19px;color:var(--ink);} .evbar .w{font-size:13px;color:var(--mut);}
 .ev .info .h a{color:inherit;text-decoration:none;} .ev .info .h a:hover{text-decoration:underline;}
@@ -453,7 +476,7 @@ window.addEventListener('resize',place);window.addEventListener('scroll',place,{
         <div class="mltv-sub">Musikfans i över 100 länder — <a class="mltv-cta" href="/list-video.html?lang=sv">visa din video för dem</a></div>
         <div class="mltv-stage" id="mltvStage" data-yt="cmotVBDvg_0" role="button" tabindex="0" style="background-image:url('https://i.ytimg.com/vi/cmotVBDvg_0/mqdefault.jpg');"><div class="scrim"></div><span class="play"><i class="ti ti-player-play"></i></span></div>
         <div class="mltv-chips" id="mltvChips"><span class="mltv-chip cur" data-yt="cmotVBDvg_0" role="button" tabindex="0">Pitingo</span><span class="mltv-chip" data-yt="hjKod1N9okk" role="button" tabindex="0">Catupecu Machu</span><span class="mltv-chip" data-yt="-76svVX5Cd8" role="button" tabindex="0">Natos y Waor</span><span class="mltv-chip" data-yt="Q_gIYp078so" role="button" tabindex="0">Jay Wheeler</span><span class="mltv-chip" data-yt="aP2S5QpgwuE" role="button" tabindex="0">Revólver</span><span class="mltv-chip" data-yt="2SxbMLRnBAE" role="button" tabindex="0">Ainhoa Arteta</span></div>
-      </div><a class="flank-slot sev mltv-ad" id="mltvAd" style="display:none;"></a></div>
+      </div><aside class="mltv-vidlist" id="mltvVidList" style="display:none;" aria-label="All videos"></aside><a class="flank-slot sev mltv-ad" id="mltvAd" style="display:none;"></a></div>
 
       <div class="evbar" id="tickets" style="scroll-margin-top:130px;"><span class="n disp" id="cntlbl">163 MUSIKEVENEMANG</span><span class="w">· 29 NOV 2026–13 MAR 2027</span></div>
 
