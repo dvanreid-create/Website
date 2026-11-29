@@ -38,6 +38,7 @@
   .secure{font-size:11.5px;color:var(--muted);} .secure b{color:var(--navy);}
   .note{grid-column:1 / -1;font-size:11.5px;color:var(--muted);margin:0;}
   .tf{grid-column:1 / -1;font-size:11.5px;color:var(--sea);font-weight:700;margin:2px 0 0;}
+  .vhint{font-size:10px;color:var(--muted);margin-top:2px;}
   .msg{grid-column:1 / -1;font-size:13px;font-weight:600;min-height:16px;}
   .msg.err{color:#b4231b;} .msg.ok{color:#3b6d11;}
   a.back{font-size:12px;color:var(--sea);text-decoration:none;}
@@ -137,6 +138,11 @@
     fi:"Tarkistetaan 24 tunnin kuluessa – hyväksynnän jälkeen videosi näkyy MLTV:ssä noin 20 minuutissa ja 7 päivän ajan."
   };
   var _tf=document.getElementById('tf'); if(_tf) _tf.textContent=TF[lang]||TF.en;
+  var V5={
+    hint:{en:"Up to 5 minutes.",es:"Hasta 5 minutos.",de:"Bis zu 5 Minuten.",fr:"5 minutes maximum.",sv:"Högst 5 minuter.",no:"Høyst 5 minutter.",da:"Højst 5 minutter.",fi:"Enintään 5 minuuttia."},
+    msg:{en:"That video is longer than 5 minutes. Please submit a video of 5 minutes or less.",es:"Ese vídeo dura más de 5 minutos. Envía un vídeo de 5 minutos o menos.",de:"Dieses Video ist länger als 5 Minuten. Bitte reiche ein Video von höchstens 5 Minuten ein.",fr:"Cette vidéo dépasse 5 minutes. Veuillez soumettre une vidéo de 5 minutes maximum.",sv:"Den videon är längre än 5 minuter. Skicka en video på högst 5 minuter.",no:"Den videoen er lengre enn 5 minutter. Send inn en video på høyst 5 minutter.",da:"Den video er længere end 5 minutter. Indsend en video på højst 5 minutter.",fi:"Tämä video on yli 5 minuuttia pitkä. Lähetä enintään 5 minuutin video."}
+  };
+  var _vh=document.getElementById('vhint'); if(_vh) _vh.textContent=V5.hint[lang]||V5.hint.en;
 
   // --- "visited from N countries" statement + scrolling country roll (right rail) ---
   var R={
@@ -193,6 +199,7 @@
         if(j&&j.url){ location.href=j.url; return; }
         go.disabled=false;
         if(j&&j.error==='badlink'){ show(L.e_badlink); }
+        else if(j&&j.error==='toolong'){ show(V5.msg[lang]||V5.msg.en); }
         else { show(j&&j.error?(L.e_checkout+' ('+j.error+')'):L.e_checkout); }
       })
       .catch(function(){ go.disabled=false; show(L.e_net); });
