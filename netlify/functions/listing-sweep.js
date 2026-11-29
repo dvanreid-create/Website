@@ -73,6 +73,24 @@ async function stripePost(skey, pi, action) {
   return { ok: r.ok, status: r.status, body: j };
 }
 
+function madridToday() {
+  const p = new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Madrid", year: "numeric", month: "2-digit", day: "2-digit" }).formatToParts(new Date());
+  const g = (ty) => (p.find((x) => x.type === ty) || {}).value;
+  return g("year") + "-" + g("month") + "-" + g("day");
+}
+function addDays(ymd, n) {
+  const d = new Date(ymd + "T12:00:00Z");
+  d.setUTCDate(d.getUTCDate() + n);
+  return d.toISOString().slice(0, 10);
+}
+// On the first paid transition (go-live), start the 7-day paid run the day AFTER
+// the video goes live — the go-live day itself is free. So the run is go-live
+// through go-live+7 inclusive (1 free launch day + 7 paid days).
+function goLiveRun() {
+  const go = madridToday();
+  return { "Feature from": go, "Feature until": addDays(go, 7) };
+}
+
 exports.handler = async () => {
   const token = (process.env.AIRTABLE_TOKEN || "").trim();
   const skey = (process.env.STRIPE_SECRET_KEY || "").trim();
@@ -86,6 +104,7 @@ exports.handler = async () => {
 
     for (const rec of rows) {
       const f = rec.fields || {};
+      const wasPaid = !!f["Paid"]; // only set the paid run on the first transition to Paid
       const status = String(f["Status"] || "").trim();
       const pi = String(f["Stripe PI"] || "").trim();
       try {
@@ -101,7 +120,7 @@ exports.handler = async () => {
 
         if (pstat === "succeeded") {
           // already captured — just reconcile Airtable.
-          await atPatch(token, table, rec.id, { "Capture state": "captured", "Paid": true });
+          await atPatch(token, table, rec.id, { "Capture state": "captured", "Paid": true, ...(wasPaid ? {} : goLiveRun()) });
           summary.captured++;
           continue;
         }
@@ -115,7 +134,7 @@ exports.handler = async () => {
           if (status === "Approved") {
             const c = await stripePost(skey, pi, "capture");
             if (c.ok && c.body && c.body.status === "succeeded") {
-              await atPatch(token, table, rec.id, { "Capture state": "captured", "Paid": true });
+              await atPatch(token, table, rec.id, { "Capture state": "captured", "Paid": true, ...(wasPaid ? {} : goLiveRun()) });
               summary.captured++;
             } else {
               console.error("[sweep] capture failed", pi, c.status, c.body && c.body.error);
