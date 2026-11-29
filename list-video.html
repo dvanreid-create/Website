@@ -187,7 +187,13 @@
       tr.innerHTML='';
       names.forEach(function(c){tr.appendChild(row(c));});   // duplicate the list so the loop is seamless
       names.forEach(function(c){tr.appendChild(row(c));});
-      tr.style.animationDuration=Math.max(30,Math.round(names.length*0.5))+'s';
+      // Mobile ticker scrolls horizontally, so match the DESKTOP visual pace (~46 px/s) by basing the
+      // duration on the row's pixel width rather than the item count. (DLR 2026-11-29)
+      if(window.matchMedia && window.matchMedia('(max-width:760px)').matches){
+        tr.style.animationDuration=Math.max(30,Math.round((tr.scrollWidth/2)/46))+'s';
+      } else {
+        tr.style.animationDuration=Math.max(30,Math.round(names.length*0.5))+'s';
+      }
     }
   }
   paintReach(CC_DEFAULT);
@@ -202,6 +208,8 @@
     function apply(){
       if(mq.matches){ if(!moved){ head.parentNode.insertBefore(rail, head.nextSibling); moved=true; } }
       else if(moved){ par.insertBefore(rail, nxt); moved=false; }
+      var tr=document.getElementById('scrolltrack');
+      if(tr){ tr.style.animationDuration = mq.matches ? Math.max(30,Math.round((tr.scrollWidth/2)/46))+'s' : Math.max(30,Math.round((tr.children.length/2)*0.5))+'s'; }
     }
     apply();
     if(mq.addEventListener) mq.addEventListener('change',apply); else if(mq.addListener) mq.addListener(apply);
