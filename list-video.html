@@ -37,6 +37,7 @@
   button:hover{background:#cf551f;} button:disabled{opacity:.55;cursor:default;}
   .secure{font-size:11.5px;color:var(--muted);} .secure b{color:var(--navy);}
   .note{grid-column:1 / -1;font-size:11.5px;color:var(--muted);margin:0;}
+  .tf{grid-column:1 / -1;font-size:11.5px;color:var(--sea);font-weight:700;margin:2px 0 0;}
   .msg{grid-column:1 / -1;font-size:13px;font-weight:600;min-height:16px;}
   .msg.err{color:#b4231b;} .msg.ok{color:#3b6d11;}
   a.back{font-size:12px;color:var(--sea);text-decoration:none;}
@@ -75,6 +76,7 @@
       <div class="f wide"><label for="email" data-k="l_email">Your email (receipt)</label><input id="email" type="email" required></div>
 
       <p class="note" data-k="note" data-html="1">Your video must be a public YouTube video that allows embedding. Each submission is reviewed before it appears, and shown only after payment clears. One payment of €19.99 features one video on MLTV for seven days, after which it is removed automatically. <b>The €19.99 listing fee is non-refundable.</b></p>
+      <p class="tf" id="tf"></p>
       <label class="confirm"><input type="checkbox" id="confirm"><span data-k="confirm">I have reviewed every field above and confirm all the information is accurate, and that I have the right to feature this video. I understand the €19.99 fee is non-refundable.</span></label>
       <div class="cfrow"><div class="cf-turnstile" data-sitekey="0x4AAAAAADp1Y1TESrBWaogl" data-theme="light"></div></div>
       <div class="msg" id="msg"></div>
@@ -124,6 +126,17 @@
     fi:"Tarvitsetko apua? Lähetä meille sähköpostia: <a href='mailto:hello@malagalivepulse.com'>hello@malagalivepulse.com</a>"
   };
   var _hel=document.getElementById('help'); if(_hel) _hel.innerHTML=H[lang]||H.en;
+  var TF={
+    en:"Reviewed within 24 hours — once approved, your video appears on MLTV within about 20 minutes and runs for 7 days.",
+    es:"Revisado en 24 horas: una vez aprobado, tu vídeo aparece en MLTV en unos 20 minutos y se muestra durante 7 días.",
+    de:"Prüfung innerhalb von 24 Stunden – nach Freigabe erscheint dein Video in etwa 20 Minuten auf MLTV und läuft 7 Tage.",
+    fr:"Vérifié sous 24 heures — une fois approuvé, votre vidéo apparaît sur MLTV en 20 minutes environ et reste 7 jours.",
+    sv:"Granskas inom 24 timmar – när den godkänts visas din video på MLTV inom cirka 20 minuter och i 7 dagar.",
+    no:"Gjennomgås innen 24 timer – når den er godkjent, vises videoen på MLTV innen omtrent 20 minutter og i 7 dager.",
+    da:"Gennemgås inden for 24 timer – når den er godkendt, vises din video på MLTV inden for cirka 20 minutter og i 7 dage.",
+    fi:"Tarkistetaan 24 tunnin kuluessa – hyväksynnän jälkeen videosi näkyy MLTV:ssä noin 20 minuutissa ja 7 päivän ajan."
+  };
+  var _tf=document.getElementById('tf'); if(_tf) _tf.textContent=TF[lang]||TF.en;
 
   // --- "visited from N countries" statement + scrolling country roll (right rail) ---
   var R={
