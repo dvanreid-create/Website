@@ -99,35 +99,46 @@ def to_clip(f):
 
 def main():
     clips = [c for c in (to_clip(f) for f in from_airtable()) if c]
-    if not clips:
-        log("nothing approved+paid in window — tv.json untouched")
-        return 0
 
-    # de-dupe paid list by video id, keep first
+    # de-dupe the current approved+paid set by video id, keep first
     seen, paid = set(), []
     for c in clips:
         if c["yt"] in seen:
             continue
         seen.add(c["yt"]); paid.append(c)
 
-    try:
-        tv = json.load(open(TV_JSON, encoding="utf-8")) if os.path.exists(TV_JSON) else {}
-    except Exception as ex:
-        log("tv.json unreadable (%r) — starting fresh" % ex); tv = {}
+    if not os.path.exists(TV_JSON):
+        if not paid:
+            log("no tv.json and nothing approved+paid — nothing to do")
+            return 0
+        tv = {}
+    else:
+        try:
+            tv = json.load(open(TV_JSON, encoding="utf-8"))
+        except Exception as ex:
+            log("tv.json unreadable (%r) — leaving as-is" % ex); return 0
     if not isinstance(tv, dict):
         tv = {}
     existing = [c for c in tv.get("clips", []) if isinstance(c, dict)]
 
-    # drop any existing clip that duplicates a paid one (by id or by act name), so paid wins & leads
+    # Rebuild the clip list: STRIP every previously-injected promoted clip (so a video that was
+    # deleted / un-approved / out of window DROPS on the next build, not just on a full refresh),
+    # plus any clip that duplicates a current paid one, then PREPEND the current paid set.
     paid_ids  = {c["yt"] for c in paid}
     paid_acts = {c["act"].strip().lower() for c in paid}
     kept = [c for c in existing
-            if c.get("yt") not in paid_ids and str(c.get("act", "")).strip().lower() not in paid_acts]
+            if not c.get("promoted")
+            and c.get("yt") not in paid_ids
+            and str(c.get("act", "")).strip().lower() not in paid_acts]
 
-    tv["clips"] = paid + kept
+    new_clips = paid + kept
+    if new_clips == existing:
+        log("no change (%d promoted)" % len(paid))
+        return 0
+    tv["clips"] = new_clips
     try:
         json.dump(tv, open(TV_JSON, "w", encoding="utf-8"), ensure_ascii=False)
-        log("injected %d promoted clip(s): %s" % (len(paid), ", ".join(c["act"] for c in paid)))
+        log("promoted clips now: %s" % (", ".join(c["act"] for c in paid) or "(none)"))
     except Exception as ex:
         log("tv.json write failed (%r) — left unchanged" % ex)
     return 0
