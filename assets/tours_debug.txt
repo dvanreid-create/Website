@@ -1,7 +1,7 @@
-=== tours_debug Sun Nov 29 11:12:15 AM UTC 2026 ===
+=== tours_debug Sun Nov 29 11:29:37 AM UTC 2026 ===
 srchash=a48636513887b9a254e629a9acb2b6ef
 --- rebuild procs ---
-1844930 python /app/runtime/Tools/agent/build_tours.py --home-only --out /app/runtime/sites/barcelona/repo
+none
 --- tours_rebuild.log (tail 80) ---
 HEAD is now at 10e86e67a1 Tours rebuild 2026-11-29T11:01:35Z [vps]
 [tours] HOME_ONLY=1 -> rebuild home pages + Top 10 only (no scrape, no copy/i18n, no per-offering pages)
