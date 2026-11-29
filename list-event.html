@@ -39,6 +39,8 @@
   .msg{grid-column:1 / -1;font-size:13px;font-weight:600;min-height:16px;}
   .msg.err{color:#b4231b;} .msg.ok{color:#3b6d11;}
   a.back{font-size:12px;color:var(--sea);text-decoration:none;}
+  .help{grid-column:1 / -1;font-size:11.5px;color:var(--muted);text-align:center;margin:4px 0 0;}
+  .help a{color:var(--sea);text-decoration:none;}
 </style>
 </head>
 <body>
@@ -90,6 +92,7 @@
         <span class="secure" data-k="secure" data-html="1">🔒 Secure checkout by <b>Stripe</b> · €9.99 per event · non-refundable</span>
         <a class="back" href="/" data-k="back">← Back to Málaga Live</a>
       </div>
+      <p class="help" id="help"></p>
     </form>
   </main>
 
@@ -114,6 +117,17 @@
     var v=L[el.getAttribute('data-k')]; if(v==null) return;
     if(el.getAttribute('data-html')) el.innerHTML=v; else el.textContent=v;
   });
+  var H={
+    en:"For help, please email us at: <a href='mailto:hello@malagalivepulse.com'>hello@malagalivepulse.com</a>",
+    es:"¿Necesitas ayuda? Escríbenos a: <a href='mailto:hello@malagalivepulse.com'>hello@malagalivepulse.com</a>",
+    de:"Brauchst du Hilfe? Schreib uns an: <a href='mailto:hello@malagalivepulse.com'>hello@malagalivepulse.com</a>",
+    fr:"Besoin d’aide ? Écrivez-nous à : <a href='mailto:hello@malagalivepulse.com'>hello@malagalivepulse.com</a>",
+    sv:"Behöver du hjälp? Mejla oss på: <a href='mailto:hello@malagalivepulse.com'>hello@malagalivepulse.com</a>",
+    no:"Trenger du hjelp? Send oss en e-post på: <a href='mailto:hello@malagalivepulse.com'>hello@malagalivepulse.com</a>",
+    da:"Brug for hjælp? Skriv til os på: <a href='mailto:hello@malagalivepulse.com'>hello@malagalivepulse.com</a>",
+    fi:"Tarvitsetko apua? Lähetä meille sähköpostia: <a href='mailto:hello@malagalivepulse.com'>hello@malagalivepulse.com</a>"
+  };
+  var _hel=document.getElementById('help'); if(_hel) _hel.innerHTML=H[lang]||H.en;
 
   var f=document.getElementById('ev'), go=document.getElementById('go'), msg=document.getElementById('msg'),
       confirm=document.getElementById('confirm');
