@@ -206,6 +206,10 @@ body.mlov-lock{overflow:hidden;}
 .mltv-row .flank-slot.sev.mltv-ad{flex:0 0 250px;align-self:center;}
 @media(max-width:1000px){.mltv-row{flex-direction:column;gap:20px;max-width:680px;}}
 .mltv-sub{font-weight:500;font-size:10.5px;letter-spacing:.4px;color:var(--amber);text-transform:uppercase;text-align:center;margin:-4px 0 4px;}
+/* Phones (DLR 2026-11-29): the eyebrow wraps to 2 lines on a narrow box and the -4px top margin put its
+   first line 4px INTO the MLTV logo row (measured at 390px: sub top 1793 vs logo bottom 1797 -> overlap).
+   Clear the logo with a small positive top margin on phones only; desktop/tablet spacing is untouched. */
+@media(max-width:480px){.mltv-sub{margin-top:6px;}}
 .mltv-cta{text-transform:none;color:#fff;text-decoration:underline;font-weight:600;}
 .mltv-head{display:flex;align-items:flex-start;gap:8px;justify-content:flex-start;}
 .mltv-dot{width:9px;height:9px;border-radius:50%;background:var(--coral);margin-top:11px;}

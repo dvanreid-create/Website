@@ -54,7 +54,16 @@
   .scrolltrack div{font-size:12px;color:var(--sea);font-weight:600;padding:2.5px 0;line-height:1.5;}
   @keyframes scrollup{from{transform:translateY(0)}to{transform:translateY(-50%)}}
   .scroller:hover .scrolltrack{animation-play-state:paused;}
-  @media(max-width:760px){.shell{display:block}.rail{display:none}}
+  /* Phones (DLR 2026-11-29): stack the card above the (hidden) rail, and STACK THE HEADER so the price
+     stops overflowing. Measured at 390px: the non-wrapping .head flex row (wide 66px wordmark + title +
+     .price with margin-left:auto) pushed .price to x450, 60px past the 390 viewport, shrinking the page. */
+  @media(max-width:760px){
+    .shell{display:block}
+    .rail{display:none}
+    .head{flex-direction:column;align-items:flex-start;gap:8px;}
+    .head img{height:44px;padding-right:0;border-right:none;}
+    .price{margin-left:0;text-align:left;}
+  }
 </style>
 </head>
 <body>
