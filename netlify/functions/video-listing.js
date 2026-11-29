@@ -79,24 +79,47 @@ exports.handler = async (event) => {
     if (!okTs) return json(400, { error: "captcha" });
   }
 
-  // ---- YouTube oEmbed validity check ----
-  // 200 = public & embeddable. 401/403 = embedding disabled / private. 404 = removed / not found.
-  // Those are REJECTED. Any soft/transport error is recorded, not blocked.
+  // ---- YouTube check: public, embeddable, and ≤ 5 minutes ----
+  // If YOUTUBE_API_KEY is set, use the Data API (gives duration + status) and ENFORCE the 5-min cap;
+  // otherwise fall back to oEmbed (validity/embeddability only, no length check). Private/removed/
+  // embedding-disabled -> "badlink"; over the cap -> "toolong". A soft/transport error is not blocked.
   let linkStatus = "unchecked";
-  try {
-    const oe = "https://www.youtube.com/oembed?format=json&url=" + encodeURIComponent("https://www.youtube.com/watch?v=" + vid);
-    const ac = new AbortController();
-    const timer = setTimeout(() => ac.abort(), 8000);
-    let resp;
+  const MAXSEC = parseInt(process.env.VIDEO_MAX_SECONDS || "300", 10);   // 5 minutes
+  const ytKey  = t(process.env.YOUTUBE_API_KEY);
+  const toSec  = (d) => { const m = /PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?/.exec(d || ""); return m ? (parseInt(m[1] || 0) * 3600 + parseInt(m[2] || 0) * 60 + parseInt(m[3] || 0)) : 0; };
+  let checked = false;
+  if (ytKey) {
     try {
-      resp = await fetch(oe, { method: "GET", signal: ac.signal, headers: { "User-Agent": "Mozilla/5.0 (compatible; MalagaLiveBot/1.0; +https://malagalivepulse.com)" } });
-    } finally { clearTimeout(timer); }
-    const code = resp.status;
-    if (code === 401 || code === 403 || code === 404) return json(400, { error: "badlink", status: code });
-    if (code === 200) linkStatus = "OK (public & embeddable)";
-    else              linkStatus = "could not verify — HTTP " + code;
-  } catch (e) {
-    linkStatus = "could not verify — " + (e && e.name === "AbortError" ? "timeout" : "unreachable");
+      const ac = new AbortController(); const timer = setTimeout(() => ac.abort(), 8000);
+      let dr;
+      try { dr = await fetch("https://www.googleapis.com/youtube/v3/videos?part=contentDetails,status&id=" + vid + "&key=" + encodeURIComponent(ytKey), { signal: ac.signal }); }
+      finally { clearTimeout(timer); }
+      const dj = await dr.json();
+      const item = (dj.items || [])[0];
+      if (!item) return json(400, { error: "badlink", reason: "not found" });
+      const st = item.status || {};
+      if (st.privacyStatus && st.privacyStatus !== "public") return json(400, { error: "badlink", reason: "not public" });
+      if (st.embeddable === false) return json(400, { error: "badlink", reason: "embedding disabled" });
+      const secs = toSec((item.contentDetails || {}).duration);
+      if (secs > MAXSEC) return json(400, { error: "toolong", seconds: secs, maxSeconds: MAXSEC });
+      linkStatus = "OK (public, embeddable, " + Math.floor(secs / 60) + "m" + ("0" + (secs % 60)).slice(-2) + "s)";
+      checked = true;
+    } catch (e) { /* Data API hiccup -> fall through to oEmbed */ }
+  }
+  if (!checked) {
+    try {
+      const oe = "https://www.youtube.com/oembed?format=json&url=" + encodeURIComponent("https://www.youtube.com/watch?v=" + vid);
+      const ac = new AbortController(); const timer = setTimeout(() => ac.abort(), 8000);
+      let resp;
+      try { resp = await fetch(oe, { method: "GET", signal: ac.signal, headers: { "User-Agent": "Mozilla/5.0 (compatible; MalagaLiveBot/1.0; +https://malagalivepulse.com)" } }); }
+      finally { clearTimeout(timer); }
+      const code = resp.status;
+      if (code === 401 || code === 403 || code === 404) return json(400, { error: "badlink", status: code });
+      if (code === 200) linkStatus = "OK (public & embeddable" + (ytKey ? "" : "; length not checked") + ")";
+      else              linkStatus = "could not verify — HTTP " + code;
+    } catch (e) {
+      linkStatus = "could not verify — " + (e && e.name === "AbortError" ? "timeout" : "unreachable");
+    }
   }
 
   // ---- 1) create the Pending-review row ----

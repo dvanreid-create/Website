@@ -1,7 +1,7 @@
-=== tours_debug Sun Nov 29 02:02:28 AM UTC 2026 ===
-srchash=db7a83a749d16d3caa223bb0bba12555
+=== tours_debug Sun Nov 29 02:16:08 AM UTC 2026 ===
+srchash=b389db759015de971e411116c72b6463
 --- rebuild procs ---
-none
+1744733 python /app/runtime/Tools/agent/build_tours.py --home-only --out /app/runtime/sites/barcelona/repo
 --- tours_rebuild.log (tail 80) ---
 HEAD is now at 43f58c03e2 Tours rebuild 2026-11-28T23:31:51Z [vps]
 [tours] HOME_ONLY=1 -> rebuild home pages + Top 10 only (no scrape, no copy/i18n, no per-offering pages)
@@ -20,5 +20,5 @@ HEAD is now at 43f58c03e2 Tours rebuild 2026-11-28T23:31:51Z [vps]
 Built 8 languages · 200 landing pages · 1409 tour pages · 28 guide pages · 2096 URLs in sitemap → /app/runtime/tours_repo
 Experiences: 1409 (featured: 10) · landings: ronda, marbella, benalmadena, fuengirola, torremolinos, malaga-tours, day-trips-from-malaga, walking-tours-malaga, city-tours-malaga, malaga-museums, boat-trips-costa-del-sol, experiences-malaga, family-attractions-malaga, immersive-shows-malaga, food-drink-malaga, games-mystery-malaga, cinema-malaga, sports-adventure-malaga, wellness-spa-malaga, workshops-malaga, water-sports-malaga, transportation-malaga, musicals-theatre-malaga, nerja-tours, flamenco-shows-malaga
 [tours] no changes to publish
-Everything up-to-date
 [tours] push complete -> Netlify deploys any new commit (~1-2 min)
+Everything up-to-date
