@@ -12,6 +12,11 @@
   directory = "netlify/functions"
   node_bundler = "esbuild"
 
+# listing-sweep captures/voids the authorize-only listing holds (every 5 min) once Sofia marks a row
+# Approved/Declined in Airtable. Nothing is charged until this runs on an Approved row. (DLR 2026-11-28)
+[functions."listing-sweep"]
+  schedule = "*/5 * * * *"
+
 [[redirects]]
   from = "/talent.json"
   to = "/.netlify/functions/talent-feed"
