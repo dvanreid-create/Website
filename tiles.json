@@ -1,9 +1,9 @@
 {
  "ads": [
   {
-   "photo": "/assets/tiles/ext-8ab191215473d9aa.jpg",
+   "photo": "/assets/tiles/ext-b304b37b18e25055.jpg",
    "tint": "rgba(232,102,42,.42)",
-   "expires": "2026-12-12",
+   "expires": "2026-12-05",
    "credit": null,
    "tag": {
     "en": "★ Top pick this week",
@@ -15,18 +15,18 @@
     "da": "★ Ugens tip",
     "fi": "★ Viikon valinta"
    },
-   "head": "Candlelight: Tribute to Bad Bunny",
+   "head": "Miss Caffeina",
    "sub": {
-    "en": "Sat 12 Dec · Museo Carmen Thyssen Málaga",
-    "es": "Sáb 12 dic · Museo Carmen Thyssen Málaga",
-    "de": "Sa 12 Dez · Museo Carmen Thyssen Málaga",
-    "fr": "sam. 12 déc. · Museo Carmen Thyssen Málaga",
-    "sv": "lör 12 dec · Museo Carmen Thyssen Málaga",
-    "no": "lør 12 des · Museo Carmen Thyssen Málaga",
-    "da": "lør 12 dec · Museo Carmen Thyssen Málaga",
-    "fi": "la 12 jouluk. · Museo Carmen Thyssen Málaga"
+    "en": "Sat 5 Dec · Sala París 15",
+    "es": "Sáb 5 dic · Sala París 15",
+    "de": "Sa 5 Dez · Sala París 15",
+    "fr": "sam. 5 déc. · Sala París 15",
+    "sv": "lör 5 dec · Sala París 15",
+    "no": "lør 5 des · Sala París 15",
+    "da": "lør 5 dec · Sala París 15",
+    "fi": "la 5 jouluk. · Sala París 15"
    },
-   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=806339&u=https%3A%2F%2Ffeverup.com%2Fm%2F806339&intsrc=CATF_15532",
+   "url": "https://www.baila.fm/es/evento/miss-caffeina-gira-aniversario-detroit-malaga-2026",
    "cta": {
     "en": "Tickets →",
     "es": "Entradas →",
