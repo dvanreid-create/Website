@@ -4061,5 +4061,13 @@
 "https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Fmichael-foster-entradas%2F1887011413"
 ],
 "genre": "rock"
+},
+"iberica-jazz": {
+"name": "Ibérica Jazz",
+"mles": 57.8,
+"links": [
+"https://www.marbella.es/agenda/cultura-y-ensenanza/iberica-jazz.html"
+],
+"genre": "jazz"
 }
 }

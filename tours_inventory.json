@@ -1,7 +1,7 @@
 {
   "_comment": "Auto-written by tours_scrape.py each sweep; read by build_site.py for Málaga Tours & More. Tours first (biggest Fever commission).",
-  "generated": "2026-11-29",
-  "count": 111,
+  "generated": "2026-11-30",
+  "count": 112,
   "items": [
     {
       "sku": "194665",
@@ -1234,6 +1234,20 @@
       "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=776543&u=https%3A%2F%2Ffeverup.com%2Fm%2F776543&intsrc=CATF_15532",
       "feat": 0,
       "d": "Paint your own piece of pottery whilst enjoying unlimited wine or a complimentary drink during a relaxed creative session at Bspark Málaga! Get your tickets now!"
+    },
+    {
+      "sku": "859837",
+      "n": "Paint your own ceramic piece with unlimited wine at Bspark",
+      "c": "food",
+      "cat": "Food & Drink",
+      "v": "Málaga",
+      "area": "Málaga",
+      "p": "From €35",
+      "img": "50d86eb6-79fc-48e2-94eb-29e0918f7c53.jpeg",
+      "url": "https://feverup.com/m/859837/en",
+      "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=859837&u=https%3A%2F%2Ffeverup.com%2Fm%2F859837&intsrc=CATF_15532",
+      "feat": 0,
+      "d": "Paint a ceramic piece in a relaxed 90-minute session with unlimited wine or a complimentary drink, then pick it up later, glazed. Get your tickets now!"
     },
     {
       "sku": "475995",
