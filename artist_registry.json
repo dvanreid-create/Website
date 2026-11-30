@@ -959,6 +959,7 @@
 "name": "Queen Of Magic",
 "mles": 53.9,
 "links": [
+"https://conciertos.club/malaga/conciertos/126796-queen-of-magic-tributo-a-queen",
 "https://conciertos.club/malaga/conciertos/126795-queen-of-magic-tributo-a-queen",
 "https://woutick.com/es/entradas/queen-of-magic-el-mejor-tributo-a-queen-en-estepona"
 ],
@@ -4077,5 +4078,37 @@
 "https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-hans-zimmer-y-los-grandes-del-cine-todos-396396KBN35%2F"
 ],
 "genre": "classical"
+},
+"encuentro-de-navidad-cantando-junto-a-la-cuna": {
+"name": "Encuentro de Navidad: Cantando junto a la cuna",
+"mles": 0.0,
+"links": [
+"https://www.benalmadena.es/agenda/A8100/Encuentro-de-Navidad-Cantando-junto-a-la-cuna.html"
+],
+"genre": "classical"
+},
+"concierto-de-navidad-de-la-coral-santa-cecilia": {
+"name": "Concierto de Navidad de la Coral Santa Cecilia",
+"mles": 0.0,
+"links": [
+"https://alhaurindelatorre.es/agenda/concierto-de-navidad-de-la-coral-santa-cecilia-2/"
+],
+"genre": "classical"
+},
+"idilio": {
+"name": "IDILIO",
+"mles": 0.0,
+"links": [
+"https://www.enterticket.es/eventos/idilio-malaga-sala-circus-sabado-19-de-diciembre-251524"
+],
+"genre": "mixed"
+},
+"juventude": {
+"name": "Juventude",
+"mles": 0.0,
+"links": [
+"https://www.enterticket.es/eventos/concierto-juventude-malaga-sala-marte-sabado-23-de-enero-779598"
+],
+"genre": "pop"
 }
 }

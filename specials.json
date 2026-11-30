@@ -82,6 +82,20 @@
    "expires": "2026-12-21"
   },
   {
+   "label": "Pecos",
+   "program": "El Corte Inglés",
+   "aliases": [],
+   "host": "awin1.com/cread.php?awinmid=13034&awinaffid=2958081&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-pecos-fuengirola-2027-08-07%2F",
+   "expires": "2027-08-07"
+  },
+  {
+   "label": "Melendi",
+   "program": "box office",
+   "aliases": [],
+   "host": "entradas.marenostrumfuengirola.es/melendi-marenostrum-fuengirola-21-ago-fuengirola-malaga-entradas-2027",
+   "expires": "2027-08-21"
+  },
+  {
    "label": "The Jazz Room Málaga",
    "program": "Fever",
    "aliases": [

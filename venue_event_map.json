@@ -1934,6 +1934,28 @@
      "genre": "Other",
      "why": "ADDED 2026-11-19 (Sofia: 'add Los Humanos'; found by the Monday vendor-gap run, page read in Sofia's Edge). Enterticket event 338016: Sat 21 Nov 2026 21:00 (doors 20:30), Auditorio AM, Av Sor Teresa Prat 51, Malaga, from 26,50 EUR. Cadiz carnival comparsa of Antonio Martinez Ares (COAC prize): new repertoire plus an anthology of coplas. Not commissioned. Retire after 21 Nov."
     },
+    "idilio edicion navidena": {
+     "url": "https://www.enterticket.es/eventos/idilio-malaga-sala-circus-sabado-19-de-diciembre-251524",
+     "prefer": "map",
+     "date": "19/12/2026",
+     "time": "16:00",
+     "price": "Ver precios",
+     "venue": "Sala Circus",
+     "venue_name": "IDILIO — Edición navideña",
+     "genre": "Mixed",
+     "why": "ADDED 2026-11-30 (Sofia: weekly vendor gap, add). Enterticket 251524: Sat 19 Dec 2026 16:00-02:00, Sala Circus (Pop&Roll Circus), C. Paquiro 9, Malaga. Christmas salsa/cumbia party, live music Moni Kabana + DJ sets (Colectivo Ojeda, Spinnheli). Price not shown. Not commissioned. Retire after 19 Dec."
+    },
+    "juventude": {
+     "url": "https://www.enterticket.es/eventos/concierto-juventude-malaga-sala-marte-sabado-23-de-enero-779598",
+     "prefer": "map",
+     "date": "23/01/2027",
+     "time": "22:00",
+     "price": "Ver precios",
+     "venue": "Sala Marte",
+     "venue_name": "Juventude",
+     "genre": "Pop",
+     "why": "ADDED 2026-11-30 (Sofia: weekly vendor gap, add). Enterticket 779598: Sat 23 Jan 2027 22:00 (doors 21:30), Sala Marte, C. San Nicolas 2, Malaga. Andalusian duo (Angel + Nico), 'pop surrealista'. Price not shown. Not commissioned. Retire after 23 Jan."
+    },
     "joseph capriati day zero": {
      "url": "https://www.enterticket.es/eventos/joseph-capriati-day-zero-661443",
      "prefer": "map",
@@ -6143,6 +6165,18 @@
      "price": "Gratis",
      "url": "https://alhaurindelatorre.es/agenda/navidad-2026-27-ruta-de-la-zambomba/",
      "why": "Ayuntamiento de Alhaurín de la Torre, agenda oficial (weekly town hall check 2026-11-23): 12/12/2026 12:00, Recinto Ferial de Alhaurín de la Torre (Avenida de España). free."
+    },
+    "concierto de navidad coral santa cecilia 19/12": {
+     "date": "19/12/2026",
+     "time": "18:30",
+     "venue": "Centro Cultural Vicente Aleixandre",
+     "venue_name": "Concierto de Navidad de la Coral Santa Cecilia (con Coral El Castillo de Rincón)",
+     "city": "Alhaurín de la Torre",
+     "genre": "Classical",
+     "paid_free": "Paid",
+     "price": "5 EUR (donativo)",
+     "url": "https://alhaurindelatorre.es/agenda/concierto-de-navidad-de-la-coral-santa-cecilia-2/",
+     "why": "Ayuntamiento de Alhaurín de la Torre, agenda oficial (weekly town hall check 2026-11-30; Sofia: add): 19/12/2026 18:30, Centro Cultural Vicente Aleixandre, entrada-donativo 5 EUR (benéfico). Retire after 19 Dec."
     },
     "concierto de la banda municipal de 13/12": {
      "date": "13/12/2026",
