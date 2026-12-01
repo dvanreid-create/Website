@@ -135,6 +135,51 @@
    "expires": "2027-06-19"
   },
   {
+   "label": "Rancapino Chico - Flamenco en el Soho",
+   "program": "El Corte Inglés",
+   "aliases": [
+    "Rancapino Chico"
+   ],
+   "host": "awin1.com/cread.php?awinmid=13034&awinaffid=2958081&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-rancapino-recital-flamenco-malaga-62095620953087%2F",
+   "expires": "2027-01-08"
+  },
+  {
+   "label": "Farru - Flamenco en el Soho",
+   "program": "El Corte Inglés",
+   "aliases": [
+    "Farru"
+   ],
+   "host": "awin1.com/cread.php?awinmid=13034&awinaffid=2958081&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-farru-fiesta-flamenca-malaga-62058620583087%2F",
+   "expires": "2027-01-09"
+  },
+  {
+   "label": "Te Atrevo - Flamenco en el Soho",
+   "program": "El Corte Inglés",
+   "aliases": [
+    "Te Atrevo"
+   ],
+   "host": "awin1.com/cread.php?awinmid=13034&awinaffid=2958081&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-te-atrevo-agueda-saavedra-juan-tomas-de-la-molia-malaga-62055620553087%2F",
+   "expires": "2027-02-04"
+  },
+  {
+   "label": "Pedro el Granaíno - Flamenco en el Soho",
+   "program": "El Corte Inglés",
+   "aliases": [
+    "Pedro el Granaíno"
+   ],
+   "host": "awin1.com/cread.php?awinmid=13034&awinaffid=2958081&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-pedro-el-granaino-pan-de-oro-malaga-62060620603087%2F",
+   "expires": "2027-03-18"
+  },
+  {
+   "label": "Daniel Casares - Flamenco en el Soho",
+   "program": "El Corte Inglés",
+   "aliases": [
+    "Daniel Casares"
+   ],
+   "host": "awin1.com/cread.php?awinmid=13034&awinaffid=2958081&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-daniel-casares-malaga-62036620363087%2F",
+   "expires": "2027-03-19"
+  },
+  {
    "label": "Alice Cooper",
    "program": "El Corte Inglés",
    "aliases": [],
