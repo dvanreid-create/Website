@@ -163,15 +163,6 @@
       "note": "BF ROUND 2 re-audit 2026-11-26 (Sofia: Fever promos still on after our 25 Nov end). Jazz Room Sinatra. Fever date picker read for every date; per-date percent in \"pct\". Multi-session dates may differ by session (not split)."
     },
     {
-      "sku": "632234",
-      "from": "2026-11-18",
-      "to": "2026-12-02",
-      "pct": {
-        "2027-01-09": 20
-      },
-      "note": "BF ROUND 2 re-audit 2026-11-26 (Sofia: Fever promos still on after our 25 Nov end). Funzo. Fever date picker read for every date; per-date percent in \"pct\". Multi-session dates may differ by session (not split)."
-    },
-    {
       "sku": "611306",
       "from": "2026-11-18",
       "to": "2026-12-02",
