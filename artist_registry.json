@@ -4110,5 +4110,29 @@
 "https://www.enterticket.es/eventos/concierto-juventude-malaga-sala-marte-sabado-23-de-enero-779598"
 ],
 "genre": "pop"
+},
+"javi-medina": {
+"name": "JAVI MEDINA",
+"mles": 0.0,
+"links": [
+"https://paris15.es/event/javi-medina/"
+],
+"genre": "mixed"
+},
+"the-jazz-room-a-journey-to-the-heart-of-cuba": {
+"name": "The Jazz Room: A Journey to the Heart of Cuba",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=850545&u=https%3A%2F%2Ffeverup.com%2Fm%2F850545&intsrc=CATF_15532"
+],
+"genre": "jazz"
+},
+"marbella": {
+"name": "Marbella",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=546078&u=https%3A%2F%2Ffeverup.com%2Fm%2F546078&intsrc=CATF_15532"
+],
+"genre": "mixed"
 }
 }
