@@ -4680,16 +4680,16 @@
     }
   },
   "viator:150361P8": {
-    "h": "6d1f5fd57f36edded050b09e11e10eb5",
+    "h": "c22d9f406f3156310c9f4f3409d9c32e",
     "names": {
-      "en": "45 minutes flamenco dance class for family in Málaga",
-      "es": "Clase de baile flamenco de 45 minutos para familias en Málaga",
-      "de": "45-minütiger Flamenco-Tanzkurs für Familien in Malaga",
-      "fr": "Cours de danse flamenco de 45 minutes pour familles à Málaga",
-      "sv": "45 minuters flamencodansklass för familjer i Málaga",
-      "no": "45 minutters flamencodansekurs for familie i Málaga",
-      "da": "45 minutters flamencodanseundervisning for familien i Málaga",
-      "fi": "45 minuutin flamencotanssitunti perheelle Malagassa"
+      "en": "45-Minute Family Flamenco Dance Class in Málaga",
+      "es": "Clase de baile flamenco en familia de 45 minutos en Málaga",
+      "de": "45-minütiger Flamenco-Tanzkurs für Familien in Málaga",
+      "fr": "Cours de danse flamenco en famille de 45 minutes à Malaga",
+      "sv": "45-minuters flamencodanskurs för hela familjen i Málaga",
+      "no": "45-minutters flamencodanseklasse for familien i Málaga",
+      "da": "45 minutters flamencodansekursus for familier i Málaga",
+      "fi": "45 minuutin perheen flamenco-tanssitunti Malagassa"
     }
   },
   "viator:484802P1": {
@@ -6370,16 +6370,16 @@
     }
   },
   "viator:150361P9": {
-    "h": "30c1ce325362de0975c7e66896a8d72d",
+    "h": "9fc7d3801665c3853e99ca5b64f4dd08",
     "names": {
-      "en": "Learn Sevillanas: Authentic Andalusian & Festive Dance Class",
-      "es": "Aprende Sevillanas: Clase de baile andaluza auténtica y festiva",
-      "de": "Sevillanas lernen: Authentischer andalusischer & festlicher Tanzkurs",
-      "fr": "Apprenez les Sevillanas : Cours de danse andalouse authentique et festive",
-      "sv": "Lär dig Sevillanas: Autentisk andalusisk och festlig dansklass",
-      "no": "Lær Sevillanas: Autentisk andalusisk og festlig dansekurs",
-      "da": "Lær Sevillanas: Autentisk andalusisk & festlig danseklasse",
-      "fi": "Opi sevillanas: aito andalusialainen ja juhlava tanssitunti"
+      "en": "45-Minute Sevillanas Class in Málaga: Couple & Cultural Dance",
+      "es": "Clase de sevillanas de 45 minutos en Málaga: baile cultural en pareja",
+      "de": "45-minütiger Sevillanas-Kurs in Málaga: Paar- und Kulturtanz",
+      "fr": "Cours de sevillanas de 45 minutes à Malaga : danse en couple et culturelle",
+      "sv": "45-minuters sevillanaskurs i Málaga: pardans och kulturell dans",
+      "no": "45-minutters sevillanas-klasse i Málaga: par- og kulturdans",
+      "da": "45 minutters sevillanaskursus i Málaga: par- og kulturdans",
+      "fi": "45 minuutin sevillanas-tunti Malagassa: pari- ja kulttuuritanssi"
     }
   },
   "viator:165565P4": {
@@ -18187,16 +18187,16 @@
     }
   },
   "141817": {
-    "h": "353632da0031d257cb8f9a11cb9c113b",
+    "h": "b63f8be8194748be0534d14083eec9b5",
     "names": {
-      "en": "Roman Theater and Alcazaba of Malaga: Guided tour",
-      "es": "Teatro Romano y Alcazaba de Malaga: Tour guiado",
-      "de": "Römisches Theater und Alcazaba von Malaga: Geführte Tour",
+      "en": "Roman Theatre and Alcazaba of Malaga: guided tour",
+      "es": "Teatro Romano y Alcazaba de Malaga: tour guiado",
+      "de": "Römisches Theater und Alcazaba von Malaga: geführte Tour",
       "fr": "Théâtre romain et Alcazaba de Malaga : visite guidée",
-      "sv": "Romerska teatern och Alcazaba i Malaga: Guidad tur",
-      "no": "Det romerske teateret og Alcazaba i Malaga: Guidet tur",
-      "da": "Det romerske teater og Alcazaba i Malaga: Guidet tur",
-      "fi": "Malagan roomalainen teatteri ja Alcazaba: Opastettu kierros"
+      "sv": "Romerska teatern och Alcazaba i Malaga: guidad tur",
+      "no": "Romersk teater og Alcazaba i Malaga: guidet tur",
+      "da": "Romersk teater og Alcazaba i Malaga: guidet tur",
+      "fi": "Malagan roomalainen teatteri ja Alcazaba: opastettu kierros"
     }
   },
   "428543": {
@@ -23800,6 +23800,84 @@
       "no": "Hesteridetur i Zahara de la Sierra med olivenoljesmaking",
       "da": "Zahara de la Sierra Hestetur med Olivenoliesmagning",
       "fi": "Zahara de la Sierran ratsastusretki oliiviöljyn maistelulla"
+    }
+  },
+  "viator:11030P20": {
+    "h": "331e93f83c16b190e654c76c8b650f20",
+    "names": {
+      "en": "Malaga Roman Theater & Alcazaba: Guided Tour with Official Guide",
+      "es": "Teatro Romano y Alcazaba de Malaga: tour guiado con guía oficial",
+      "de": "Römisches Theater & Alcazaba von Malaga: geführte Tour mit offiziellem Guide",
+      "fr": "Théâtre romain et Alcazaba de Malaga : visite guidée avec guide officiel",
+      "sv": "Romerska teatern och Alcazaba i Malaga: guidad tur med officiell guide",
+      "no": "Malaga romerske teater og Alcazaba: guidet tur med offisiell guide",
+      "da": "Malaga romerske teater & Alcazaba: guidet tur med officiel guide",
+      "fi": "Malaga: roomalainen teatteri ja Alcazaba - opastettu kierros virallisen oppaan kanssa"
+    }
+  },
+  "viator:208266P7": {
+    "h": "3bfd2719f1efbf5b8bc63762efbb42b7",
+    "names": {
+      "en": "Guided visit to the Roman Theater and Alcazaba in Malaga",
+      "es": "Visita guiada al Teatro Romano y la Alcazaba de Malaga",
+      "de": "Geführter Besuch des Römischen Theaters und der Alcazaba in Malaga",
+      "fr": "Visite guidée du théâtre romain et de l'Alcazaba de Malaga",
+      "sv": "Guidad visning av den romerska teatern och Alcazaba i Malaga",
+      "no": "Guidet besøk til det romerske teateret og Alcazaba i Malaga",
+      "da": "Guidet besøg ved det romerske teater og Alcazaba i Malaga",
+      "fi": "Opastettu vierailu roomalaiseen teatteriin ja Alcazabaan Malagassa"
+    }
+  },
+  "viator:17739P24": {
+    "h": "809638b444406d8831835c8f74808a1e",
+    "names": {
+      "en": "Malaga: Alcazaba & Roman Theater / group walking Tour",
+      "es": "Malaga: Alcazaba y Teatro Romano / tour en grupo a pie",
+      "de": "Malaga: Alcazaba & Römisches Theater / Gruppenwanderung",
+      "fr": "Malaga : Alcazaba et théâtre romain / visite guidée à pied en groupe",
+      "sv": "Malaga: Alcazaba och romerska teatern / guidad gruppvandring",
+      "no": "Malaga: Alcazaba og romersk teater / gåtur i gruppe",
+      "da": "Malaga: Alcazaba & romersk teater / gåtur i gruppe",
+      "fi": "Malaga: Alcazaba ja roomalainen teatteri / ryhmän kävelykierros"
+    }
+  },
+  "viator:440786P3": {
+    "h": "29e94d2a0247896a37e580edafb38895",
+    "names": {
+      "en": "Guided tour in Alcazaba Roman Theater and Roman Factory",
+      "es": "Tour guiado en Alcazaba, Teatro Romano y Fábrica Romana",
+      "de": "Geführte Tour durch Alcazaba, Römisches Theater und Römische Fabrik",
+      "fr": "Visite guidée de l'Alcazaba, du théâtre romain et de l'usine romaine",
+      "sv": "Guidad tur i Alcazaba, romerska teatern och romersk fabrik",
+      "no": "Guidet tur i Alcazaba, romersk teater og romersk fabrikk",
+      "da": "Guidet tur til Alcazaba, det romerske teater og den romerske fabrik",
+      "fi": "Opastettu kierros Alcazaban roomalaisessa teatterissa ja roomalaisessa tehtaassa"
+    }
+  },
+  "viator:5718726P2": {
+    "h": "f18d6f92a0a3deb74530ac019c2c7212",
+    "names": {
+      "en": "Private Sunrise Tour of Caminito del Rey with Local Guide",
+      "es": "Tour privado al amanecer por el Caminito del Rey con guía local",
+      "de": "Private Sonnenaufgangstour zum Caminito del Rey mit lokalem Guide",
+      "fr": "Visite privée au lever du soleil du Caminito del Rey avec guide local",
+      "sv": "Privat soluppgångstur till Caminito del Rey med lokal guide",
+      "no": "Privat soloppgangstur til Caminito del Rey med lokal guide",
+      "da": "Privat solopgangstur til Caminito del Rey med lokal guide",
+      "fi": "Yksityinen auringonnousukierros Caminito del Reylle paikallisen oppaan kanssa"
+    }
+  },
+  "viator:5713912P1": {
+    "h": "3c7791808341ad030fa7402b266f3497",
+    "names": {
+      "en": "Fabula Play Dance and Circus Show Marbella",
+      "es": "Espectáculo de baile y circo Fabula Play en Marbella",
+      "de": "Fabula Play Tanz- und Zirkusshow Marbella",
+      "fr": "Spectacle de danse et de cirque Fabula Play à Marbella",
+      "sv": "Fabula Play dans- och cirkusshow i Marbella",
+      "no": "Fabula Play dans- og sirkusshow i Marbella",
+      "da": "Fabula Play dans- og cirkusshow Marbella",
+      "fi": "Fabula Play -tanssi- ja sirkusshow Marbellassa"
     }
   }
 }
