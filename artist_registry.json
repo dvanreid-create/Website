@@ -4238,5 +4238,13 @@
 "https://www.giglon.com/todos?idEvent=musical-we-will-rock-you-we-love-queen"
 ],
 "genre": "tribute"
+},
+"blake": {
+"name": "Blake",
+"mles": 0.0,
+"links": [
+"https://bandit.tickets/en/event/blake-shaolin-monkey-la-trinchera-malaga"
+],
+"genre": "rock"
 }
 }
