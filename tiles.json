@@ -2455,6 +2455,86 @@
     "fi": "Liput →"
    },
    "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-2cdeaa4bd1be6a45.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "Tribute to La Ley Innata",
+   "headBottom": true,
+   "expires": "2027-01-31",
+   "sub": {
+    "en": "Sun 31 Jan · Salón Real del Gran Hotel Miramar · Málaga",
+    "es": "Dom 31 ene · Salón Real del Gran Hotel Miramar · Málaga",
+    "de": "So 31 Jan · Salón Real del Gran Hotel Miramar · Málaga",
+    "fr": "dim. 31 janv. · Salón Real del Gran Hotel Miramar · Málaga",
+    "sv": "sön 31 jan · Salón Real del Gran Hotel Miramar · Málaga",
+    "no": "søn 31 jan · Salón Real del Gran Hotel Miramar · Málaga",
+    "da": "søn 31 jan · Salón Real del Gran Hotel Miramar · Málaga",
+    "fi": "su 31 tammik. · Salón Real del Gran Hotel Miramar · Málaga"
+   },
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=545643&u=https%3A%2F%2Ffeverup.com%2Fm%2F545643&intsrc=CATF_15532",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-08fd74879285eff3.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "Vivaldi's Four Seasons",
+   "headBottom": true,
+   "expires": "2027-01-31",
+   "sub": {
+    "en": "Sun 31 Jan · Salón Real del Gran Hotel Miramar · Málaga",
+    "es": "Dom 31 ene · Salón Real del Gran Hotel Miramar · Málaga",
+    "de": "So 31 Jan · Salón Real del Gran Hotel Miramar · Málaga",
+    "fr": "dim. 31 janv. · Salón Real del Gran Hotel Miramar · Málaga",
+    "sv": "sön 31 jan · Salón Real del Gran Hotel Miramar · Málaga",
+    "no": "søn 31 jan · Salón Real del Gran Hotel Miramar · Málaga",
+    "da": "søn 31 jan · Salón Real del Gran Hotel Miramar · Málaga",
+    "fi": "su 31 tammik. · Salón Real del Gran Hotel Miramar · Málaga"
+   },
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=88307&u=https%3A%2F%2Ffeverup.com%2Fm%2F88307&intsrc=CATF_15532",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
   }
  ],
  "info": [
