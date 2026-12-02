@@ -4198,5 +4198,37 @@
 "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=653967&u=https%3A%2F%2Ffeverup.com%2Fm%2F653967&intsrc=CATF_15532"
 ],
 "genre": "mixed"
+},
+"volavent": {
+"name": "Volavent",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=24761&awinaffid=2958081&ued=https%3A%2F%2Fwww.entradas.com%2Fevent%2Fvolavent-sala-marte-21700044%2F"
+],
+"genre": "rock"
+},
+"levitants": {
+"name": "Levitants",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=24761&awinaffid=2958081&ued=https%3A%2F%2Fwww.entradas.com%2Fevent%2Flevitants-20262027-tour-sala-marte-21872408%2F"
+],
+"genre": "rock"
+},
+"splean": {
+"name": "Splean",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=24761&awinaffid=2958081&ued=https%3A%2F%2Fwww.entradas.com%2Fevent%2Fsplean-teatro-auditorio-felipe-vi-22116056%2F"
+],
+"genre": "rock"
+},
+"carmina-burana-de-orff-requiem-de-mozart": {
+"name": "Carmina Burana de Orff & Réquiem de Mozart",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-carmina-burana-requiem-todos-11231123KBN56%2F"
+],
+"genre": "classical"
 }
 }
