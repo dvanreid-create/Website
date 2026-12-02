@@ -4168,22 +4168,22 @@
      "prefer": "eci",
      "date": "23/01/2027",
      "time": "20:00",
-     "price": "Desde 59,13 EUR",
+     "price": "Desde 45,38 EUR",
      "venue": "Palacio de Ferias y Congresos de Málaga",
      "venue_name": "John Williams y los grandes del cine",
      "genre": "Classical",
-     "why": "ADDED 2026-11-04 (Sofia: add all six). ECI page opened 2026-11-04 ('Concierto JOHN WILLIAMS y los grandes del cine en Malaga'); Sat 23 Jan 2027 20:00 FYCMA (the 16:00 slot that day is the La Bella Durmiente ballet, not this), desde 59,13 EUR (read 2026-10-29)."
+     "why": "ADDED 2026-11-04 (Sofia: add all six). ECI page opened 2026-11-04 ('Concierto JOHN WILLIAMS y los grandes del cine en Malaga'); Sat 23 Jan 2027 20:00 FYCMA (the 16:00 slot that day is the La Bella Durmiente ballet, not this), desde 59,13 EUR (read 2026-10-29); RE-READ 2026-12-02: ECI now desde 45,38 EUR (was 59,13), date/time unchanged."
     },
     "hans zimmer y los grandes del cine": {
      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-hans-zimmer-y-los-grandes-del-cine-todos-396396KBN35/",
      "prefer": "eci",
      "date": "30/01/2027",
      "time": "20:00",
-     "price": "Desde 59,13 EUR",
+     "price": "Desde 45,38 EUR",
      "venue": "Palacio de Ferias y Congresos de Málaga",
      "venue_name": "Hans Zimmer y los grandes del cine",
      "genre": "Classical",
-     "why": "ADDED 2026-11-04 (Sofia: add all six). ECI page opened 2026-11-04 ('Concierto Hans Zimmer y los grandes del cine en Malaga'); Sat 30 Jan 2027 20:00 FYCMA, desde 59,13 EUR (read 2026-10-29). Past the 60-day window until ~1 Dec."
+     "why": "ADDED 2026-11-04 (Sofia: add all six). ECI page opened 2026-11-04 ('Concierto Hans Zimmer y los grandes del cine en Malaga'); Sat 30 Jan 2027 20:00 FYCMA, desde 59,13 EUR (read 2026-10-29); RE-READ 2026-12-02: ECI now desde 45,38 EUR (was 59,13), date/time unchanged. Past the 60-day window until ~1 Dec."
     },
     "lavanda un sueno cercano": {
      "url": "https://www.bandsintown.com/es/e/108847621-lavanda-at-la-casa-invisible",
