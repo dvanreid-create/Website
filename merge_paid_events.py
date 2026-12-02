@@ -133,10 +133,25 @@ def from_json():
 
 
 def newest_xlsx():
+    # MUST pick the SAME file the site builds from (CLAUDE.md rule 5): the FULLEST calendar, ranked by
+    # Tools/agent/newest_calendar.py (== build_site.newest_xlsx). This used to be max(mtime), which
+    # injected the FIRST paid listing (2026-12-02, La Cajita Musical) into a file the build never read:
+    # clean log, "injected 1 event", and the listing never reached the site. Falls back to mtime only
+    # if the shared ranking cannot be loaded, and says so.
     c = glob.glob(os.path.join(EVENTS_DIR, "*malaga-concerts-festivals_next*days.xlsx"))
     if not c:
         return None
-    return max(c, key=os.path.getmtime)
+    try:
+        import importlib.util
+        _nc = os.path.join(HERE, "..", "Tools", "agent", "newest_calendar.py")
+        _spec = importlib.util.spec_from_file_location("newest_calendar", _nc)
+        _mod = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(_mod)
+        best = max(c, key=_mod._rank_key)
+        log("calendar for paid events = %s (fullest-calendar rule)" % os.path.basename(best))
+        return best
+    except Exception as ex:
+        log("WARNING fullest-calendar ranking unavailable (%r); falling back to newest mtime" % ex)
+        return max(c, key=os.path.getmtime)
 
 
 def main():
