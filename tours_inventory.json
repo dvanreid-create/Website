@@ -1,6 +1,6 @@
 {
   "_comment": "Auto-written by tours_scrape.py each sweep; read by build_site.py for Málaga Tours & More. Tours first (biggest Fever commission).",
-  "generated": "2026-12-01",
+  "generated": "2026-12-02",
   "count": 112,
   "items": [
     {
@@ -239,7 +239,7 @@
       "url": "https://feverup.com/m/141809/en",
       "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=141809&u=https%3A%2F%2Ffeverup.com%2Fm%2F141809&intsrc=CATF_15532",
       "feat": 0,
-      "d": "⭐ Benalmádena Golf Greenfee - Discover the golf paradise on the Costa del Sol! Tickets for Benalmádena Golf Greenfee 🎫 Adults (16+): 9 holes 🎫 Adults (16+): Unlimited holes 🎫 Children (0-15): Unlimited holes 🎫 Children (0-15): 9 holes Highlights ⛳️ Choose between 9 holes or unlimited holes at Be"
+      "d": "Discover golf paradise on the Costa del Sol! Choose between 9 holes or unlimited holes at Benalmádena Golf. Get your tickets now!"
     },
     {
       "sku": "693793",
@@ -438,18 +438,18 @@
       "d": "The Disco Tour is the most fun activity to do in Malaga with your friends, either for a bachelor party, birthday or any special celebration. For one hour, you will all have wireless headphones and enjoy the best songs of the moment, accompanied by an entertainer just for your group. You will walk th"
     },
     {
-      "sku": "141792",
-      "n": "Doña Felisa Winery: Guided tour and wine tasting or lunch",
+      "sku": "409385",
+      "n": "Discover the English cemetery by night",
       "c": "tours",
-      "cat": "Walking Tour",
+      "cat": "Experience",
       "v": "Málaga",
       "area": "Málaga",
-      "p": "From €15",
-      "img": "e5802140-677c-11ee-95ff-d6a9f1426772",
-      "url": "https://feverup.com/m/141792/en",
-      "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=141792&u=https%3A%2F%2Ffeverup.com%2Fm%2F141792&intsrc=CATF_15532",
+      "p": "From €17",
+      "img": "0b7bb4ea-6c5d-11f0-ae2b-da4f73a12f83.png",
+      "url": "https://feverup.com/m/409385/en",
+      "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=409385&u=https%3A%2F%2Ffeverup.com%2Fm%2F409385&intsrc=CATF_15532",
       "feat": 0,
-      "d": "Discover the secrets of wine and let yourself be surprised at Bodega Doña Felisa. Get your tickets!"
+      "d": "Delve into history and mystery with a night visit to the English cemetery. A route illuminated by lanterns that reveals legends, forgotten characters and the silent charm of this heritage site. Ideal for lovers of the occult, history and out-of-the-ordinary experiences."
     },
     {
       "sku": "837649",
@@ -500,12 +500,26 @@
       "cat": "Experience",
       "v": "Málaga",
       "area": "Málaga",
-      "p": "From €11",
+      "p": "From €15",
       "img": "b909dabc-5ac1-11f1-acc6-962cab0bf38a.jpg",
       "url": "https://feverup.com/m/655977/en",
       "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=655977&u=https%3A%2F%2Ffeverup.com%2Fm%2F655977&intsrc=CATF_15532",
       "feat": 0,
       "d": "Are you ready to immerse yourself in adventure and mystery? Get ready to solve riddles and puzzles with City Escape - get your tickets now!"
+    },
+    {
+      "sku": "708013",
+      "n": "FORMULA 1 LENOVO GRAN PREMIO DE ESPAÑA 2027",
+      "c": "tours",
+      "cat": "Experience",
+      "v": "Málaga",
+      "area": "Málaga",
+      "p": "From €325",
+      "img": "e18c85c4-b2b0-11f1-84dd-8e6b9a8f3083.jpg",
+      "url": "https://feverup.com/m/708013/en",
+      "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=708013&u=https%3A%2F%2Ffeverup.com%2Fm%2F708013&intsrc=CATF_15532",
+      "feat": 0,
+      "d": "MADRING is preparing to host the FORMULA 1 LENOVO GRAN PREMIO DE ESPAÑA in September 2027. Get your tickets now for F1® in Madrid!"
     },
     {
       "sku": "632234",
@@ -514,7 +528,7 @@
       "cat": "Experience",
       "v": "Málaga",
       "area": "Málaga",
-      "p": "From €21",
+      "p": "From €26",
       "img": "c7ffa166-3eef-11f1-8e0f-ea9ced2918a7.jpg",
       "url": "https://feverup.com/m/632234/en",
       "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=632234&u=https%3A%2F%2Ffeverup.com%2Fm%2F632234&intsrc=CATF_15532",
@@ -690,20 +704,6 @@
       "d": "<empty>"
     },
     {
-      "sku": "653967",
-      "n": "La La Love You Tour - Malaga - Paris 15",
-      "c": "tours",
-      "cat": "Experience",
-      "v": "Málaga",
-      "area": "Málaga",
-      "p": "From €24",
-      "img": "0ff84774-599f-11f1-b141-ee2a4135a7f2.png",
-      "url": "https://feverup.com/m/653967/en",
-      "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=653967&u=https%3A%2F%2Ffeverup.com%2Fm%2F653967&intsrc=CATF_15532",
-      "feat": 0,
-      "d": "La La Love You presents “La La Tour” on February 26, 2027, at Sala Paris 15, Malaga. Get your tickets to experience a unique live punk pop concert!"
-    },
-    {
       "sku": "693799",
       "n": "La Malagueta Bullring: Admission + Audio Guide",
       "c": "tours",
@@ -827,7 +827,7 @@
       "url": "https://feverup.com/m/141786/en",
       "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=141786&u=https%3A%2F%2Ffeverup.com%2Fm%2F141786&intsrc=CATF_15532",
       "feat": 0,
-      "d": "⭐ S un Bikes Tour around Marbella - Discover Marbella on wheels with Sun Bikes! Enjoy the city on an unforgettable bike tour. Tickets 🎫 Normal Bicycle - Regular 🎫 Electric bicycle - Regular Highlights 🚴‍♂️ Ride a modern, well-adjusted bike or, for a little extra, rent an electric bike and explore"
+      "d": "Sun Bikes Tour in Marbella. Discover the city on an unforgettable bike tour. Get your tickets now!"
     },
     {
       "sku": "92888",
@@ -981,7 +981,7 @@
       "url": "https://feverup.com/m/141847/en",
       "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=141847&u=https%3A%2F%2Ffeverup.com%2Fm%2F141847&intsrc=CATF_15532",
       "feat": 0,
-      "d": "⭐ Crocodile Park Torremolinos - Dive into a crocodile adventure at Crocodile Park Torremolinos! Tickets 🎫 Children (3-4) - Child 🎫 Youth (5-10) - Youth 🎫 Seniors (65+) - Senior 🎫 Adults (11-64) Highlights 🐊 Discover more than 300 crocodiles in a park dedicated to these amazing creatures, where"
+      "d": "Dive into a crocodile adventure at Crocodile Park Torremolinos! Discover more than 300 crocodiles, live shows and a museum. Get your tickets now!"
     },
     {
       "sku": "141828",
