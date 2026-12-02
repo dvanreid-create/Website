@@ -4174,5 +4174,29 @@
 "https://www.unientradas.es/es/espectaculo/argentina/26-27ArgentinaTe"
 ],
 "genre": "classical"
+},
+"funambulista": {
+"name": "Funambulista",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=24761&awinaffid=2958081&ued=https%3A%2F%2Fwww.entradas.com%2Fevent%2Ffunambulista-sala-paris-15-21877780%2F"
+],
+"genre": "pop"
+},
+"cervatana": {
+"name": "Cervatana",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=677139&u=https%3A%2F%2Ffeverup.com%2Fm%2F677139&intsrc=CATF_15532"
+],
+"genre": "electronic"
+},
+"la-la-love-you": {
+"name": "La La Love You",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=653967&u=https%3A%2F%2Ffeverup.com%2Fm%2F653967&intsrc=CATF_15532"
+],
+"genre": "mixed"
 }
 }
