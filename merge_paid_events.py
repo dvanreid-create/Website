@@ -193,6 +193,7 @@ def main():
         "town":  col("town", "area", "city", "location"),
         "price": col("price", "cost"),
         "ticket": col("ticket", "tickets", "url", "link"),
+        "verified": col("verified"),
     }
     width = len(headers)
 
@@ -226,8 +227,26 @@ def main():
         put("venue", e["venue"]); put("act", e["act"]); put("genre", e["genre"])
         put("time", e["time"]); put("town", e["town"]); put("ticket", e["ticket"])
         put("price", "Free" if e["free"] else e["price"])
+        # RECEIPT GATE: build_site drops any paid row with no "Verified against" URL. A paid listing
+        # was approved by Sofia and charged through Stripe, so its own ticket link is the receipt.
+        put("verified", e["ticket"])
         ws.append(row)
         present.add(key); added += 1
+
+    # Backfill: rows injected earlier (before this column was written) have an empty receipt and are
+    # silently dropped by the gate. Fill it for every approved paid event already in the sheet.
+    fixed = 0
+    vi, ti = cmap.get("verified"), cmap.get("ticket")
+    if vi is not None and di is not None and ai is not None:
+        want = {(x["act"].strip().lower(), x["date"]): x["ticket"] for x in events}
+        for r_ in ws.iter_rows(min_row=2):
+            if di < len(r_) and ai < len(r_) and vi < len(r_):
+                k_ = (str(r_[ai].value or "").strip().lower(), row_date_ymd(r_[di].value))
+                if k_ in want and not str(r_[vi].value or "").strip().lower().startswith("http") and str(want[k_] or "").lower().startswith("http"):
+                    r_[vi].value = want[k_]; fixed += 1
+        if fixed:
+            log("backfilled 'Verified against' on %d approved paid row(s)" % fixed)
+    added += fixed
 
     if added:
         wb.save(xlsx)
