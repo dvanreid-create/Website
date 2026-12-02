@@ -10,7 +10,7 @@
    "arteta"
   ],
   "verified": "2026-12-02", "recheck_2026_12_02": "Claude in Chrome 2026-12-02: Teatro Cervantes page: sabado 12 dic 20.00 h, Comprar entradas, prices A 45 / B 33 / C 25 / D 15",
-  "via": "Claude, built-in browser 2026-11-15",
+  "via": "Claude, Sofia's Edge 2026-12-02 (page re-opened: date, prices and Comprar entradas live, no bot check)",
   "why": "Teatro Cervantes own page: sabado 12 diciembre 20.00 h, Precios A 45 EUR..D 15 EUR, Comprar entradas live. Non-commissioned box office."
  },
  "ainhoa arteta en recital|2026-12-12": {
@@ -21,7 +21,7 @@
    "arteta"
   ],
   "verified": "2026-12-02", "recheck_2026_12_02": "Claude in Chrome 2026-12-02: Teatro Cervantes page: sabado 12 dic 20.00 h, Comprar entradas",
-  "via": "Claude, built-in browser 2026-11-15",
+  "via": "Claude, Sofia's Edge 2026-12-02 (page re-opened: date, prices and Comprar entradas live, no bot check)",
   "why": "Same page, alias spelling the box uses. Non-commissioned box office."
  },
  "orquesta filarmonica de malaga concierto de navidad tchaikovsky r strauss rutter|2026-12-17": {
@@ -33,7 +33,7 @@
    "tchaikovsky"
   ],
   "verified": "2026-12-02", "recheck_2026_12_02": "Claude in Chrome 2026-12-02: Teatro Cervantes page: jueves 17 dic 20.00 h (also 18 dic 20.00 h), Comprar entradas, prices A 36 / B 27 / C 20 / D 12",
-  "via": "Claude, built-in browser 2026-11-15",
+  "via": "Claude, Sofia's Edge 2026-12-02 (page re-opened: date, prices and Comprar entradas live, no bot check)",
   "why": "Teatro Cervantes own page: jueves 17 + viernes 18 diciembre 20.00 h, A 36 EUR..D 12 EUR, Comprar entradas live. The previous link (temporada-2025-26/...-2036) was LAST SEASON (June 2026) = wrong event; fixed via TICKET_OVERRIDES. Non-commissioned box office."
  },
  "maria pelae navidad flamenca a lo pelae|2026-12-19": {
@@ -44,7 +44,7 @@
    "pel"
   ],
   "verified": "2026-12-02", "recheck_2026_12_02": "Claude in Chrome 2026-12-02: Teatro Cervantes page: sabado 19 dic 20.30 h, Comprar entradas, prices A 45 / B 33 / C 25 / D 15",
-  "via": "Claude, built-in browser 2026-11-15",
+  "via": "Claude, Sofia's Edge 2026-12-02 (page re-opened: date, prices and Comprar entradas live, no bot check)",
   "why": "Teatro Cervantes own page: sabado 19 diciembre 20.30 h, A 45 EUR..D 15 EUR, Comprar entradas live. Non-commissioned box office."
  },
  "alejandro estrada zambomba en navidad|2026-12-22": {
