@@ -1,0 +1,65 @@
+{
+  "_readme": "HAND-APPROVED acts for the public Wikipedia Trending page (/<lang>/trending/). Sofia approved 2026-12-02. An act is shown ONLY if the pageview log (Tools/mles/spotifyproxy_wiki_log.csv) tracks this exact article (wiki_article column); any mismatch = act skipped (fail-closed). Excluded on purpose: Ultraligera (es-wiki article is the aircraft), Pecos/Rodrigo Cuevas/Michael Foster (article title unresolved), composers Hans Zimmer/John Williams/Ennio Morricone (measure the composer, not our concerts). Add an act only after checking its article by hand.",
+  "acts": [
+    {
+      "name": "Alejandro Sanz",
+      "article": "Alejandro_Sanz"
+    },
+    {
+      "name": "Alice Cooper",
+      "article": "Alice_Cooper"
+    },
+    {
+      "name": "Take That",
+      "article": "Take_That"
+    },
+    {
+      "name": "Bryan Adams",
+      "article": "Bryan_Adams"
+    },
+    {
+      "name": "Raphael",
+      "article": "Raphael_(cantante)"
+    },
+    {
+      "name": "La Oreja de Van Gogh",
+      "article": "La_Oreja_de_Van_Gogh"
+    },
+    {
+      "name": "Craig David",
+      "article": "Craig_David"
+    },
+    {
+      "name": "Melendi",
+      "article": "Melendi"
+    },
+    {
+      "name": "Benjamin Clementine",
+      "article": "Benjamin_Clementine"
+    },
+    {
+      "name": "David Bisbal",
+      "article": "David_Bisbal"
+    },
+    {
+      "name": "Lucho RK",
+      "article": "Lucho_RK"
+    },
+    {
+      "name": "Camilo",
+      "article": "Camilo_(cantante)"
+    },
+    {
+      "name": "Jay Wheeler",
+      "article": "Jay_Wheeler"
+    },
+    {
+      "name": "Dani Martín",
+      "article": "Dani_Martín"
+    },
+    {
+      "name": "Luis Fonsi",
+      "article": "Luis_Fonsi"
+    }
+  ]
+}
