@@ -286,15 +286,6 @@
       "note": "BF ROUND 2 re-audit 2026-11-26 (Sofia: Fever promos still on after our 25 Nov end). Queen vs The Beatles. Fever date picker read for every date; per-date percent in \"pct\". Multi-session dates may differ by session (not split)."
     },
     {
-      "sku": "653967",
-      "from": "2026-11-18",
-      "to": "2026-12-02",
-      "pct": {
-        "2027-02-26": 20
-      },
-      "note": "BF ROUND 2 re-audit 2026-11-26 (Sofia: Fever promos still on after our 25 Nov end). La La Love You Paris 15. Fever date picker read for every date; per-date percent in \"pct\". Multi-session dates may differ by session (not split)."
-    },
-    {
       "sku": "364214",
       "from": "2026-11-18",
       "to": "2026-12-02",
