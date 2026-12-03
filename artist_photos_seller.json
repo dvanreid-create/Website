@@ -1231,12 +1231,12 @@
 },
 "concierto-extraordinario-de-ano-nuevo": {
 "url": "",
-"t": 1794984243.580566,
+"t": 1796267181.4949098,
 "src": ""
 },
 "mestiza-presents-sacro-by-kokun": {
 "url": "",
-"t": 1794984244.598932,
+"t": 1796267213.1416392,
 "src": ""
 },
 "tributo-de-alejandro-sanz": {
@@ -1516,17 +1516,17 @@
 },
 "farru": {
 "url": "",
-"t": 1794984243.7337139,
+"t": 1796267181.619391,
 "src": ""
 },
 "la-mejor-musica-de-cine": {
 "url": "",
-"t": 1794984243.8407464,
+"t": 1796267197.969935,
 "src": ""
 },
 "rancapino": {
 "url": "",
-"t": 1794984244.6944265,
+"t": 1796267213.3990467,
 "src": ""
 },
 "ballet-of-lights-the-sleeping-beauty-in-a-dazzling-show": {
@@ -1682,6 +1682,51 @@
 "argentina": {
 "url": "",
 "t": 1796193700.7543101,
+"src": ""
+},
+"blake": {
+"url": "https://bandit-tickets-production-public-eu-ireland.s3.amazonaws.com/event-images/1787825559-274bf797-b121-4210-a792-8938dee1131a-event-274bf797-b121-4210-a792-8938dee1131a.jpeg",
+"t": 1796267179.777436,
+"src": "https://bandit.tickets/en/event/blake-shaolin-monkey-la-trinchera-malaga"
+},
+"carmina-burana-de-orff-requiem-de-mozart": {
+"url": "",
+"t": 1796267179.9134262,
+"src": ""
+},
+"cervatana": {
+"url": "https://applications-media.feverup.com/image/upload/f_auto,ar_15:8,c_fill/fever2/plan/photo/b989028e-be39-11f1-b65c-1ad4de46d6d0.png",
+"t": 1796267180.7218661,
+"src": "https://feverup.com/m/677139"
+},
+"funambulista": {
+"url": "",
+"t": 1796267196.733922,
+"src": ""
+},
+"la-la-love-you": {
+"url": "https://applications-media.feverup.com/image/upload/f_auto,ar_15:8,c_fill/fever2/plan/photo/0ff84774-599f-11f1-b141-ee2a4135a7f2.png",
+"t": 1796267197.681436,
+"src": "https://feverup.com/m/653967"
+},
+"la-maravillosa-tienda-de-juguetes-de-papa-noel": {
+"url": "",
+"t": 1796267197.8273625,
+"src": ""
+},
+"levitants": {
+"url": "",
+"t": 1796267213.0046527,
+"src": ""
+},
+"musical-we-will-rock-you": {
+"url": "",
+"t": 1796267213.2609403,
+"src": ""
+},
+"splean": {
+"url": "",
+"t": 1796267228.431324,
 "src": ""
 }
 }
