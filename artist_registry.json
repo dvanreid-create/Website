@@ -4254,5 +4254,21 @@
 "https://www.giglon.com/web/guest/todos?idEvent=la-maravillosa-tienda-de-juguetes-de-papa-noel-2"
 ],
 "genre": "mixed"
+},
+"belen-aguilera": {
+"name": "Belén Aguilera",
+"mles": 0.0,
+"links": [
+"https://www.unientradas.es/es/espectaculo/belen-aguilera/26-27AguileraB"
+],
+"genre": "classical"
+},
+"nacho-loring-noneto": {
+"name": "Nacho Loring Noneto",
+"mles": 0.0,
+"links": [
+"https://www.unientradas.es/es/espectaculo/nacho-loring-noneto/loring"
+],
+"genre": "jazz"
 }
 }

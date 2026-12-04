@@ -1,6 +1,6 @@
 {
   "_comment": "Auto-written by fever_scrape.py each sweep; read by build_site.py's fever_unbuyable() gate. {sku:[buyable ISO dates]}, []=off sale.",
-  "generated": "2026-12-03",
+  "generated": "2026-12-04",
   "buyable": {
     "266775": [],
     "405945": [],
@@ -37,8 +37,7 @@
       "2026-12-18"
     ],
     "404641": [
-      "2027-01-17",
-      "2027-02-14"
+      "2027-01-17"
     ],
     "466621": [],
     "518175": [],
