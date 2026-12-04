@@ -4278,5 +4278,21 @@
 "https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Fsiempre-heroes-entradas%2F1517415792"
 ],
 "genre": "rock"
+},
+"siempre-asi": {
+"name": "Siempre Así",
+"mles": 0.0,
+"links": [
+"https://www.malagaentradas.com/?entradas=siempre-asi-a-nuestra-manera&eid=3954"
+],
+"genre": "pop"
+},
+"yerai-cortes": {
+"name": "Yerai Cortés",
+"mles": 0.0,
+"links": [
+"https://www.malagaentradas.com/?entradas=yerai-cortes&eid=3948"
+],
+"genre": "flamenco"
 }
 }
