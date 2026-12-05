@@ -1,7 +1,7 @@
 {
   "_comment": "Auto-written by tours_scrape.py each sweep; read by build_site.py for Málaga Tours & More. Tours first (biggest Fever commission).",
-  "generated": "2026-12-04",
-  "count": 111,
+  "generated": "2026-12-05",
+  "count": 110,
   "items": [
     {
       "sku": "194665",
@@ -1472,20 +1472,6 @@
       "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=837667&u=https%3A%2F%2Ffeverup.com%2Fm%2F837667&intsrc=CATF_15532",
       "feat": 0,
       "d": "<empty>"
-    },
-    {
-      "sku": "459773",
-      "n": "The Jury Experience - Death by AI",
-      "c": "games",
-      "cat": "Games",
-      "v": "Málaga",
-      "area": "Málaga",
-      "p": "From €18",
-      "img": "8d859624-90e0-11f1-a9d4-a233f6906938.jpg",
-      "url": "https://feverup.com/m/459773/en",
-      "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=459773&u=https%3A%2F%2Ffeverup.com%2Fm%2F459773&intsrc=CATF_15532",
-      "feat": 0,
-      "d": "You have been called for jury duty in Málaga. In this live theater show, you decide the fate of the accused - get your tickets!"
     },
     {
       "sku": "813144",

@@ -1,5 +1,7 @@
 {
  "_comment": "Events auto-removed by verify_ticket_links.py because their ticket link did not resolve to that event's buying page. Rebuilt every run; an event returns once its link verifies.",
- "generated": "2026-12-04",
- "drops": {}
+ "generated": "2026-12-05",
+ "drops": {
+  "Raúl el Balilla — Zambomba Flamenca": "CANNOT_FIX — no verifiable buy page (search failed (Command '['claude', '-p', 'Event: Raúl el Balilla — Zambomba Flamenca\\nVenue: Teatro Manuel España\\nDate: 20"
+ }
 }

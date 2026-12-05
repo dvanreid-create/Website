@@ -60,7 +60,7 @@
    "venue": "Anantara Villa Padierna Palace Benahavís Marbella Resort",
    "mapped_in_window": 0,
    "matched": 0,
-   "calendar_in_window": 8,
+   "calendar_in_window": 6,
    "latest_mapped": "2026-11-13",
    "always_on": false,
    "verdict": "ok"
@@ -78,7 +78,7 @@
    "venue": "Ayuntamiento de Benalmádena",
    "mapped_in_window": 5,
    "matched": 5,
-   "calendar_in_window": 14,
+   "calendar_in_window": 6,
    "latest_mapped": "2026-12-22",
    "always_on": false,
    "verdict": "ok"
@@ -177,7 +177,7 @@
    "venue": "Salón Real del Gran Hotel Miramar",
    "mapped_in_window": 0,
    "matched": 0,
-   "calendar_in_window": 15,
+   "calendar_in_window": 16,
    "latest_mapped": "2026-10-04",
    "always_on": true,
    "verdict": "ok"
@@ -213,7 +213,7 @@
    "venue": "Málaga",
    "mapped_in_window": 12,
    "matched": 12,
-   "calendar_in_window": 50,
+   "calendar_in_window": 60,
    "latest_mapped": "2027-12-12",
    "always_on": false,
    "verdict": "ok"
