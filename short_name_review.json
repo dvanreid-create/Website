@@ -1,5 +1,15 @@
 {
- "generated": "2026-11-28",
- "checked": 0,
- "flagged": []
+ "generated": "2026-12-05",
+ "checked": 2,
+ "flagged": [
+  {
+   "slug": "haze",
+   "name": "Haze",
+   "article": "https://es.wikipedia.org/wiki/Purple_Haze",
+   "reason": "wikidata: not a musical entity (obra de composición musical, musical work/composition | )",
+   "wikidata": "Q1241630",
+   "desc": "original song written and composed by Jimi Hendrix",
+   "act_genre": "urban"
+  }
+ ]
 }
