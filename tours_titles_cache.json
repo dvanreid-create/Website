@@ -2561,16 +2561,15 @@
     }
   },
   "viator:158724P4": {
-    "h": "fbe6def8502b50b6eb921484b4d84d45",
+    "h": "9bda21c8cd0624284ab6955be415b468",
     "names": {
-      "en": "TRANSFER MALAGA AIRPORT from OR to MARBELLA-PRICE ALL INCLUSIVE",
-      "es": "TRASLADO AEROPUERTO DE MALAGA desde O hacia MARBELLA - PRECIO TODO INCLUIDO",
-      "de": "TRANSFER FLUGHAFEN MALAGA von ODER nach MARBELLA – PREIS ALL INCLUSIVE",
-      "fr": "TRANSFERT AÉROPORT DE MALAGA DEPUIS OU VERS MARBELLA - PRIX TOUT INCLUS",
-      "sv": "TRANSFER MALAGA FLYGPLATS från ELLER till MARBELLA – PRIS ALLT INKLUDERAT",
-      "no": "TRANSPORT MALAGA LUFTHAVN fra ELLER til MARBELLA – PRIS ALT INKLUDERT",
-      "da": "TRANSFER MALAGA LUFTHAVN fra ELLER til MARBELLA - PRIS ALT INKLUDERET",
-      "fi": "KULJETUS MALAGAN LENTOKENTTÄ MARBELLAAN TAI SIELTÄ - HINTA KAIKKI SISÄLTYY"
+      "en": "Transfer Malaga Airport From or to Marbella - Price All Inclusive",
+      "es": "Traslado desde/hacia el Aeropuerto de Malaga a Marbella - Precio Todo Incluido",
+      "de": "Transfer Malaga Flughafen von oder nach Marbella - Preis Alles Inklusive",
+      "sv": "Transfer Malaga Flygplats Till eller Från Marbella - Pris Allt Inkluderat",
+      "no": "Transfer fra Malaga lufthavn til eller fra Marbella - Alt inkludert pris",
+      "da": "Transfer Malaga Flyveplads Fra eller til Marbella - Pris Alt Inklusive",
+      "fi": "Siirto Malagan lentokentältä tai sinne Marbellaan - hinta kaikki sisältyy"
     }
   },
   "viator:113762P2": {
@@ -10413,16 +10412,15 @@
     }
   },
   "viator:5682404P3": {
-    "h": "d39f3168d980b9c8a2a3939134589693",
+    "h": "37d95ac9adf58e308661050ce61eab47",
     "names": {
-      "en": "Malaga Small Group El Saltillo Hike With Tapas",
-      "es": "Senderismo en Grupo Pequeño por El Saltillo en Malaga con Tapas",
-      "de": "Malaga Kleine Gruppe El Saltillo Wanderung mit Tapas",
-      "fr": "Malaga : randonnée en petit groupe à El Saltillo avec tapas",
-      "sv": "Liten grupp: El Saltillo-vandring i Malaga med tapas",
-      "no": "Malaga liten gruppe El Saltillo-vandring med tapas",
-      "da": "Malaga Lille Gruppe El Saltillo Vandretur med Tapas",
-      "fi": "Malagan pieni ryhmä: El Saltillo -vaellus tapasten kera"
+      "en": "Hike to a Canyon Bridge & Enjoy Spanish Tapas",
+      "es": "Senderismo hasta un Puente sobre un Cañón y Disfruta de Tapas Españolas",
+      "de": "Wanderung zu einer Canyon-Brücke & Spanische Tapas genießen",
+      "sv": "Vandring till en Canyon-bro & Njut av Spanska Tapas",
+      "no": "Vandring til en canyonbro og nyt spansk tapas",
+      "da": "Vandretur til en Kløftbro & Nyd Spansk Tapas",
+      "fi": "Vaellus kanjonin sillalle ja espanjalaisia tapaksia nauttimaan"
     }
   },
   "viator:128285P1214": {
@@ -23943,6 +23941,18 @@
       "no": "Ronda skattejakt og høydepunkter – selvguidet vandretur",
       "da": "Rondas skattejagt og highlights – selvguidet gåtur",
       "fi": "Rondan aarrejahti ja kohokohdat – itseopastettu kävelykierros"
+    }
+  },
+  "viator:178424P291": {
+    "h": "76f0ec55352a1afd1043bddcb410b1b0",
+    "names": {
+      "en": "Marbella Scavenger Hunt and Highlights Self-Guided Walking Tour",
+      "es": "Búsqueda del Tesoro y Lo Más Destacado de Marbella - Tour Autoguiado a Pie",
+      "de": "Marbella Schnitzeljagd und Highlights Selbstgeführte Wandertour",
+      "sv": "Marbella Skattjakt och Höjdpunkter Självguidad Vandringstur",
+      "no": "Marbella skattejakt og høydepunkter - selvguidet vandretur",
+      "da": "Marbella Skattejagt og Highlights Selvguidet Gåtur",
+      "fi": "Marbellan aarrejahti ja kohokohdat - itseohjattu kävelykierros"
     }
   }
 }
