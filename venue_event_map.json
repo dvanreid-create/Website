@@ -1772,6 +1772,13 @@
    "complete": false,
    "gate": false,
    "acts": {
+    "raya real": {
+     "url": "https://emotionalevents.es/concierto/raya-real-estepona-20-de-diciembre/",
+     "prefer": "map",
+     "date": "20/12/2026",
+     "time": "20:00",
+     "why": "TIME FIX 2026-12-07 (Sofia, town hall check). Sweep calendar said 21:00; the seller page (emotionalevents.es, read 7 Dec) says Inicio del concierto 20:00h, Teatro Auditorio Felipe VI, 20 Dec 2026, and the Estepona Navidad programme (estepona.es/agenda/programa-de-actividades-culturales-y-de-ocio-para-navidad) also says 20:00. Retire after 20 Dec."
+    },
     "michael s legacy": {
      "url": "https://conciertos.club/malaga/conciertos/115860-michael-s-legacy-tributo-a-michael-jackson",
      "prefer": "map",
@@ -1827,12 +1834,6 @@
      "time": "20:30",
      "venue_name": "Aidalai — Tributo a Mecano",
      "why": "TIME-ONLY ENTRY, ADDED 2026-10-14 (Sofia). Aidalai, Tributo a Mecano, Sat 28 Nov 2026, Teatro ESAD, Málaga (ECI). The calendar row had no start time (ECI page says check calendar); 20:30 is the time on the show poster (Sofia 2026-10). This block is complete:false and not backfill-eligible, so it cannot inject a card; build_site's venue_time_override only stamps the time on the existing row with the exact date 2026-11-28. Retire after 2026-11-28."
-    },
-    "raya real": {
-     "url": "https://emotionalevents.es/concierto/raya-real-estepona-20-de-diciembre/",
-     "prefer": "map",
-     "date": "20/12/2026",
-     "why": "AUTO-REPAIRED 2026-11-09 by verify_ticket_links: prior link failed; this buy page was web-searched and passed the same verification (event page, tokens, year, not a homepage)."
     }
    }
   },

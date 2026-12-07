@@ -3440,9 +3440,9 @@
 },
 "concierto-extraordinario-de-ano-nuevo": {
 "name": "Concierto Extraordinario de Año Nuevo",
-"mles": 60.8,
+"mles": 57.8,
 "links": [
-"https://www.unientradas.es/es/espectaculo/concierto-extraordinario-de-ano-nuevo/26-27NuevoConcie"
+"https://www.giglon.com/todos?idEvent=concierto-extraordinario-de-ano-nuevo---orquesta-filarmonica-de-malaga"
 ],
 "genre": "classical"
 },
@@ -3746,7 +3746,8 @@
 "name": "Johann Strauss: Gran Concierto de Año Nuevo",
 "mles": 0.0,
 "links": [
-"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-gran-concierto-de-ano-nuevo-todos-389389KBN35%2F"
+"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-gran-concierto-de-ano-nuevo-todos-389389KBN35%2F",
+"https://www.giglon.com/todos?idEvent=johann-strauss-gran-concierto-de-ano-nuevo-estepona"
 ],
 "genre": "classical"
 },
@@ -4350,5 +4351,37 @@
 "https://www.mientrada.net/evento/ofm-concierto-familia-2027/"
 ],
 "genre": "classical"
+},
+"oh-happy-day": {
+"name": "Oh Happy Day",
+"mles": 52.0,
+"links": [
+"https://www.giglon.com/todos?idEvent=alabama-gospel-choir"
+],
+"genre": "jazz"
+},
+"la-mejor-musica-de-peliculas": {
+"name": "La mejor música de películas",
+"mles": 0.0,
+"links": [
+"https://www.giglon.com/todos?idEvent=la-mejor-musica-de-peliculas---williams-zimmer-estepona"
+],
+"genre": "classical"
+},
+"triana-en-concierto": {
+"name": "Triana en Concierto",
+"mles": 0.0,
+"links": [
+"https://www.giglon.com/todos?idEvent=triana-en-concierto-estepona"
+],
+"genre": "rock"
+},
+"the-very-best-of-dire-straits": {
+"name": "The Very Best of Dire Straits",
+"mles": 0.0,
+"links": [
+"https://www.giglon.com/todos?idEvent=tributo-brothers-inband-the-very-best-of-dire-straits-estepona"
+],
+"genre": "rock"
 }
 }
