@@ -1,6 +1,21 @@
 {
   "clips": [
     {
+      "act": "Revólver",
+      "yt": "aP2S5QpgwuE",
+      "where": "12 Dec · FYCMA, Málaga"
+    },
+    {
+      "act": "André Rieu",
+      "yt": "XPSBLFhz8i8",
+      "where": "18 Jan · Martín Carpena, Málaga"
+    },
+    {
+      "act": "El Barrio",
+      "yt": "x3rTZcA-ut8",
+      "where": "13 Feb · Martín Carpena, Málaga"
+    },
+    {
       "act": "Natos y Waor",
       "yt": "-76svVX5Cd8",
       "where": "7 Dec · Martín Carpena, Málaga"
@@ -9,48 +24,36 @@
       "act": "Jay Wheeler",
       "yt": "Q_gIYp078so",
       "where": "7 Dec · Martín Carpena, Málaga"
-    },
-    {
-      "act": "Revólver",
-      "yt": "aP2S5QpgwuE",
-      "where": "12 Dec · FYCMA, Málaga"
-    },
-    {
-      "act": "Alba Moreno",
-      "yt": "QhtlYy0kPU0",
-      "where": "6 Dec · Sala París 15, Málaga"
     }
   ],
   "thumbs": {
-    "The Flamenco Theater in Malaga: Live the Flamenco Experience": "p1KGdWrrwNE",
-    "Tributo a Leiva Candlelight": "1Iwlkb5yM7g",
-    "Tributo a Hans Zimmer Candlelight": "dcKGN_lTdyM",
+    "Tributo a Hans Zimmer Candlelight": "ek3ez7rS5BQ",
     "Candlelight: Tribute to Hans Zimmer": "c56t7upa8Bk",
-    "Lo Mejor de Ennio Morricone Candlelight": "WQru-L4_kzs",
-    "Tributo a Joan Manuel Serrat Candlelight": "gtn6u1DiVQ4",
-    "Candlelight: Tribute to Joan Manuel Serrat": "adn4oW_xkQo",
-    "Queen vs. ABBA Candlelight": "TeAxmKo2MJ0",
+    "Lo Mejor de Ennio Morricone Candlelight": "ZylbA374VRw",
+    "Tributo a Joan Manuel Serrat Candlelight": "BCBsCUxFP9k",
+    "Candlelight: Tribute to Joan Manuel Serrat": "uEF1Z-TjXgo",
+    "Queen vs. ABBA Candlelight": "YXVQHmS7Iwk",
     "Candlelight: Queen vs. ABBA": "HgzGwKwLmgM",
     "Tributo a Michael Jackson Candlelight": "sOnqjkJTMaA",
     "Candlelight: Tribute to Michael Jackson": "Zi_XLOBDo_Y",
     "Tributo a Bad Bunny Candlelight": "Cr8K88UcO0s",
     "Candlelight: Tribute to Bad Bunny": "_PJvpq8uOZM",
     "Candlelight: Coldplay vs. Ed Sheeran": "blo_DU3Uo7c",
-    "Queen vs. The Beatles Candlelight": "-tJYN-eG1zk",
-    "Lo Mejor de Hans Zimmer Candlelight": "JuSsvM8B4Jc",
-    "Candlelight Premium: Tribute to Hans Zimmer": "KjShkVqz2a4",
-    "Tributo a Phil Collins Candlelight": "Uw-kF7A58HE",
+    "Queen vs. The Beatles Candlelight": "ipDEXJHEfTI",
+    "Lo Mejor de Hans Zimmer Candlelight": "gb07I8zLuMI",
+    "Candlelight Premium: Tribute to Hans Zimmer": "ai4rBRMI6-Q",
+    "Tributo a Phil Collins Candlelight": "Q9ykcFwk4R8",
     "Bauer": "iH6XS_Yxqzc",
-    "Las Cuatro Estaciones de Vivaldi Candlelight": "0RKmN3gOZ3E",
-    "Coldplay vs. Ed Sheeran Candlelight": "dvgZkm1xWPE",
-    "Tributo a Frank Sinatra y Louis Armstrong — The Jazz Room": "qQzdAsjWGPg",
-    "Candlelight: Tributo a Hans Zimmer": "IYOU-vFvzq8",
-    "Candlelight: Tributo a Michael Jackson": "oRdxUFDoQe0",
-    "Candlelight: Coldplay and Imagine Dragons": "k7K_zRKHdMg",
-    "Coldplay e Imagine Dragons Candlelight": "9eTdU9Iu9EM",
-    "Candlelight: Coldplay vs. Imagine Dragons": "WooCR9zMylg",
-    "Candlelight: The Innate Law": "2vuSCv_vCIk",
+    "Las Cuatro Estaciones de Vivaldi Candlelight": "3LiztfE1X7E",
+    "Coldplay vs. Ed Sheeran Candlelight": "eNlFY3MtAZI",
+    "Tributo a Frank Sinatra y Louis Armstrong — The Jazz Room": "JYuyWrkwpok",
+    "Candlelight: Tributo a Hans Zimmer": "2FcZwsbmq3A",
+    "Candlelight: Tributo a Michael Jackson": "PivWY9wn5ps",
+    "Candlelight: Coldplay and Imagine Dragons": "WooCR9zMylg",
+    "Coldplay e Imagine Dragons Candlelight": "nFSDfrZZ8C4",
+    "Candlelight: Coldplay vs. Imagine Dragons": "9eTdU9Iu9EM",
     "Tributo a Ludovico Einaudi Candlelight": "sR2W2scFS4Y",
+    "Tributo a Linkin Park Candlelight": "g2zQiej7aA8",
     "Candlelight Open Air: The Best of Hans Zimmer in Marbella": "c56t7upa8Bk",
     "Candlelight Open Air: The Best of Hans Zimmer": "c56t7upa8Bk",
     "Miguel Ríos": "Rm-yZGvcf2U",
