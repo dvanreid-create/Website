@@ -1,9 +1,9 @@
-=== tours_debug Mon Dec  7 05:29:07 PM UTC 2026 ===
-srchash=a5872e776d42451448707a3840710247
+=== tours_debug Mon Dec  7 06:53:27 PM UTC 2026 ===
+srchash=59a0d7b2be332a45d9556e9272fcc462
 --- rebuild procs ---
 none
 --- tours_rebuild.log (tail 80) ---
-HEAD is now at 8d149218c6 Tours rebuild 2026-12-05T05:28:23Z [vps]
+HEAD is now at b4e7bcef47 Tours rebuild 2026-12-07T05:51:03Z [vps]
 [tours] HOME_ONLY=1 -> rebuild home pages + Top 10 only (no scrape, no copy/i18n, no per-offering pages)
 [tours] area override: 'Off-Road Guided Quad Tour in Costa del Sol from Mijas' 'Marbella' -> 'Mijas'
 [tours] hotel_scores.json overlaid 100 live Booking.com scores (/app/runtime/Website/hotel_scores.json, generated 2026-09-04T05:38:47)
@@ -16,9 +16,9 @@ HEAD is now at 8d149218c6 Tours rebuild 2026-12-05T05:28:23Z [vps]
 [guides] resized boardwalk-senda-litoral.jpg 1200x900 -> 1120x720
 [guides] resized butibamba-lomo-la-cala-de-mijas.jpg 4624x2084 -> 1120x720
 [bygo] gallery self-hosted images: 44 of 62
-[viator] wrote reviews for 782 products -> /_vdata/ (robots-blocked)
-Built 8 languages · 200 landing pages · 1396 tour pages · 28 guide pages · 2128 URLs in sitemap → /app/runtime/tours_repo
+[viator] wrote reviews for 783 products -> /_vdata/ (robots-blocked)
+Built 8 languages · 200 landing pages · 1396 tour pages · 28 guide pages · 2112 URLs in sitemap → /app/runtime/tours_repo
 Experiences: 1396 (featured: 10) · landings: ronda, marbella, benalmadena, fuengirola, torremolinos, malaga-tours, day-trips-from-malaga, walking-tours-malaga, city-tours-malaga, malaga-museums, boat-trips-costa-del-sol, experiences-malaga, family-attractions-malaga, immersive-shows-malaga, food-drink-malaga, games-mystery-malaga, cinema-malaga, sports-adventure-malaga, wellness-spa-malaga, workshops-malaga, water-sports-malaga, transportation-malaga, musicals-theatre-malaga, nerja-tours, flamenco-shows-malaga
 To github.com:dvanreid-create/malagatoursandmore.git
-   8d149218c6..312c9f9f69  main -> main
+   b4e7bcef47..1397f00b8c  main -> main
 [tours] push complete -> Netlify deploys any new commit (~1-2 min)

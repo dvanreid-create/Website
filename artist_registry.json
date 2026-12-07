@@ -4383,5 +4383,21 @@
 "https://www.giglon.com/todos?idEvent=tributo-brothers-inband-the-very-best-of-dire-straits-estepona"
 ],
 "genre": "rock"
+},
+"in-the-mood-of-glenn-miller": {
+"name": "In the Mood of Glenn Miller",
+"mles": 0.0,
+"links": [
+"https://atlanticjazzlab.org/glenn-miller-malaga"
+],
+"genre": "jazz"
+},
+"sienna": {
+"name": "Sienna",
+"mles": 0.0,
+"links": [
+"https://www.baila.fm/ca/esdeveniment/sienna-gira-lince-malaga-2027"
+],
+"genre": "pop"
 }
 }
