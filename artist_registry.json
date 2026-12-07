@@ -4411,5 +4411,45 @@
 "https://ticketandroll.com/evento/guiu-cortes-vs-el-nino-de-la-hipoteca-en-malaga-11-Dec"
 ],
 "genre": "pop"
+},
+"astray-valley": {
+"name": "Astray Valley",
+"mles": 0.0,
+"links": [
+"https://entrance.es/es/events/astray-valley-en-malaga"
+],
+"genre": "rock"
+},
+"sarria": {
+"name": "Sarria",
+"mles": 0.0,
+"links": [
+"https://www.redentradas.com/?entradas=sarria&eid=3806"
+],
+"genre": "rock"
+},
+"carino": {
+"name": "Cariño",
+"mles": 0.0,
+"links": [
+"https://www.enterticket.es/eventos/concierto-carino-malaga-sala-trinchera-viernes-12-de-febrero-309081"
+],
+"genre": "pop"
+},
+"triangulo-de-amor-bizarro": {
+"name": "Triángulo de Amor Bizarro",
+"mles": 0.0,
+"links": [
+"https://www.enterticket.es/eventos/concierto-triangulo-de-amor-bizarro-malaga-sala-trinchera-sabado-20-de-febrero-2"
+],
+"genre": "rock"
+},
+"novena-sinfonia-y-concierto-de-aranjuez": {
+"name": "Novena Sinfonía y Concierto de Aranjuez",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-novena-sinfonia-c-aranjuez-todos-10281028KBN35%2F"
+],
+"genre": "classical"
 }
 }
