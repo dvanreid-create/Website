@@ -2569,7 +2569,8 @@
       "sv": "Transfer Malaga Flygplats Till eller Från Marbella - Pris Allt Inkluderat",
       "no": "Transfer fra Malaga lufthavn til eller fra Marbella - Alt inkludert pris",
       "da": "Transfer Malaga Flyveplads Fra eller til Marbella - Pris Alt Inklusive",
-      "fi": "Siirto Malagan lentokentältä tai sinne Marbellaan - hinta kaikki sisältyy"
+      "fi": "Siirto Malagan lentokentältä tai sinne Marbellaan - hinta kaikki sisältyy",
+      "fr": "Transfert aéroport de Malaga depuis/vers Marbella - Prix tout compris"
     }
   },
   "viator:113762P2": {
@@ -10420,7 +10421,8 @@
       "sv": "Vandring till en Canyon-bro & Njut av Spanska Tapas",
       "no": "Vandring til en canyonbro og nyt spansk tapas",
       "da": "Vandretur til en Kløftbro & Nyd Spansk Tapas",
-      "fi": "Vaellus kanjonin sillalle ja espanjalaisia tapaksia nauttimaan"
+      "fi": "Vaellus kanjonin sillalle ja espanjalaisia tapaksia nauttimaan",
+      "fr": "Randonnée jusqu'à un pont dans un canyon et dégustation de tapas espagnoles"
     }
   },
   "viator:128285P1214": {
@@ -22501,16 +22503,15 @@
     }
   },
   "viator:5651819P18": {
-    "h": "f12aab4dae001677eb54e912e24d8e16",
+    "h": "46d31491e660c4f2d1c6ad30490c1ece",
     "names": {
-      "en": "Marbella to Tangier: All-Inclusive Private Luxury Day Trip",
-      "es": "Marbella a Tanger: Excursión de un día de lujo todo incluido y privada",
-      "de": "Marbella nach Tanger: All-Inclusive private Luxus-Tagestour",
-      "fr": "Marbella à Tanger : excursion privée de luxe tout compris à la journée",
-      "sv": "Marbella till Tanger: Allt ingår, privat lyxig dagsutflykt",
-      "no": "Marbella til Tangier: Privat luksusdagstur, alt inkludert",
-      "da": "Marbella til Tangier: All-Inclusive privat luksus dagstur",
-      "fi": "Marbella–Tanger: All-Inclusive yksityinen luksuspäiväretki"
+      "en": "All-Inclusive Private Tangier Day Trip from Marbella",
+      "es": "Excursión Privada de Un Día Todo Incluido a Tánger desde Marbella",
+      "de": "All-Inclusive Private Tagesausflug nach Tanger ab Marbella",
+      "fr": "Excursion privée tout compris à Tanger à la journée depuis Marbella",
+      "sv": "All-Inclusive Privat Dagstur till Tanger från Marbella",
+      "no": "All-Inclusive Privat Dagstur til Tanger fra Marbella",
+      "da": "All-Inclusive Privat Dagstur til Tanger fra Marbella"
     }
   },
   "viator:5607081P14": {
@@ -22696,16 +22697,15 @@
     }
   },
   "viator:5651819P14": {
-    "h": "b83ad51139a957b686a82421af05f45f",
+    "h": "3ebdb81d57d4efccbd02e78b48e48d7a",
     "names": {
-      "en": "Malaga to Tangier: All-Inclusive Private luxury Day Trip",
-      "es": "Malaga a Tanger: Excursión de un día de lujo todo incluido y privada",
-      "de": "Malaga nach Tanger: All-Inclusive private Luxus-Tagestour",
-      "fr": "Malaga à Tanger : excursion privée de luxe tout compris à la journée",
-      "sv": "Malaga till Tanger: Allt ingår, privat lyxig dagsutflykt",
-      "no": "Malaga til Tangier: Privat luksusdagstur, alt inkludert",
-      "da": "Malaga til Tangier: All-Inclusive privat luksus dagstur",
-      "fi": "Malaga–Tanger: All-Inclusive yksityinen luksuspäiväretki"
+      "en": "All-Inclusive Private Tangier Day Trip from Malaga",
+      "es": "Excursión Privada de Un Día Todo Incluido a Tánger desde Málaga",
+      "de": "All-Inclusive Private Tagesausflug nach Tanger ab Malaga",
+      "fr": "Excursion privée tout compris à Tanger à la journée depuis Malaga",
+      "sv": "All-Inclusive Privat Dagstur till Tanger från Malaga",
+      "no": "All-Inclusive Privat Dagstur til Tanger fra Malaga",
+      "da": "All-Inclusive Privat Dagstur til Tanger fra Malaga"
     }
   },
   "viator:9470P125": {
@@ -22748,16 +22748,15 @@
     }
   },
   "viator:5651819P16": {
-    "h": "41653802eb920c2d068820ba99435427",
+    "h": "a3fe2cf9ae9859c9e8e41d0b18508098",
     "names": {
-      "en": "Estepona to Tangier: All-Inclusive private luxury Day Trip",
-      "es": "Estepona a Tanger: Excursión de un día de lujo todo incluido y privada",
-      "de": "Estepona nach Tanger: All-Inclusive private Luxus-Tagestour",
-      "fr": "Estepona à Tanger : excursion privée de luxe tout compris à la journée",
-      "sv": "Estepona till Tanger: Allt ingår, privat lyxig dagsutflykt",
-      "no": "Estepona til Tangier: Privat luksusdagstur, alt inkludert",
-      "da": "Estepona til Tangier: All-Inclusive privat luksus dagstur",
-      "fi": "Estepona–Tanger: All-Inclusive yksityinen luksuspäiväretki"
+      "en": "All-Inclusive Private Tangier Day Trip from Estepona",
+      "es": "Excursión Privada de Un Día Todo Incluido a Tánger desde Estepona",
+      "de": "All-Inclusive Private Tagesausflug nach Tanger ab Estepona",
+      "fr": "Excursion privée tout compris à Tanger à la journée depuis Estepona",
+      "sv": "All-Inclusive Privat Dagstur till Tanger från Estepona",
+      "no": "All-Inclusive Privat Dagstur til Tanger fra Estepona",
+      "da": "All-Inclusive Privat Dagstur til Tanger fra Estepona"
     }
   },
   "viator:412164P170": {
@@ -23952,7 +23951,8 @@
       "sv": "Marbella Skattjakt och Höjdpunkter Självguidad Vandringstur",
       "no": "Marbella skattejakt og høydepunkter - selvguidet vandretur",
       "da": "Marbella Skattejagt og Highlights Selvguidet Gåtur",
-      "fi": "Marbellan aarrejahti ja kohokohdat - itseohjattu kävelykierros"
+      "fi": "Marbellan aarrejahti ja kohokohdat - itseohjattu kävelykierros",
+      "fr": "Chasse au trésor à Marbella et visite guidée à pied en autonomie des incontournables"
     }
   }
 }
