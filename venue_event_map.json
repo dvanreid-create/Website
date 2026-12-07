@@ -1779,6 +1779,12 @@
      "time": "20:00",
      "why": "TIME FIX 2026-12-07 (Sofia, town hall check). Sweep calendar said 21:00; the seller page (emotionalevents.es, read 7 Dec) says Inicio del concierto 20:00h, Teatro Auditorio Felipe VI, 20 Dec 2026, and the Estepona Navidad programme (estepona.es/agenda/programa-de-actividades-culturales-y-de-ocio-para-navidad) also says 20:00. Retire after 20 Dec."
     },
+    "josema garcia hormigo": {
+     "url": "https://malagapress.com/costa-del-sol-occidental/estepona/estepona-programacion-cultural-otono-bcc",
+     "date": "18/12/2026",
+     "time": "19:30",
+     "why": "TIME ADDED 2026-12-07 (Sofia, town hall check). Estepona Navidad programme (estepona.es/agenda/programa-de-actividades-culturales-y-de-ocio-para-navidad, read 7 Dec): 'viernes 18, a las 19:30 horas ... El compositor al piano ... Josema Garcia Hormigo', Mirador del Carmen (= Biblioteca de Culturas Contemporaneas, Centro Cultural Mirador del Carmen). Link unchanged. Retire after 18 Dec."
+    },
     "michael s legacy": {
      "url": "https://conciertos.club/malaga/conciertos/115860-michael-s-legacy-tributo-a-michael-jackson",
      "prefer": "map",
