@@ -995,7 +995,11 @@
 },
 "angela-hoodoo": {
 "name": "Ángela Hoodoo",
-"mles": 59.5
+"mles": 59.5,
+"links": [
+"https://entradium.com/events/concierto-de-angela-hoodoo"
+],
+"genre": "folk-&-country"
 },
 "may-day": {
 "name": "May Day",
@@ -4397,6 +4401,14 @@
 "mles": 0.0,
 "links": [
 "https://www.baila.fm/ca/esdeveniment/sienna-gira-lince-malaga-2027"
+],
+"genre": "pop"
+},
+"guiu-cortes-vs-el-nino-de-la-hipoteca": {
+"name": "Guiu Cortés vs El Niño de la Hipoteca",
+"mles": 0.0,
+"links": [
+"https://ticketandroll.com/evento/guiu-cortes-vs-el-nino-de-la-hipoteca-en-malaga-11-Dec"
 ],
 "genre": "pop"
 }
