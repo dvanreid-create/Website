@@ -1306,17 +1306,17 @@
 },
 "alejandro-estrada": {
 "url": "",
-"t": 1795418611.4508336,
+"t": 1796699572.3370976,
 "src": ""
 },
 "band-of-gypsys": {
 "url": "",
-"t": 1795418612.123395,
+"t": 1796699574.4077084,
 "src": ""
 },
 "bauer": {
 "url": "",
-"t": 1795418612.9194002,
+"t": 1796699575.2268882,
 "src": ""
 },
 "continental-lovers": {
@@ -1326,12 +1326,12 @@
 },
 "ennio-morricone-nino-rota": {
 "url": "",
-"t": 1795418613.8495805,
+"t": 1796699576.700076,
 "src": ""
 },
 "film-symphony-orchestra": {
 "url": "",
-"t": 1795418613.9051406,
+"t": 1796699576.7664824,
 "src": ""
 },
 "karelia-trio": {
@@ -1341,17 +1341,17 @@
 },
 "kurt-elling-yellowjackets-celebrate-weather-report": {
 "url": "",
-"t": 1795418614.5690966,
+"t": 1796699581.2873664,
 "src": ""
 },
 "maria-pelae": {
 "url": "",
-"t": 1795418617.3324296,
+"t": 1796699583.9927018,
 "src": ""
 },
 "mestizaje": {
 "url": "",
-"t": 1795418618.6498015,
+"t": 1796699585.2680387,
 "src": ""
 },
 "miguel-company": {
@@ -1371,7 +1371,7 @@
 },
 "robin-torres": {
 "url": "",
-"t": 1795418618.8063164,
+"t": 1796699587.9730742,
 "src": ""
 },
 "zambomba": {
@@ -1561,17 +1561,17 @@
 },
 "50-aniversario-banda-gibraljaire": {
 "url": "",
-"t": 1795418611.351619,
+"t": 1796699572.2663803,
 "src": ""
 },
 "concierto-navidad-solidaria": {
 "url": "",
-"t": 1795418613.627555,
+"t": 1796699576.5572495,
 "src": ""
 },
 "los-zigarros": {
 "url": "",
-"t": 1795418617.2007537,
+"t": 1796699583.9223375,
 "src": ""
 },
 "razz": {
@@ -1767,6 +1767,86 @@
 "concierto-ofm-programa-7": {
 "url": "",
 "t": 1796539406.8452158,
+"src": ""
+},
+"angela-hoodoo": {
+"url": "",
+"t": 1796699573.04674,
+"src": ""
+},
+"astray-valley": {
+"url": "",
+"t": 1796699573.7534668,
+"src": ""
+},
+"carino": {
+"url": "",
+"t": 1796699575.9110167,
+"src": ""
+},
+"guadalupe-plata": {
+"url": "",
+"t": 1796699577.807531,
+"src": ""
+},
+"guiu-cortes-vs-el-nino-de-la-hipoteca": {
+"url": "https://ticketandroll.com/storage/357376/conversions/WhatsApp-Image-2025-08-06-at-07.24.20-(1)-large_card.jpg",
+"t": 1796699579.0327368,
+"src": "https://ticketandroll.com/evento/guiu-cortes-vs-el-nino-de-la-hipoteca-en-malaga-11-Dec"
+},
+"heat-pro-future-xmas-nochebuena": {
+"url": "https://www.monsterticket.es/images/carteles/future-xmas-nochebuena.jpg",
+"t": 1796699579.9004812,
+"src": "https://www.monsterticket.com/evento/future-xmas-nochebuena"
+},
+"in-the-mood-of-glenn-miller": {
+"url": "https://atlanticjazzlab.org/assets/glenn-miller/malaga-cuadrada.jpg",
+"t": 1796699580.6334097,
+"src": "https://atlanticjazzlab.org/glenn-miller-malaga"
+},
+"la-mejor-musica-de-peliculas": {
+"url": "",
+"t": 1796699581.3523934,
+"src": ""
+},
+"laporte": {
+"url": "",
+"t": 1796699582.039181,
+"src": ""
+},
+"novena-sinfonia-y-concierto-de-aranjuez": {
+"url": "",
+"t": 1796699585.3943853,
+"src": ""
+},
+"ofm-concierto-en-familia": {
+"url": "https://www.mientrada.net/wp-content/uploads/2022/08/Cartel-Concierto-familia-2027.jpg",
+"t": 1796699587.810318,
+"src": "https://www.mientrada.net/evento/ofm-concierto-familia-2027/"
+},
+"oh-happy-day": {
+"url": "",
+"t": 1796699587.838515,
+"src": ""
+},
+"sienna": {
+"url": "https://pro-01-assets-weu-pro-cdne.azureedge.net/Organization/133dd3bf-c639-4e13-91e2-ed7f9851ef3f/Event/a90e7b84-7e0c-4848-9a72-3849c3c01b39/FanPage_Cover_Image/ES.jpeg?v=9fa0d7236fb085ce8f003403912971b3f031d8a08f62753ad40d78a35ce9e4b1",
+"t": 1796699588.8947582,
+"src": "https://www.baila.fm/ca/esdeveniment/sienna-gira-lince-malaga-2027"
+},
+"the-very-best-of-dire-straits": {
+"url": "",
+"t": 1796699588.9190614,
+"src": ""
+},
+"triana-en-concierto": {
+"url": "",
+"t": 1796699588.9425046,
+"src": ""
+},
+"triangulo-de-amor-bizarro": {
+"url": "",
+"t": 1796699589.609339,
 "src": ""
 }
 }
