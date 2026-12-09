@@ -1,5 +1,5 @@
-=== tours_debug Tue Dec  8 08:16:30 PM UTC 2026 ===
-srchash=458258a3dc263054cc3fc3d444ad03c7
+=== tours_debug Wed Dec  9 03:21:56 AM UTC 2026 ===
+srchash=efd6154cb892771c2d399e07b980071d
 --- rebuild procs ---
 none
 --- tours_rebuild.log (tail 80) ---
