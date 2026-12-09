@@ -2669,17 +2669,6 @@
      "city": "Málaga",
      "why": "ADDED 2026-11-03 (weekly vendor gap check). Browser-confirmed on Enterticket event 449183: Sat 19 Dec 2026, Sala Leblón, Málaga, from 13.20 EUR, in stock. NO START TIME on the page (00:00 placeholder) - left blank."
     },
-    "mestiza presents sacro by kokun": {
-     "url": "https://www.enterticket.es/eventos/mestiza-presents-sacro-by-kokun-247056",
-     "prefer": "map",
-     "date": "25/12/2026",
-     "price": "22 EUR",
-     "venue": "Auditorio Municipal Príncipe de Asturias",
-     "venue_name": "Mestiza presents Sacro by Kokun",
-     "genre": "Mixed",
-     "city": "Torremolinos",
-     "why": "ADDED 2026-11-03 (weekly vendor gap check). Browser-confirmed on Enterticket event 247056: Fri 25 Dec 2026, Auditorio Príncipe de Asturias, Torremolinos, from 22 EUR, in stock. NO START TIME on the page (00:00 placeholder) - left blank."
-    },
     "el jabegote festival flamenco": {
      "url": "https://entradas.fuengirola.es/selection/event/date?productId=10229858097744",
      "prefer": "map",
