@@ -783,7 +783,7 @@ function go(livePaid){
 fetch('/tiles-live.json',{cache:'no-store'}).then(function(r){return r.ok?r.json():null;}).then(function(lv){go((lv&&lv.ads)||[]);}).catch(function(){go([]);});})();
 
 fetch('/stats.json',{cache:'no-store'}).then(function(r){return r.ok?r.json():null;}).then(function(d){if(d&&d.minutes){document.querySelectorAll('.dur').forEach(function(e){e.textContent=d.minutes;});}}).catch(function(){});
-(function(){var h=document.querySelector('.hero h1');if(!h||h.classList.contains('heroline'))return;function fit(){h.style.whiteSpace='nowrap';h.style.fontSize='';var fs=parseFloat(getComputedStyle(h).fontSize),g=0;while(h.scrollWidth>h.clientWidth&&fs>17&&g<90){fs-=1;h.style.fontSize=fs+'px';g++;}if(h.scrollWidth>h.clientWidth){h.style.whiteSpace='normal';}}fit();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);window.addEventListener('resize',fit);})();
+(function(){var h=document.querySelector('.hero h1');if(!h||h.classList.contains('heroline')||h.closest('#tthc'))return;function fit(){h.style.whiteSpace='nowrap';h.style.fontSize='';var fs=parseFloat(getComputedStyle(h).fontSize),g=0;while(h.scrollWidth>h.clientWidth&&fs>17&&g<90){fs-=1;h.style.fontSize=fs+'px';g++;}if(h.scrollWidth>h.clientWidth){h.style.whiteSpace='normal';}}fit();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);window.addEventListener('resize',fit);})();
 /* Right-align the MLE Score pill to the content edge (level with the Free only chip + Special
    Events gutter) and keep the caption centred under it, WITHOUT moving the language pill — a
    transform doesn't reflow the header, so the langsel stays put. Desktop only (>1000px);
