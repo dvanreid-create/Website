@@ -4475,5 +4475,29 @@
 "https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-carmina-burana-requiem-todos-10271027KBN35%2F"
 ],
 "genre": "classical"
+},
+"barry-b": {
+"name": "Barry B",
+"mles": 0.0,
+"links": [
+"https://crashmusic.es/evento/barry-b-malaga-26-febrero-2027/"
+],
+"genre": "urban"
+},
+"ojete-calor": {
+"name": "Ojete Calor",
+"mles": 0.0,
+"links": [
+"https://crashmusic.es/evento/ojete-calor-malaga-27-febrero-2027/"
+],
+"genre": "pop"
+},
+"xoel-lopez": {
+"name": "Xoel López",
+"mles": 0.0,
+"links": [
+"https://crashmusic.es/evento/xoel-lopez-malaga-6-marzo-2027/"
+],
+"genre": "pop"
 }
 }
