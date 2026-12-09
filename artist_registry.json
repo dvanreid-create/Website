@@ -4499,5 +4499,14 @@
 "https://crashmusic.es/evento/xoel-lopez-malaga-6-marzo-2027/"
 ],
 "genre": "pop"
+},
+"el-barrio": {
+"name": "El Barrio",
+"mles": 0.0,
+"links": [
+"https://cantautorelbarrio.com/",
+"https://www.enterticket.es/eventos/el-barrio-malaga-gira-2027-577729"
+],
+"genre": "flamenco"
 }
 }
