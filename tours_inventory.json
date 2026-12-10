@@ -1,7 +1,7 @@
 {
   "_comment": "Auto-written by tours_scrape.py each sweep; read by build_site.py for Málaga Tours & More. Tours first (biggest Fever commission).",
-  "generated": "2026-12-09",
-  "count": 109,
+  "generated": "2026-12-10",
+  "count": 114,
   "items": [
     {
       "sku": "194665",
@@ -128,6 +128,20 @@
       "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=428543&u=https%3A%2F%2Ffeverup.com%2Fm%2F428543&intsrc=CATF_15532",
       "feat": 1,
       "d": "Immerse yourself in a theatrical experience that will transform the way you see the city. Under the guidance of Francisc, a charismatic hypnotist, you will walk through the streets of Malaga discovering hidden stories, urban legends and paranormal events. Among shadows, humor and suggestion, unsolve"
+    },
+    {
+      "sku": "872171",
+      "n": "Adulto en Prácticas",
+      "c": "tours",
+      "cat": "Experience",
+      "v": "Málaga",
+      "area": "Málaga",
+      "p": "From €14",
+      "img": "65b0fa19-8f95-4879-a71f-91bbc1e93572.jpg",
+      "url": "https://feverup.com/m/872171/en",
+      "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=872171&u=https%3A%2F%2Ffeverup.com%2Fm%2F872171&intsrc=CATF_15532",
+      "feat": 0,
+      "d": "Disfruta de \"Himar Armas: Adulto en Prácticas\" en Belushi Club de Comedia, Zaragoza. Un monólogo lleno de humor e interacción sobre sobrevivir a la vida adulta. ¡Consigue ya tus entradas!"
     },
     {
       "sku": "141812",
@@ -340,6 +354,20 @@
       "d": "Tickets 🎫 Access to Catch the Elf game for 1 mobile device (one game session) Highlights 🎄 A magical outdoor adventure designed for children aged 4 to 8 💫 An interactive game with challenges, riddles, puzzles, and mini-games that will spark imagination 🎉 A unique Christmas experience to explore"
     },
     {
+      "sku": "872259",
+      "n": "Cervecienta in Málaga",
+      "c": "tours",
+      "cat": "Experience",
+      "v": "Málaga",
+      "area": "Málaga",
+      "p": "From €14",
+      "img": "ddcdf968-b3ab-4c97-ba7a-de256c021404.png",
+      "url": "https://feverup.com/m/872259/en",
+      "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=872259&u=https%3A%2F%2Ffeverup.com%2Fm%2F872259&intsrc=CATF_15532",
+      "feat": 0,
+      "d": "In this monologue, Nadín Din introduces us to a very unconventional princess, closer to the bar counter than to a palace. Get your tickets now!"
+    },
+    {
       "sku": "475243",
       "n": "Christmas Treasure Hunt: Nerja Edition",
       "c": "tours",
@@ -508,6 +536,34 @@
       "d": "Are you ready to immerse yourself in adventure and mystery? Get ready to solve riddles and puzzles with City Escape - get your tickets now!"
     },
     {
+      "sku": "708013",
+      "n": "FORMULA 1 LENOVO GRAN PREMIO DE ESPAÑA 2027",
+      "c": "tours",
+      "cat": "Experience",
+      "v": "Málaga",
+      "area": "Málaga",
+      "p": "From €325",
+      "img": "e18c85c4-b2b0-11f1-84dd-8e6b9a8f3083.jpg",
+      "url": "https://feverup.com/m/708013/en",
+      "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=708013&u=https%3A%2F%2Ffeverup.com%2Fm%2F708013&intsrc=CATF_15532",
+      "feat": 0,
+      "d": "MADRING is preparing to host the FORMULA 1 LENOVO GRAN PREMIO DE ESPAÑA in September 2027. Get your tickets now for F1® in Madrid!"
+    },
+    {
+      "sku": "632234",
+      "n": "Funzo in Málaga",
+      "c": "tours",
+      "cat": "Experience",
+      "v": "Málaga",
+      "area": "Málaga",
+      "p": "From €26",
+      "img": "c7ffa166-3eef-11f1-8e0f-ea9ced2918a7.jpg",
+      "url": "https://feverup.com/m/632234/en",
+      "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=632234&u=https%3A%2F%2Ffeverup.com%2Fm%2F632234&intsrc=CATF_15532",
+      "feat": 0,
+      "d": "Funzo presents his new album TDAH on January 09, 2027, at Sala Paris 15, Málaga. Get your tickets now!"
+    },
+    {
       "sku": "590844",
       "n": "Geoparque de Granada: Tour guiado + Transporte",
       "c": "tours",
@@ -556,7 +612,7 @@
       "cat": "Walking Tour",
       "v": "Málaga",
       "area": "Málaga",
-      "p": "From €250",
+      "p": "From €450",
       "img": "6deec0dd-c5e2-11ea-bf03-06551cb39bc6.jpg",
       "url": "https://feverup.com/m/89659/en",
       "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=89659&u=https%3A%2F%2Ffeverup.com%2Fm%2F89659&intsrc=CATF_15532",
@@ -674,6 +730,20 @@
       "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=752415&u=https%3A%2F%2Ffeverup.com%2Fm%2F752415&intsrc=CATF_15532",
       "feat": 0,
       "d": "<empty>"
+    },
+    {
+      "sku": "653967",
+      "n": "La La Love You Tour - Malaga - Paris 15",
+      "c": "tours",
+      "cat": "Experience",
+      "v": "Málaga",
+      "area": "Málaga",
+      "p": "From €30",
+      "img": "0ff84774-599f-11f1-b141-ee2a4135a7f2.png",
+      "url": "https://feverup.com/m/653967/en",
+      "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=653967&u=https%3A%2F%2Ffeverup.com%2Fm%2F653967&intsrc=CATF_15532",
+      "feat": 0,
+      "d": "La La Love You presents “La La Tour” on February 26, 2027, at Sala Paris 15, Malaga. Get your tickets to experience a unique live punk pop concert!"
     },
     {
       "sku": "693799",

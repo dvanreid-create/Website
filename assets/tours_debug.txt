@@ -1,5 +1,5 @@
-=== tours_debug Wed Dec  9 08:41:21 PM UTC 2026 ===
-srchash=f965f98a9d77afd67fc949daecb045cb
+=== tours_debug Thu Dec 10 05:36:14 AM UTC 2026 ===
+srchash=29ba4759a0565e38019a10aea548e135
 --- rebuild procs ---
 none
 --- tours_rebuild.log (tail 80) ---
@@ -19,6 +19,6 @@ HEAD is now at 35a243bf5a Tours rebuild 2026-12-09T05:23:27Z [vps]
 [viator] wrote reviews for 785 products -> /_vdata/ (robots-blocked)
 Built 8 languages · 200 landing pages · 1395 tour pages · 28 guide pages · 2080 URLs in sitemap → /app/runtime/tours_repo
 Experiences: 1395 (featured: 10) · landings: ronda, marbella, benalmadena, fuengirola, torremolinos, malaga-tours, day-trips-from-malaga, walking-tours-malaga, city-tours-malaga, malaga-museums, boat-trips-costa-del-sol, experiences-malaga, family-attractions-malaga, immersive-shows-malaga, food-drink-malaga, games-mystery-malaga, cinema-malaga, sports-adventure-malaga, wellness-spa-malaga, workshops-malaga, water-sports-malaga, transportation-malaga, musicals-theatre-malaga, nerja-tours, flamenco-shows-malaga
-[tours] no changes to publish
-Everything up-to-date
+To github.com:dvanreid-create/malagatoursandmore.git
+   35a243bf5a..751ddf8191  main -> main
 [tours] push complete -> Netlify deploys any new commit (~1-2 min)
