@@ -1300,7 +1300,8 @@
 "links": [
 "https://www.teatrocervantes.com/es/genero/ofm/temporada-2026-27/navidad-p-i-tchaikovsky-r-strauss-d-forrest-2338",
 "https://www.unientradas.es/es/espectaculo/concierto-navidad-ofm/26-27OFM06",
-"https://www.unientradas.es/es/espectaculo/concierto-extraordinario-de-ano-nuevo/26-27NuevoConcie"
+"https://www.unientradas.es/es/espectaculo/concierto-extraordinario-de-ano-nuevo/26-27NuevoConcie",
+"https://www.unientradas.es/es/espectaculo/concierto-ofm-programa-7/26-27FM07"
 ],
 "genre": "classical"
 },
@@ -1669,7 +1670,9 @@
 "name": "XV La Filarmónica Frente al Mar",
 "mles": 53.1,
 "links": [
-"https://www.mientrada.net/evento/15-filarmonica-frente-al-mar-2/"
+"https://www.mientrada.net/evento/15-filarmonica-frente-al-mar-2/",
+"https://www.mientrada.net/evento/15-filarmonica-frente-al-mar-3/",
+"https://www.mientrada.net/evento/15-filarmonica-frente-al-mar-4/"
 ],
 "genre": "classical"
 },
@@ -4507,5 +4510,45 @@
 "https://www.enterticket.es/eventos/el-barrio-malaga-gira-2027-577729"
 ],
 "genre": "flamenco"
+},
+"gisele-jackson-the-brooklyn-souls": {
+"name": "Gisele Jackson & The Brooklyn Souls",
+"mles": 0.0,
+"links": [
+"https://www.unientradas.es/es/espectaculo/una-noche-con-alma/26-27JacksonGise"
+],
+"genre": "jazz"
+},
+"la-traviata": {
+"name": "La Traviata",
+"mles": 0.0,
+"links": [
+"https://www.unientradas.es/es/espectaculo/la-traviata/26-27TraviataLa"
+],
+"genre": "classical"
+},
+"nina-polaca": {
+"name": "Niña Polaca",
+"mles": 0.0,
+"links": [
+"https://www.enterticket.es/eventos/nina-polaca-malaga-539103"
+],
+"genre": "pop"
+},
+"pignoise": {
+"name": "Pignoise",
+"mles": 0.0,
+"links": [
+"https://www.vivaticket.com/es/ticket/pignoise-en-malaga/17784"
+],
+"genre": "pop"
+},
+"marky-ramone-s-blitzkrieg": {
+"name": "Marky Ramone's Blitzkrieg",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/entradas-marky-ramone-malaga-2027"
+],
+"genre": "rock"
 }
 }
