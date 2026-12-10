@@ -1342,14 +1342,6 @@
      "venue_name": "GRUPO LIBERACIÓN",
      "why": "2026-10-08 (Sofia's screenshots): paris15.es/event/grupo-liberacion/ = Page not found. conciertosmalaga.com lists the show (Wed 11 Nov 2026 20:00, Sala París 15, desde 39,99 EUR) but its 'Comprar entradas' button opens tickets.vibess.es/vibess/events, a generic Onebox list that shows only INDIOS 2026 - NO working buy page exists for this show. Pinned to the conciertosmalaga listing as the best info page (same logic as the 2026-09-30 Metalirica info-only ruling). Replace with the real vibess event link when it appears."
     },
-    "neon collective": {
-     "url": "https://entradas.27ladridos.com/es/gira/evento/the-80s-show-by-neon-collective-en-malaga-j66r",
-     "prefer": "map",
-     "date": "14/11/2026",
-     "time": "20:00",
-     "price": "22 EUR",
-     "venue_name": "NEON COLLECTIVE"
-    },
     "abhir": {
      "url": "https://www.ticketmaster.es/event/abhir-entradas/1218088577",
      "date": "24/10/2026",
