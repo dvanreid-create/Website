@@ -1096,47 +1096,47 @@
 },
 "adn-protegidas": {
 "url": "",
-"t": 1795589666.3818219,
+"t": 1796872570.3207676,
 "src": ""
 },
 "clasicos-del-swing": {
 "url": "",
-"t": 1795589667.168864,
+"t": 1796872572.573644,
 "src": ""
 },
 "concierto-de-navidad-de-la-banda-de-musica-de-nerja": {
 "url": "",
-"t": 1795589668.4235358,
+"t": 1796872573.8402512,
 "src": ""
 },
 "dia-mundial-del-tango": {
 "url": "",
-"t": 1795589669.3204234,
+"t": 1796872574.6976304,
 "src": ""
 },
 "el-pianista-de-la-mano-izquierda": {
 "url": "",
-"t": 1795589670.2166731,
+"t": 1796872576.3008206,
 "src": ""
 },
 "encuentro-de-coros-de-navidad": {
 "url": "",
-"t": 1795589671.6310842,
+"t": 1796872577.5511987,
 "src": ""
 },
 "gala-navidena-a-beneficio-del-taller-de-la-amistad": {
 "url": "",
-"t": 1795589672.9073403,
+"t": 1796872578.8025467,
 "src": ""
 },
 "intrepida": {
 "url": "",
-"t": 1795589673.002697,
+"t": 1796872578.8353055,
 "src": ""
 },
 "noches-de-tango-a-puro-tango": {
 "url": "",
-"t": 1795589673.2254732,
+"t": 1796872584.6815019,
 "src": ""
 },
 "rondalla-sierra-almijara": {
@@ -1411,12 +1411,12 @@
 },
 "ara-malikian": {
 "url": "",
-"t": 1795589667.0814142,
+"t": 1796872571.0957074,
 "src": ""
 },
 "concierto-de-navidad-del-coro-del-colegio-de-arquitectos": {
 "url": "",
-"t": 1795589669.2135527,
+"t": 1796872574.6730175,
 "src": ""
 },
 "dany-laj-and-the-looks": {
@@ -1426,32 +1426,32 @@
 },
 "diego-villegas-en-concierto": {
 "url": "",
-"t": 1795589670.11779,
+"t": 1796872575.4971368,
 "src": ""
 },
 "johann-strauss-gran-concierto-de-ano-nuevo": {
 "url": "",
-"t": 1795589673.1354299,
+"t": 1796872578.9068182,
 "src": ""
 },
 "rafa-toro-en-malaga": {
 "url": "",
-"t": 1795589673.8676386,
+"t": 1796872587.4579995,
 "src": ""
 },
 "sweet50-s-union": {
 "url": "",
-"t": 1795589674.7044964,
+"t": 1796872588.0876923,
 "src": ""
 },
 "zambomba-solidaria-con-encarni-navarro": {
 "url": "",
-"t": 1795589675.3486006,
+"t": 1796872590.2919097,
 "src": ""
 },
 "zambomba-solidaria-encarni-navarro": {
 "url": "",
-"t": 1795589676.1846054,
+"t": 1796872590.923034,
 "src": ""
 },
 "funzo-in-malaga": {
@@ -1591,7 +1591,7 @@
 },
 "la-verbena-de-la-paloma": {
 "url": "",
-"t": 1795662858.284045,
+"t": 1796872584.6496828,
 "src": ""
 },
 "dread-mar-i": {
@@ -1858,5 +1858,30 @@
 "url": "https://applications-media.feverup.com/image/upload/f_auto,ar_15:8,c_fill/fever2/plan/photo/b989028e-be39-11f1-b65c-1ad4de46d6d0.png",
 "t": 1796712188.4915779,
 "src": "https://feverup.com/m/677139"
+},
+"barry-b": {
+"url": "https://crashmusic.es/wp-content/uploads/2026/11/BARRY-B-Malaga-Malaga-2027-02-26.jpg",
+"t": 1796872572.499876,
+"src": "https://crashmusic.es/evento/barry-b-malaga-26-febrero-2027/"
+},
+"carmina-burana-requiem": {
+"url": "",
+"t": 1796872572.5480528,
+"src": ""
+},
+"el-barrio": {
+"url": "",
+"t": 1796872576.2750485,
+"src": ""
+},
+"ojete-calor": {
+"url": "https://crashmusic.es/wp-content/uploads/2026/11/OJETE-CALOR-Malaga-Malaga-2027-02-27.jpg",
+"t": 1796872586.7475462,
+"src": "https://crashmusic.es/evento/ojete-calor-malaga-27-febrero-2027/"
+},
+"xoel-lopez": {
+"url": "https://crashmusic.es/wp-content/uploads/2026/11/XOEL-LOPEZ-Malaga-Malaga-2027-03-06.jpg",
+"t": 1796872589.5134702,
+"src": "https://crashmusic.es/evento/xoel-lopez-malaga-6-marzo-2027/"
 }
 }
