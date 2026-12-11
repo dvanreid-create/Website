@@ -1,10 +1,9 @@
 {
  "_comment": "Events auto-removed by verify_ticket_links.py because their ticket link did not resolve to that event's buying page. Rebuilt every run; an event returns once its link verifies.",
- "generated": "2026-12-10",
+ "generated": "2026-12-11",
  "drops": {
-  "El Barrio — Gira 2027": "CANNOT_FIX — no verifiable buy page (search failed (`claude -p` failed (exit 1): You've hit your weekly limit · resets Dec 12, 1am (Europe/Madrid))) [was GENERI",
-  "Barry B": "CANNOT_FIX — no verifiable buy page (search failed (`claude -p` failed (exit 1): You've hit your weekly limit · resets Dec 12, 1am (Europe/Madrid))) [was UNVERI",
-  "Ojete Calor": "CANNOT_FIX — no verifiable buy page (search failed (`claude -p` failed (exit 1): You've hit your weekly limit · resets Dec 12, 1am (Europe/Madrid))) [was UNVERI",
-  "Xoel López": "CANNOT_FIX — no verifiable buy page (search failed (`claude -p` failed (exit 1): You've hit your weekly limit · resets Dec 12, 1am (Europe/Madrid))) [was UNVERI"
+  "Orquesta Filarmónica de Málaga — Concierto Programa 7": "CANNOT_FIX — no verifiable buy page (search failed (`claude -p` failed (exit 1): You've hit your weekly limit · resets 1am (Europe/Madrid))) [was WRONG_EVENT: p",
+  "El Barrio — Gira 2027": "CANNOT_FIX — no verifiable buy page (search failed (`claude -p` failed (exit 1): You've hit your weekly limit · resets 1am (Europe/Madrid))) [was GENERIC: homep",
+  "+dMANÁ — Amar es combatir Show (tributo a Maná)": "CANNOT_FIX — no verifiable buy page (search failed (`claude -p` failed (exit 1): You've hit your weekly limit · resets 1am (Europe/Madrid))) [was WRONG_EVENT: p"
  }
 }
