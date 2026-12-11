@@ -1151,37 +1151,37 @@
 },
 "alfa-mist": {
 "url": "",
-"t": 1795675466.0478554,
+"t": 1796958474.5196545,
 "src": ""
 },
 "el-senor-de-los-anillos-en-concierto": {
 "url": "",
-"t": 1795675481.1900039,
+"t": 1796958490.0574732,
 "src": ""
 },
 "james-carter-organ-trio": {
 "url": "",
-"t": 1795675481.8734965,
+"t": 1796958491.4406574,
 "src": ""
 },
 "kenny-barron": {
 "url": "",
-"t": 1795675482.5203533,
+"t": 1796958492.106703,
 "src": ""
 },
 "kurt-elling": {
 "url": "",
-"t": 1795675483.2185848,
+"t": 1796958492.7548254,
 "src": ""
 },
 "kurt-rosenwinkel": {
 "url": "",
-"t": 1795675483.9288988,
+"t": 1796958493.4011154,
 "src": ""
 },
 "mario-biondi": {
 "url": "",
-"t": 1795675484.5797246,
+"t": 1796958494.734978,
 "src": ""
 },
 "merino": {
@@ -1191,12 +1191,12 @@
 },
 "michel-camilo": {
 "url": "",
-"t": 1795675485.2346203,
+"t": 1796958496.547785,
 "src": ""
 },
 "nate-smith": {
 "url": "",
-"t": 1795675485.883434,
+"t": 1796958497.2585359,
 "src": ""
 },
 "bichota-for-halloween": {
@@ -1601,7 +1601,7 @@
 },
 "michael-foster": {
 "url": "",
-"t": 1795748818.5177054,
+"t": 1796958495.869576,
 "src": ""
 },
 "the-jazz-room-un-viaje-al-corazon-de-cuba": {
@@ -1883,5 +1883,35 @@
 "url": "https://crashmusic.es/wp-content/uploads/2026/11/XOEL-LOPEZ-Malaga-Malaga-2027-03-06.jpg",
 "t": 1796872589.5134702,
 "src": "https://crashmusic.es/evento/xoel-lopez-malaga-6-marzo-2027/"
+},
+"c-mari": {
+"url": "",
+"t": 1796958474.9197032,
+"src": ""
+},
+"gisele-jackson-the-brooklyn-souls": {
+"url": "",
+"t": 1796958490.7589362,
+"src": ""
+},
+"la-traviata": {
+"url": "",
+"t": 1796958494.0862722,
+"src": ""
+},
+"marky-ramone-s-blitzkrieg": {
+"url": "https://mutick.com/img/eventos/1678a290-5082-4e22-bb02-9a0d1225cbc9/1678a290-5082-4e22-bb02-9a0d1225cbc9_cartel.jpeg",
+"t": 1796958495.6670375,
+"src": "https://mutick.com/e/entradas-marky-ramone-malaga-2027"
+},
+"nina-polaca": {
+"url": "",
+"t": 1796958497.9684088,
+"src": ""
+},
+"pignoise": {
+"url": "",
+"t": 1796958499.5546694,
+"src": ""
 }
 }
