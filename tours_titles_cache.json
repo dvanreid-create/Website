@@ -156,16 +156,16 @@
     }
   },
   "viator:124254P28": {
-    "h": "714fd7b1cbbf79a715f1f4e7e31a2877",
+    "h": "e1569c8b0962b71c00cff56df7b14325",
     "names": {
-      "en": "3-Hours Catamaran Tour in Malaga with Paella",
-      "es": "Tour de 3 Horas en Catamarán por Malaga con Paella",
-      "de": "3-stündige Katamarantour in Malaga mit Paella",
-      "fr": "Excursion en catamaran de 3 heures à Malaga avec paella",
-      "sv": "3-timmars katamarantur i Malaga med paella",
-      "no": "3-timers katamarantur i Malaga med paella",
-      "da": "3-timers katamarantur i Malaga med paella",
-      "fi": "3 tunnin katamaraaniretki Malagassa paellan kera"
+      "en": "Catamaran Tour in Malaga with Paella",
+      "es": "Tour en Catamarán por Málaga con Paella",
+      "de": "Katamaran-Tour in Malaga mit Paella",
+      "fr": "Tour en catamaran à Malaga avec paella",
+      "sv": "Katamaranutflykt i Malaga med paella",
+      "no": "Katamarantur i Malaga med paella",
+      "da": "Katamaran-tur i Malaga med paella",
+      "fi": "Katamaraanikierros Malagassa paellalla"
     }
   },
   "viator:57410P1": {
@@ -923,16 +923,16 @@
     }
   },
   "viator:342727P4": {
-    "h": "0140834b3ec529b765fe107e8c37ebca",
+    "h": "234549ca7cc6fe115f3857bc2d0c622c",
     "names": {
-      "en": "Benalmadena Catamaran : Dolphins, Tapas and Sea Baths 2hrs. 30min.",
-      "es": "Catamaran en Benalmadena: delfines, tapas y baños en el mar, 2 h 30 min",
-      "de": "Benalmadena Katamaran: Delfine, Tapas und Meeresbäder, 2 Std. 30 Min.",
-      "fr": "Catamaran à Benalmadena : dauphins, tapas et bains de mer 2h30",
-      "sv": "Benalmadena katamaran: delfiner, tapas och havsbad 2 tim 30 min",
-      "no": "Benalmadena katamaran: delfiner, tapas og sjøbad 2 t 30 min",
-      "da": "Benalmadena-katamaran: Delfiner, tapas og havbadning 2 t. 30 min.",
-      "fi": "Benalmadenan katamaraani: delfiinejä, tapaksia ja merikylpyjä 2 h 30 min"
+      "en": "Benalmádena Catamaran: Dolphins, Drinks and Bathing in the Sea 2h30min",
+      "es": "Catamarán en Benalmádena: Delfines, Bebidas y Baño en el Mar 2h30min",
+      "de": "Benalmádena Katamaran: Delfine, Drinks und Baden im Meer 2h30min",
+      "fr": "Catamaran à Benalmádena : dauphins, boissons et baignade en mer, 2h30",
+      "sv": "Benalmádena-katamaran: Delfiner, drinkar och bad i havet, 2 tim 30 min",
+      "no": "Benalmádena Katamaran: Delfiner, drinker og bading i havet 2t30min",
+      "da": "Benalmádena Katamaran: Delfiner, drinks og bad i havet 2t30min",
+      "fi": "Benalmádenan katamaraani: delfiinejä, drinkkejä ja uintia meressä, 2 t 30 min"
     }
   },
   "viator:303017P1": {
@@ -1456,15 +1456,15 @@
     }
   },
   "viator:307099P149": {
-    "h": "26ded3b619c704aec84ba5cfb81f34ee",
+    "h": "6ab9ffa192dc7ab4054771c88aa14f11",
     "names": {
-      "en": "Private Transfer from Málaga to Seville with stop in Ronda",
-      "es": "Traslado privado de Málaga a Sevilla con parada en Ronda",
+      "en": "Private Transfer from Malaga to Seville with stop in Ronda",
+      "es": "Traslado Privado de Málaga a Sevilla con parada en Ronda",
       "de": "Privater Transfer von Malaga nach Sevilla mit Stopp in Ronda",
       "fr": "Transfert privé de Malaga à Séville avec arrêt à Ronda",
       "sv": "Privat transfer från Malaga till Sevilla med stopp i Ronda",
       "no": "Privat transport fra Malaga til Sevilla med stopp i Ronda",
-      "da": "Privat transfer fra Malaga til Sevilla med stop i Ronda",
+      "da": "Privat transfer fra Malaga til Seville med stop i Ronda",
       "fi": "Yksityinen kuljetus Malagasta Sevillaan pysähdyksellä Rondassa"
     }
   },
@@ -17368,16 +17368,16 @@
     }
   },
   "viator:307099P143": {
-    "h": "ef029a35bd7ad22cc840214286f2d817",
+    "h": "7dcd954471d60ada20a120540d913539",
     "names": {
-      "en": "Private Guided Tour to Málaga from Nerja",
-      "fi": "Yksityinen opastettu kierros Malagaan Nerjasta",
-      "es": "Tour privado guiado a Málaga desde Nerja",
-      "de": "Private geführte Tour nach Málaga ab Nerja",
-      "fr": "Visite guidée privée de Malaga depuis Nerja",
-      "sv": "Privat guidad tur till Málaga från Nerja",
-      "no": "Privat guidet tur til Málaga fra Nerja",
-      "da": "Privat guidet tur til Málaga fra Nerja"
+      "en": "Malaga Private Daytrip from Nerja",
+      "es": "Excursión Privada de un Día a Málaga desde Nerja",
+      "de": "Privater Tagesausflug nach Malaga ab Nerja",
+      "fr": "Excursion privée d'une journée à Malaga depuis Nerja",
+      "sv": "Privat dagsutflykt till Malaga från Nerja",
+      "no": "Privat dagstur til Malaga fra Nerja",
+      "da": "Malaga privat dagstur fra Nerja",
+      "fi": "Yksityinen päiväretki Malagaan Nerjasta"
     }
   },
   "viator:5643599P1": {
@@ -23751,16 +23751,16 @@
     }
   },
   "viator:5718798P1": {
-    "h": "8d9abd9cf6c31e537e736aa78feb70b6",
+    "h": "54bcb878dfa5cb4a57fe6bcf00c3a5b4",
     "names": {
-      "en": "Bike Rental in Malaga Explore at Your Own Pace",
-      "es": "Alquiler de Bicicletas en Malaga, Explora a tu Propio Ritmo",
-      "de": "Fahrradverleih in Malaga – Erkunde in deinem eigenen Tempo",
-      "fr": "Location de vélos à Malaga : explorez à votre rythme",
-      "sv": "Cykeluthyrning i Malaga – utforska i din egen takt",
-      "no": "Sykkelutleie i Malaga – utforsk i ditt eget tempo",
-      "da": "Cykeludlejning i Malaga - Udforsk i Dit Eget Tempo",
-      "fi": "Polkupyörän vuokraus Malagassa – tutustu omaan tahtiin"
+      "en": "Guided bicycle tour of Málaga: Pedregalejo and El Palo",
+      "es": "Tour guiado en bicicleta por Málaga: Pedregalejo y El Palo",
+      "de": "Geführte Fahrradtour durch Málaga: Pedregalejo und El Palo",
+      "fr": "Visite guidée à vélo de Malaga : Pedregalejo et El Palo",
+      "sv": "Guidad cykeltur i Malaga: Pedregalejo och El Palo",
+      "no": "Guidet sykkeltur i Málaga: Pedregalejo og El Palo",
+      "da": "Guidet cykeltur i Malaga: Pedregalejo og El Palo",
+      "fi": "Opastettu pyöräretki Málagassa: Pedregalejo ja El Palo"
     }
   },
   "viator:104357P860": {
@@ -23969,6 +23969,123 @@
       "no": "Private Sykkeltur med Høydepunkter",
       "da": "Highlights Privat Cykeltur",
       "fi": "Yksityinen pyöräretki – kohokohdat"
+    }
+  },
+  "872171": {
+    "h": "e295fa640e7560700a7a9e41ce0b6da8",
+    "names": {
+      "en": "Adulto en Prácticas",
+      "es": "Adulto en Prácticas",
+      "de": "Erwachsene in Ausbildung",
+      "fr": "Adulte en formation",
+      "sv": "Adulto en Prácticas",
+      "no": "Voksen i praksis",
+      "da": "Voksen under oplæring",
+      "fi": "Aikuinen harjoittelussa"
+    }
+  },
+  "872259": {
+    "h": "ac2d069d065f6e6320f172250e50fc48",
+    "names": {
+      "en": "Cervecienta in Málaga",
+      "es": "Cervecienta en Málaga",
+      "de": "Cervecienta in Málaga",
+      "fr": "Cervecienta à Malaga",
+      "sv": "Cervecienta i Malaga",
+      "no": "Cervecienta i Málaga",
+      "da": "Cervecienta i Malaga",
+      "fi": "Cervecienta Málagassa"
+    }
+  },
+  "viator:75143P1": {
+    "h": "96e39a37e22f899de5fba171f035381f",
+    "names": {
+      "en": "Ronda: 2 hour Private Walking Tour",
+      "es": "Ronda: Tour Privado a Pie de 2 horas",
+      "de": "Ronda: 2-stündige private Wandertour",
+      "fr": "Ronda : visite privée à pied de 2 heures",
+      "sv": "Ronda: 2 timmars privat vandringstur",
+      "no": "Ronda: 2 timers privat spasertur",
+      "da": "Ronda: 2 timers privat gåtur",
+      "fi": "Ronda: 2 tunnin yksityinen kävelykierros"
+    }
+  },
+  "viator:5606403P18": {
+    "h": "fdcad859139174f7e2e74b321e116878",
+    "names": {
+      "en": "Excursion to Caminito del Rey from Málaga and Costa del Sol",
+      "es": "Excursión al Caminito del Rey desde Málaga y Costa del Sol",
+      "de": "Ausflug zum Caminito del Rey ab Málaga und der Costa del Sol",
+      "fr": "Excursion au Caminito del Rey depuis Malaga et la Costa del Sol",
+      "sv": "Utflykt till Caminito del Rey från Malaga och Costa del Sol",
+      "no": "Utflukt til Caminito del Rey fra Málaga og Costa del Sol",
+      "da": "Udflugt til Caminito del Rey fra Malaga og Costa del Sol",
+      "fi": "Retki Caminito del Reylle Málagasta ja Costa del Solilta"
+    }
+  },
+  "viator:158317P4": {
+    "h": "cd487415d3f46f2f5d0662b50e05370e",
+    "names": {
+      "en": "Estepona Walking Tour: Old Town Highlights & Hidden Secrets",
+      "es": "Tour a Pie por Estepona: Lo Más Destacado del Casco Antiguo y Secretos Ocultos",
+      "de": "Estepona Wandertour: Highlights und verborgene Geheimnisse der Altstadt",
+      "fr": "Visite à pied d'Estepona : incontournables de la vieille ville et secrets cachés",
+      "sv": "Vandringstur i Estepona: höjdpunkter i gamla stan & dolda hemligheter",
+      "no": "Estepona spasertur: Høydepunkter og skjulte hemmeligheter i gamlebyen",
+      "da": "Estepona gåtur: Højdepunkter i den gamle bydel og skjulte hemmeligheder",
+      "fi": "Esteponan kävelykierros: vanhan kaupungin kohokohdat ja piilotetut salaisuudet"
+    }
+  },
+  "viator:5562753P8": {
+    "h": "5ab067db2d3cc98822238878eb15d465",
+    "names": {
+      "en": "Boat trip along the coast of Marbella 4 hours",
+      "es": "Paseo en Barco por la Costa de Marbella de 4 Horas",
+      "de": "Bootsfahrt entlang der Küste von Marbella, 4 Stunden",
+      "fr": "Excursion en bateau le long de la côte de Marbella, 4 heures",
+      "sv": "Båttur längs kusten i Marbella, 4 timmar",
+      "no": "Båttur langs kysten av Marbella, 4 timer",
+      "da": "Bådtur langs Marbellas kyst, 4 timer",
+      "fi": "Venematka Marbellan rannikolla, 4 tuntia"
+    }
+  },
+  "viator:104357P848": {
+    "h": "389ed88d0b17b05222a20845820ab310",
+    "names": {
+      "en": "Marbella Old Town Private Walking Tour",
+      "es": "Tour Privado a Pie por el Casco Antiguo de Marbella",
+      "de": "Private Wandertour durch die Altstadt von Marbella",
+      "fr": "Visite privée à pied de la vieille ville de Marbella",
+      "sv": "Privat vandringstur i Marbellas gamla stad",
+      "no": "Privat spasertur i Marbellas gamleby",
+      "da": "Privat gåtur i Marbellas gamle bydel",
+      "fi": "Marbellan vanhan kaupungin yksityinen kävelykierros"
+    }
+  },
+  "viator:102398P24": {
+    "h": "267c1ae72128bd32fc91977584657065",
+    "names": {
+      "en": "Marbella Christmas Lights Tour Nativity Scenes Nougat and Churros",
+      "es": "Tour de Luces de Navidad en Marbella: Belenes, Turrón y Churros",
+      "de": "Marbella Weihnachtslichter-Tour: Krippen, Nougat und Churros",
+      "fr": "Tour des illuminations de Noël à Marbella : crèches, nougat et churros",
+      "sv": "Marbella julbelysningstur med julkrubbor, nougat och churros",
+      "no": "Marbella julelystur med julekrybber, nougat og churros",
+      "da": "Marbella julelys-tur: krybbespil, nougat og churros",
+      "fi": "Marbellan joulunvaloretki: seimet, nougat ja churrot"
+    }
+  },
+  "viator:5562753P9": {
+    "h": "b6feb04cdb8d247ff359926aa73f6089",
+    "names": {
+      "en": "Boat trip along the coast of Marbella 8 hours",
+      "es": "Paseo en Barco por la Costa de Marbella de 8 Horas",
+      "de": "Bootsfahrt entlang der Küste von Marbella, 8 Stunden",
+      "fr": "Excursion en bateau le long de la côte de Marbella, 8 heures",
+      "sv": "Båttur längs kusten i Marbella, 8 timmar",
+      "no": "Båttur langs kysten av Marbella, 8 timer",
+      "da": "Bådtur langs Marbellas kyst, 8 timer",
+      "fi": "Venematka Marbellan rannikolla, 8 tuntia"
     }
   }
 }

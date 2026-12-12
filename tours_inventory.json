@@ -1,7 +1,7 @@
 {
   "_comment": "Auto-written by tours_scrape.py each sweep; read by build_site.py for Málaga Tours & More. Tours first (biggest Fever commission).",
-  "generated": "2026-12-11",
-  "count": 111,
+  "generated": "2026-12-12",
+  "count": 110,
   "items": [
     {
       "sku": "194665",
@@ -844,20 +844,6 @@
       "d": "Enjoy a sunset cruise and dinner in Malaga! Sail along the coast, watch the sunset and enjoy a delicious Mediterranean dinner - get your tickets now!"
     },
     {
-      "sku": "793055",
-      "n": "The 40: with what I have been",
-      "c": "tours",
-      "cat": "Experience",
-      "v": "Málaga",
-      "area": "Málaga",
-      "p": "From €14",
-      "img": "86f5b170-c1cf-11f1-9c03-aaaf353bf8b9.jpg",
-      "url": "https://feverup.com/m/793055/en",
-      "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=793055&u=https%3A%2F%2Ffeverup.com%2Fm%2F793055&intsrc=CATF_15532",
-      "feat": 0,
-      "d": "A Funny Monologue by Patxi Zubeldia. Get Your Tickets Now!"
-    },
-    {
       "sku": "808404",
       "n": "The Alhambra and the Nasrid Palaces: Skip-the-line admission",
       "c": "tours",
@@ -1172,7 +1158,7 @@
       "cat": "Food & Drink",
       "v": "Málaga",
       "area": "Málaga",
-      "p": "From €34",
+      "p": "From €39",
       "img": "ae7b34c0-794c-11f1-9162-f6ecba384b1c.jpg",
       "url": "https://feverup.com/m/677296/en",
       "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=677296&u=https%3A%2F%2Ffeverup.com%2Fm%2F677296&intsrc=CATF_15532",
