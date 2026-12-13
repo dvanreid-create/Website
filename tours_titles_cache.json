@@ -24087,5 +24087,29 @@
       "da": "Bådtur langs Marbellas kyst, 8 timer",
       "fi": "Venematka Marbellan rannikolla, 8 tuntia"
     }
+  },
+  "viator:5718798P4": {
+    "h": "086dac4b8d3c540a14b819de0ce922c5",
+    "names": {
+      "en": "Electric Bike Rental in Malaga",
+      "es": "Alquiler de bicicletas eléctricas en Malaga",
+      "de": "E-Bike-Verleih in Malaga",
+      "fr": "Location de vélos électriques à Malaga",
+      "sv": "Elcykeluthyrning i Malaga",
+      "no": "Elektrisk sykkelutleie i Malaga",
+      "da": "Elektrisk cykeludlejning i Malaga"
+    }
+  },
+  "viator:374880P21": {
+    "h": "4b44804a4c8eb04853b1417ef8259387",
+    "names": {
+      "en": "Málaga boat tour with XXL slides, dolphins, and snorkeling",
+      "es": "Tour en barco por Malaga con toboganes XXL, delfines y snorkel",
+      "de": "Bootstour in Málaga mit XXL-Rutschen, Delfinen und Schnorcheln",
+      "fr": "Excursion en bateau à Malaga avec toboggans XXL, dauphins et snorkeling",
+      "sv": "Båttur i Malaga med XXL-rutschkanor, delfiner och snorkling",
+      "no": "Málaga båttur med XXL-sklier, delfiner og snorkling",
+      "da": "Bådtur fra Málaga med XXL-rutsjebaner, delfiner og snorkling"
+    }
   }
 }

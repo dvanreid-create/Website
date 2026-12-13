@@ -1,8 +1,5 @@
 {
  "_comment": "Events auto-removed by verify_ticket_links.py because their ticket link did not resolve to that event's buying page. Rebuilt every run; an event returns once its link verifies.",
- "generated": "2026-12-12",
- "drops": {
-  "Orquesta Filarmónica de Málaga — Concierto Programa 7": "CANNOT_FIX — no verifiable buy page (candidate rejected (PAST_EVENT: URL carries an earlier year ['2026'] than the event year 2027)) [was WRONG_EVENT: page '' h",
-  "+dMANÁ — Amar es combatir Show (tributo a Maná)": "CANNOT_FIX — no verifiable buy page (no live buy page found) [was WRONG_EVENT: page 'Entradas - Vitamin Producciones' has none of ['dmana', 'amar', 'combatir'] "
- }
+ "generated": "2026-12-13",
+ "drops": {}
 }
