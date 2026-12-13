@@ -3669,7 +3669,7 @@
 },
 "alejandro-estrada": {
 "name": "Alejandro Estrada",
-"mles": 63.7,
+"mles": 60.3,
 "links": [
 "https://teatrocervantes.com/es/genero/musica/temporada-2026-27/zambomba-flamenca-de-alejandro-estrada-2230"
 ],
@@ -4556,5 +4556,21 @@
 "https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Fc-mari-entradas%2F1987627211"
 ],
 "genre": "pop"
+},
+"loppiaistanssit": {
+"name": "Loppiaistanssit",
+"mles": 0.0,
+"links": [
+"https://www.universe.com/events/loppiaistanssit-saija-tuupanen-mikael-konttinen-tickets-3K9YNZ"
+],
+"genre": "mixed"
+},
+"valkoinen-ruusu": {
+"name": "Valkoinen ruusu",
+"mles": 0.0,
+"links": [
+"https://www.universe.com/events/valkoinen-ruusu-viihdekonsertti-saija-tuupanen-mikael-konttinen-tickets-28VLB0"
+],
+"genre": "mixed"
 }
 }
