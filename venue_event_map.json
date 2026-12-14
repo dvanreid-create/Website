@@ -5655,71 +5655,71 @@
    "source": "https://torremolinoscultura.es/eventos/getforcategory/musica",
    "note": "Auto-refreshed weekly by refresh_townhalls.py — town-hall-owned live music only.",
    "acts": {
-    "concierto: erase una vez la navidad 14/12/2026": {
-     "date": "14/12/2026",
-     "time": "20:00",
-     "venue": "Centro Cultural Pablo Ruiz Picasso",
-     "venue_name": "Concierto: Érase una vez la Navidad",
-     "genre": "mixed",
-     "paid_free": "Free",
-     "price": "Free",
-     "url": "https://torremolinoscultura.es/es/eventos/detail/concierto-erase-una-vez-la-navidad-qzdo",
-     "why": "Concierto navideño organizado por el Ayuntamiento de Torremolinos con la Coral LGTBI."
-    },
-    "concierto de navidad escuela municipal de musica 17/12/2026": {
+    "concierto de navidad escuela municipal de musica 17/12/2026 19:00 centro cultural pablo ruiz picasso, torremolinos": {
      "date": "17/12/2026",
      "time": "19:00",
-     "venue": "Centro Cultural Pablo Ruiz Picasso",
+     "venue": "Centro Cultural Pablo Ruiz Picasso, Torremolinos",
      "venue_name": "Concierto de Navidad Escuela Municipal de Música",
      "genre": "classical",
      "paid_free": "Free",
      "price": "Free",
      "url": "https://torremolinoscultura.es/es/eventos/detail/concierto-de-navidad-escuela-municipal-de-musica-chpj",
-     "why": "Concierto navideño de la Escuela Municipal de Música de Torremolinos."
+     "why": "Concierto navideño organizado por la Escuela Municipal de Música de Torremolinos, es decir, por el propio Ayuntamiento."
     },
-    "conciertos parroquiales navidad 17/12/2026": {
+    "conciertos parroquiales navidad (coral de torremolinos) 17/12/2026 19:30 parroquia san miguel, torremolinos": {
      "date": "17/12/2026",
      "time": "19:30",
-     "venue": "Parroquia San Miguel",
-     "venue_name": "Conciertos parroquiales Navidad",
-     "genre": "mixed",
+     "venue": "Parroquia San Miguel, Torremolinos",
+     "venue_name": "Conciertos parroquiales Navidad (Coral de Torremolinos)",
+     "genre": "classical",
      "paid_free": "Free",
      "price": "Free",
      "url": "https://torremolinoscultura.es/es/eventos/detail/conciertos-parroquiales-navidad-xltg",
-     "why": "Concierto parroquial incluido en la programación navideña del Ayuntamiento de Torremolinos."
+     "why": "Concierto coral navideño incluido en la programación de Navidad del Área de Cultura del Ayuntamiento."
     },
-    "conciertos parroquiales navidad 19/12/2026": {
+    "conciertos parroquiales navidad (coral santa maria del mar) 19/12/2026 19:15 parroquia santa maria del mar, torremolinos": {
      "date": "19/12/2026",
      "time": "19:15",
-     "venue": "Parroquia Santa María del Mar",
-     "venue_name": "Conciertos parroquiales Navidad",
-     "genre": "mixed",
+     "venue": "Parroquia Santa María del Mar, Torremolinos",
+     "venue_name": "Conciertos parroquiales Navidad (Coral Santa María del Mar)",
+     "genre": "classical",
      "paid_free": "Free",
      "price": "Free",
      "url": "https://torremolinoscultura.es/es/eventos/detail/conciertos-parroquiales-navidad-pkwy",
-     "why": "Concierto parroquial incluido en la programación navideña del Ayuntamiento de Torremolinos."
+     "why": "Concierto coral navideño organizado por el Ayuntamiento de Torremolinos (Área de Cultura)."
     },
-    "conciertos parroquiales navidad 20/12/2026": {
+    "conciertos parroquiales navidad (coro torremolinos gospel choir) 20/12/2026 19:00 parroquia nuestra senora del carmen de la carihuela, torremolinos": {
+     "date": "20/12/2026",
+     "time": "19:00",
+     "venue": "Parroquia Nuestra Señora del Carmen de la Carihuela, Torremolinos",
+     "venue_name": "Conciertos parroquiales Navidad (Coro Torremolinos Gospel Choir)",
+     "genre": "classical",
+     "paid_free": "Free",
+     "price": "Free",
+     "url": "https://torremolinoscultura.es/es/eventos/detail/conciertos-parroquiales-navidad-awzv",
+     "why": "Concierto coral navideño organizado por el Ayuntamiento de Torremolinos (Área de Cultura)."
+    },
+    "conciertos parroquiales navidad (coro voces para el recuerdo) 20/12/2026 20:00 parroquia madre del buen consejo, torremolinos": {
      "date": "20/12/2026",
      "time": "20:00",
-     "venue": "Parroquia Madre del Buen Consejo",
-     "venue_name": "Conciertos parroquiales Navidad",
-     "genre": "mixed",
+     "venue": "Parroquia Madre del Buen Consejo, Torremolinos",
+     "venue_name": "Conciertos parroquiales Navidad (Coro Voces para el Recuerdo)",
+     "genre": "classical",
      "paid_free": "Free",
      "price": "Free",
      "url": "https://torremolinoscultura.es/es/eventos/detail/conciertos-parroquiales-navidad-pmbv",
-     "why": "Concierto parroquial con Coral de Torremolinos y Gospel Choir, programación municipal."
+     "why": "Concierto coral navideño organizado por el Ayuntamiento de Torremolinos (Área de Cultura)."
     },
-    "gala flamenca con esperanza marquez 03/01/2027": {
+    "gala flamenca con esperanza marquez 03/01/2027 11:30 plaza costa del sol, torremolinos": {
      "date": "03/01/2027",
      "time": "11:30",
-     "venue": "Plaza Costa del Sol",
+     "venue": "Plaza Costa del Sol, Torremolinos",
      "venue_name": "Gala Flamenca con Esperanza Márquez",
      "genre": "flamenco",
      "paid_free": "Free",
      "price": "Free",
      "url": "https://torremolinoscultura.es/es/eventos/detail/gala-flamenca-con-esperanza-marquez-sscd",
-     "why": "Gala flamenca organizada por el Área de Cultura del Ayuntamiento de Torremolinos."
+     "why": "Gala flamenca gratuita organizada por el Área de Cultura del Ayuntamiento como parte de la programación navideña."
     }
    }
   },
@@ -7022,19 +7022,129 @@
   },
   "malagacultura": {
    "complete": true,
-   "source": "https://cultura.malaga.eu/es/actividades-culturales/actividades-musicales/",
+   "source": "https://cultura.malaga.eu/es/banda-municipal-de-musica/programacion-general/",
    "note": "Auto-refreshed weekly by refresh_townhalls.py — town-hall-owned live music only.",
    "acts": {
-    "concierto extraordinario de navidad de la banda municipal de musica de malaga 20": {
+    "musica coral navidena - coro del orfeon preuniversitario 14/12/2026 18:00 patio del archivo municipal": {
+     "date": "14/12/2026",
+     "time": "18:00",
+     "venue": "Patio del Archivo Municipal",
+     "venue_name": "Música Coral Navideña - Coro del Orfeón Preuniversitario",
+     "genre": "classical",
+     "paid_free": "Free",
+     "price": "Free",
+     "url": "https://cultura.malaga.eu/es/agenda/detalle-de-agenda/index.html?id=150267&tipoVO=2",
+     "why": "Concierto coral navideño organizado por el Área de Cultura del Ayuntamiento, entrada libre."
+    },
+    "musica coral navidena - coro de la basilica 15/12/2026 18:00 patio del archivo municipal": {
+     "date": "15/12/2026",
+     "time": "18:00",
+     "venue": "Patio del Archivo Municipal",
+     "venue_name": "Música Coral Navideña - Coro de la Basílica",
+     "genre": "classical",
+     "paid_free": "Free",
+     "price": "Free",
+     "url": "https://cultura.malaga.eu/es/agenda/detalle-de-agenda/index.html?id=150267&tipoVO=2",
+     "why": "Concierto coral navideño organizado por el Área de Cultura del Ayuntamiento, entrada libre."
+    },
+    "musica coral navidena - coro del orfeon preuniversitario 17/12/2026 18:00 patio del archivo municipal": {
+     "date": "17/12/2026",
+     "time": "18:00",
+     "venue": "Patio del Archivo Municipal",
+     "venue_name": "Música Coral Navideña - Coro del Orfeón Preuniversitario",
+     "genre": "classical",
+     "paid_free": "Free",
+     "price": "Free",
+     "url": "https://cultura.malaga.eu/es/agenda/detalle-de-agenda/index.html?id=150267&tipoVO=2",
+     "why": "Concierto coral navideño organizado por el Área de Cultura del Ayuntamiento, entrada libre."
+    },
+    "concierto extraordinario de navidad - banda municipal de musica de malaga 20/12/2026 20:00 catedral de malaga": {
      "date": "20/12/2026",
      "time": "20:00",
-     "venue": "Santa Iglesia Catedral Basílica Ntra. Sra. de la Encarnación de Málaga",
-     "venue_name": "Concierto Extraordinario de Navidad de la Banda Municipal de Música de Málaga",
+     "venue": "Catedral de Málaga",
+     "venue_name": "Concierto Extraordinario de Navidad - Banda Municipal de Música de Málaga",
      "genre": "classical",
      "paid_free": "Free",
      "price": "Free",
      "url": "https://cultura.malaga.eu/es/agenda/detalle-de-agenda/index.html?id=150266&tipoVO=2",
-     "why": "Concierto navideño organizado por la Banda Municipal de Música del Ayuntamiento de Málaga."
+     "why": "Concierto extraordinario de Navidad de la Banda Municipal, entrada libre hasta completar aforo."
+    },
+    "concierto de la banda municipal de musica de malaga 24/01/2027 12:00 jardin botanico-historico la concepcion": {
+     "date": "24/01/2027",
+     "time": "12:00",
+     "venue": "Jardín Botánico-Histórico La Concepción",
+     "venue_name": "Concierto de la Banda Municipal de Música de Málaga",
+     "genre": "classical",
+     "paid_free": "Free",
+     "price": "Free",
+     "url": "https://cultura.malaga.eu/es/banda-municipal-de-musica/programacion-general/",
+     "why": "Concierto gratuito incluido en la programación oficial de la Banda Municipal del Ayuntamiento."
+    },
+    "concierto de la banda municipal de musica de malaga 07/02/2027 12:00 museo de malaga": {
+     "date": "07/02/2027",
+     "time": "12:00",
+     "venue": "Museo de Málaga",
+     "venue_name": "Concierto de la Banda Municipal de Música de Málaga",
+     "genre": "classical",
+     "paid_free": "Free",
+     "price": "Free",
+     "url": "https://cultura.malaga.eu/es/banda-municipal-de-musica/programacion-general/",
+     "why": "Concierto gratuito incluido en la programación oficial de la Banda Municipal del Ayuntamiento."
+    },
+    "concierto de la banda municipal de musica de malaga 21/02/2027 12:00 jardin botanico-historico la concepcion": {
+     "date": "21/02/2027",
+     "time": "12:00",
+     "venue": "Jardín Botánico-Histórico La Concepción",
+     "venue_name": "Concierto de la Banda Municipal de Música de Málaga",
+     "genre": "classical",
+     "paid_free": "Free",
+     "price": "Free",
+     "url": "https://cultura.malaga.eu/es/banda-municipal-de-musica/programacion-general/",
+     "why": "Concierto gratuito incluido en la programación oficial de la Banda Municipal del Ayuntamiento."
+    },
+    "concierto extraordinario de cuaresma - banda municipal de musica de malaga 07/03/2027 17:00 iglesia del sagrado corazon (calle compania)": {
+     "date": "07/03/2027",
+     "time": "17:00",
+     "venue": "Iglesia del Sagrado Corazón (calle Compañía)",
+     "venue_name": "Concierto Extraordinario de Cuaresma - Banda Municipal de Música de Málaga",
+     "genre": "classical",
+     "paid_free": "Free",
+     "price": "Free",
+     "url": "https://cultura.malaga.eu/es/banda-municipal-de-musica/programacion-general/",
+     "why": "Concierto extraordinario de Cuaresma de la Banda Municipal, gratuito."
+    },
+    "concierto de la banda municipal de musica de malaga 04/04/2027 12:00 jardin botanico-historico la concepcion": {
+     "date": "04/04/2027",
+     "time": "12:00",
+     "venue": "Jardín Botánico-Histórico La Concepción",
+     "venue_name": "Concierto de la Banda Municipal de Música de Málaga",
+     "genre": "classical",
+     "paid_free": "Free",
+     "price": "Free",
+     "url": "https://cultura.malaga.eu/es/banda-municipal-de-musica/programacion-general/",
+     "why": "Concierto gratuito incluido en la programación oficial de la Banda Municipal del Ayuntamiento."
+    },
+    "concierto de la banda municipal de musica de malaga 18/04/2027 12:00 museo de malaga": {
+     "date": "18/04/2027",
+     "time": "12:00",
+     "venue": "Museo de Málaga",
+     "venue_name": "Concierto de la Banda Municipal de Música de Málaga",
+     "genre": "classical",
+     "paid_free": "Free",
+     "price": "Free",
+     "url": "https://cultura.malaga.eu/es/banda-municipal-de-musica/programacion-general/",
+     "why": "Concierto gratuito incluido en la programación oficial de la Banda Municipal del Ayuntamiento."
+    },
+    "concierto de la banda municipal de musica de malaga 02/05/2027 12:00 ies vicente espinel": {
+     "date": "02/05/2027",
+     "time": "12:00",
+     "venue": "IES Vicente Espinel",
+     "venue_name": "Concierto de la Banda Municipal de Música de Málaga",
+     "genre": "classical",
+     "paid_free": "Free",
+     "price": "Free",
+     "url": "https://cultura.malaga.eu/es/banda-municipal-de-musica/programacion-general/",
+     "why": "Concierto gratuito incluido en la programación oficial de la Banda Municipal del Ayuntamiento."
     }
    }
   },
