@@ -2177,6 +2177,86 @@
     "fi": "Liput →"
    },
    "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-afd62228f2a1f566.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "La Banda Sonora de los 60",
+   "headBottom": true,
+   "expires": "2027-02-12",
+   "sub": {
+    "en": "Fri 12 Feb · Sala Fundación Unicaja María Cristina · Málaga",
+    "es": "Vie 12 feb · Sala Fundación Unicaja María Cristina · Málaga",
+    "de": "Fr 12 Feb · Sala Fundación Unicaja María Cristina · Málaga",
+    "fr": "ven. 12 févr. · Sala Fundación Unicaja María Cristina · Málaga",
+    "sv": "fre 12 feb · Sala Fundación Unicaja María Cristina · Málaga",
+    "no": "fre 12 feb · Sala Fundación Unicaja María Cristina · Málaga",
+    "da": "fre 12 feb · Sala Fundación Unicaja María Cristina · Málaga",
+    "fi": "pe 12 helmik. · Sala Fundación Unicaja María Cristina · Málaga"
+   },
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=109469&u=https%3A%2F%2Ffeverup.com%2Fm%2F109469&intsrc=CATF_15532",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-7bd693fa3b5997cb.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "The Best of Zarzuela",
+   "headBottom": true,
+   "expires": "2027-02-12",
+   "sub": {
+    "en": "Fri 12 Feb · Sala Fundación Unicaja María Cristina · Málaga",
+    "es": "Vie 12 feb · Sala Fundación Unicaja María Cristina · Málaga",
+    "de": "Fr 12 Feb · Sala Fundación Unicaja María Cristina · Málaga",
+    "fr": "ven. 12 févr. · Sala Fundación Unicaja María Cristina · Málaga",
+    "sv": "fre 12 feb · Sala Fundación Unicaja María Cristina · Málaga",
+    "no": "fre 12 feb · Sala Fundación Unicaja María Cristina · Málaga",
+    "da": "fre 12 feb · Sala Fundación Unicaja María Cristina · Málaga",
+    "fi": "pe 12 helmik. · Sala Fundación Unicaja María Cristina · Málaga"
+   },
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=858710&u=https%3A%2F%2Ffeverup.com%2Fm%2F858710&intsrc=CATF_15532",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
   }
  ],
  "info": [
