@@ -201,6 +201,13 @@
    "aliases": [],
    "host": "awin1.com/cread.php?awinmid=13034&awinaffid=2958081&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-david-bisbal-fuengirola-DAVIDBISBAL2027DAVIDBISBAL2027MARE%2F",
    "expires": "2027-07-22"
+  },
+  {
+   "label": "André Rieu",
+   "program": "Ticketmaster",
+   "aliases": [],
+   "host": "ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Fandre-rieu-entradas%2F811553694",
+   "expires": "2028-01-18"
   }
  ]
 }
