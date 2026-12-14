@@ -16497,16 +16497,15 @@
     }
   },
   "viator:5502350P1": {
-    "h": "402196ab11d81430aa30b3a9e45cb992",
+    "h": "f995a1308482e750081feaac2db1114b",
     "names": {
-      "en": "Málaga Tour Picasso Museum Expert Art Guide small groups",
-      "es": "Tour por Málaga: Museo Picasso con guía experto de arte en grupos reducidos",
-      "de": "Malaga Tour Picasso-Museum Experten-Kunstführung kleine Gruppen",
-      "fr": "Málaga : visite du musée Picasso avec guide expert en art, petits groupes",
-      "sv": "Málaga-tur Picassomuseet Expertguidad konstvisning i små grupper",
-      "no": "Málaga-tur Picasso-museet ekspertguide i kunst, små grupper",
-      "da": "Málaga-tur: Picasso-museet med kunstekspert-guide i små grupper",
-      "fi": "Málaga-kierros: Picasso-museo asiantuntijaoppaan kanssa, pienryhmät"
+      "en": "Málaga Tour Picasso Museum Expert Art Guide",
+      "es": "Málaga Tour Museo Picasso Guía Experto en Arte",
+      "de": "Málaga Tour Picasso Museum Experten-Kunstführung",
+      "fr": "Málaga Tour Musée Picasso Guide Expert en Art",
+      "no": "Málaga-tur: Picassomuseet med ekspertguide innen kunst",
+      "da": "Málaga Tour Picasso Museum Ekspertguide i Kunst",
+      "fi": "Málaga-kierros Picasso-museoon asiantuntevan taideoppaan kanssa"
     }
   },
   "viator:6874P197": {
@@ -23114,16 +23113,15 @@
     }
   },
   "viator:5651018P6": {
-    "h": "5bc696201436ec41346e11af82197801",
+    "h": "e136ab5e417dfce4a493e63e137f99fb",
     "names": {
-      "en": "Discover Flamenco: Fun Beginner Dance Class in Málaga",
-      "es": "Descubre el Flamenco: Divertida clase de baile para principiantes en Málaga",
-      "de": "Flamenco entdecken: Spaßiger Tanzkurs für Anfänger in Málaga",
-      "fr": "Découvrez le Flamenco : Cours de danse ludique pour débutants à Málaga",
-      "sv": "Upptäck flamenco: Rolig nybörjarkurs i dans i Málaga",
-      "no": "Oppdag flamenco: Morsomt nybegynnerkurs i dans i Málaga",
-      "da": "Oplev flamenco: Sjov danseklasse for begyndere i Málaga",
-      "fi": "Tutustu flamencoon: hauska aloittelijoiden tanssitunti Málagassa"
+      "en": "Beginner Flamenco Class with a Professional Dancer in Málaga",
+      "es": "Clase de Flamenco para Principiantes con Bailaor Profesional en Málaga",
+      "de": "Flamenco-Kurs für Anfänger mit einem professionellen Tänzer in Málaga",
+      "fr": "Cours de Flamenco pour Débutants avec un Danseur Professionnel à Málaga",
+      "no": "Nybegynnerkurs i flamenco med profesjonell danser i Málaga",
+      "da": "Begynderkursus i Flamenco med en Professionel Danser i Málaga",
+      "fi": "Flamencon alkeiskurssi ammattitanssijan kanssa Málagassa"
     }
   },
   "viator:197063P106": {
@@ -24109,7 +24107,20 @@
       "fr": "Excursion en bateau à Malaga avec toboggans XXL, dauphins et snorkeling",
       "sv": "Båttur i Malaga med XXL-rutschkanor, delfiner och snorkling",
       "no": "Málaga båttur med XXL-sklier, delfiner og snorkling",
-      "da": "Bådtur fra Málaga med XXL-rutsjebaner, delfiner og snorkling"
+      "da": "Bådtur fra Málaga med XXL-rutsjebaner, delfiner og snorkling",
+      "fi": "Málagan venekierros XXL-liukumäillä, delfiineillä ja snorklauksella"
+    }
+  },
+  "viator:5718798P3": {
+    "h": "8d9abd9cf6c31e537e736aa78feb70b6",
+    "names": {
+      "en": "Bike Rental in Malaga Explore at Your Own Pace",
+      "es": "Alquiler de Bicicletas en Málaga Explora a tu Ritmo",
+      "de": "Fahrradverleih in Malaga – Erkunde in deinem eigenen Tempo",
+      "fr": "Location de Vélos à Malaga Explorez à Votre Rythme",
+      "no": "Sykkelutleie i Malaga – utforsk i ditt eget tempo",
+      "da": "Cykeludlejning i Malaga Udforsk i Dit Eget Tempo",
+      "fi": "Polkupyörän vuokraus Málagassa – tutustu omaan tahtiin"
     }
   }
 }

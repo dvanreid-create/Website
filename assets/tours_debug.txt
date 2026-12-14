@@ -1,6 +1,9 @@
-=== tours_debug Sun Dec 13 10:41:05 PM UTC 2026 ===
+=== tours_debug Mon Dec 14 05:40:13 AM UTC 2026 ===
 srchash=7e2d93246f15e25f1010219681334b2a
 --- rebuild procs ---
-none
+1508739 /bin/sh -c cd /root/ops-stack && docker compose exec -T -e ML_ROOT=/app/runtime worker bash /app/orchestrator/tours_deploy.sh >> /root/ops-stack/tours-cron.log 2>&1
+1508740 docker compose exec -T -e ML_ROOT=/app/runtime worker bash /app/orchestrator/tours_deploy.sh
+1508756 /usr/libexec/docker/cli-plugins/docker-compose compose exec -T -e ML_ROOT=/app/runtime worker bash /app/orchestrator/tours_deploy.sh
+1508776 bash /app/orchestrator/tours_deploy.sh
 --- tours_rebuild.log (tail 80) ---
 [tours] another deploy is already running -> exiting (no overlap)
