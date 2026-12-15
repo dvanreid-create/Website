@@ -4722,6 +4722,18 @@
      "venue_name": "Farruquito en Concierto",
      "genre": "Flamenco",
      "why": "COVERAGE GAP FOUND 2026-09-30, caught specifically because Sofia asked why the earlier Tue 13/Wed 14 Oct WebSearch-based sweep found nothing when this unientradas province listing turned up real gaps minutes later. BROWSER-CONFIRMED: unientradas 26-27ConcFarruqu renders 'FARRUQUITO EN CONCIERTO, Miercoles 14/10/2026 20:00, TEATRO CERVANTES', live seat map + 'Ver precios' control. Billed 'EN CONCIERTO' (not just a Danza Malaga dance slot) - Farruquito is a flamenco dancer whose shows are built around live cante/guitar, same category this site already carries other flamenco artists in (Cristian de Moret, Javier Ruibal), so IN SCOPE as live music, unlike the surrounding Danza Malaga programme (contemporary dance pieces like 'Blanco, Solido, Cristalino' 13 Oct, 'Tierras Raras', 'El Corsario' etc - checked, no 'en concierto' framing, no live-music angle found, correctly left out). ROOT CAUSE OF THE MISS: the earlier sweep for 13/14 Oct used WebSearch/press aggregators only and never checked Teatro Cervantes' own box office (unientradas.es) directly - the exact same blind spot the other 5 gaps found this session came from. Teatro Cervantes' programme is structurally under-covered by both the automated weekly sweep AND by ad hoc WebSearch verification; it needs to be checked directly on unientradas, not inferred from search results."
+    },
+    "maria pelae navidad flamenca a lo pelae": {
+     "url": "https://www.teatrocervantes.com/es/genero/musica/navidad-en-el-cervantes-y-echegaray-2026/navidad-flamenca-a-lo-pelae-2352",
+     "prefer": "map",
+     "date": "19/12/2026",
+     "why": "AUTO-REPAIRED 2026-12-15 by verify_ticket_links: prior link failed; this buy page was web-searched and passed the same verification (event page, tokens, year, not a homepage)."
+    },
+    "alejandro estrada zambomba en navidad": {
+     "url": "https://www.teatrocervantes.com/es/genero/musica/temporada-2026-27/zambomba-flamenca-de-alejandro-estrada-2230",
+     "prefer": "map",
+     "date": "22/12/2026",
+     "why": "AUTO-REPAIRED 2026-12-15 by verify_ticket_links: prior link failed; this buy page was web-searched and passed the same verification (event page, tokens, year, not a homepage)."
     }
    }
   },
@@ -6395,6 +6407,12 @@
      "date": "17/10/2026",
      "venue_name": "Festival de Tributos — Disorder / Bombtruck / Black Horsemen (American Rock Festival)",
      "why": "GENERIC-LANDING REPAIR 2026-09-21. The card — 'Festival de Tributos — Disorder (System of a Down), Bombtruck (Rage Against The Machine), Black Horsemen (Metallica)', Louie Louie Estepona, 17 Oct — was shipping https://conciertos.club/malaga, the seller's city landing. THREE sources agree it is one show, all read in browser 2026-09-21: the venue's own bill (louielouierockbar.com/conciertos/) reads '17/10 American Rock Festival'; the venue's /tickets/ page lists 17/10/2026 and links its poster to this entradium URL; conciertos.club's dated agenda lists it under 'Sabado 17 de Octubre' as 'LOUIE LOUIE. ESTEPONA (MALAGA) 15/18€' with the matching slug festival-de-tributos-american-rock-stars-estepona. KEY IS DELIBERATELY SHORT ('festival de tributos') because _venue_lookup needs the key's tokens to be a SUBSET of our act string, and our act string names the three tribute bands rather than the 'American Rock Stars' billing — a longer key silently fails to match, which is how this row stayed on the landing page. Routed to the venue's own seller rather than conciertos.club: neither pays us, and conciertos.club's links carry conciertos.club's own affiliate ids. Destination not openable from this machine (403 across the entradium platform)."
+    },
+    "queen of magic tributo a queen": {
+     "url": "https://woutick.com/es/entradas/queen-of-magic-el-mejor-tributo-a-queen-en-estepona",
+     "prefer": "map",
+     "date": "02/01/2027",
+     "why": "AUTO-REPAIRED 2026-12-15 by verify_ticket_links: prior link failed; this buy page was web-searched and passed the same verification (event page, tokens, year, not a homepage)."
     }
    }
   },

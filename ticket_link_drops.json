@@ -1,5 +1,9 @@
 {
  "_comment": "Events auto-removed by verify_ticket_links.py because their ticket link did not resolve to that event's buying page. Rebuilt every run; an event returns once its link verifies.",
- "generated": "2026-12-14",
- "drops": {}
+ "generated": "2026-12-15",
+ "drops": {
+  "Rondalla Sierra Almijara": "CANNOT_FIX — no verifiable buy page (candidate rejected (PAST_EVENT: page says the event is over ('este evento ha pasado'))) [was WRONG_EVENT: page '' has none ",
+  "Rockin&#x27; Race Jamboree 2027 (3-7 Feb)": "CANNOT_FIX — no verifiable buy page (candidate rejected (UNVERIFIED: host blocks bots and no matching browser-verified URL)) [was UNVERIFIED: host blocks bots a",
+  "El Barrio — Gira 2027": "CANNOT_FIX — no verifiable buy page (no live buy page found) [was GENERIC: homepage/search/listing: https://cantautorelbarrio.com/ -> https://cantautorelbarrio."
+ }
 }
