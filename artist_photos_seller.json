@@ -1481,7 +1481,7 @@
 },
 "kabrones": {
 "url": "",
-"t": 1796024895.4091105,
+"t": 1797304827.9642637,
 "src": ""
 },
 "certamen-de-pastorales-gabriel-munoz": {
@@ -1611,7 +1611,7 @@
 },
 "iberica-jazz": {
 "url": "",
-"t": 1796024893.8999908,
+"t": 1797304825.3114264,
 "src": ""
 },
 "concierto-de-navidad-de-la-coral-santa-cecilia": {
@@ -1626,17 +1626,17 @@
 },
 "hans-zimmer-y-los-grandes-del-cine": {
 "url": "",
-"t": 1796095016.1859117,
+"t": 1797304824.6771486,
 "src": ""
 },
 "idilio": {
 "url": "",
-"t": 1796095016.898537,
+"t": 1797304825.9725854,
 "src": ""
 },
 "juventude": {
 "url": "",
-"t": 1796095017.5773447,
+"t": 1797304826.583799,
 "src": ""
 },
 "javi-medina": {
@@ -1927,6 +1927,31 @@
 "valkoinen-ruusu": {
 "url": "",
 "t": 1797217974.3771157,
+"src": ""
+},
+"authentic-flamenco-at-el-gallo-ronco": {
+"url": "https://applications-media.feverup.com/image/upload/f_auto,ar_15:8,c_fill/fever2/plan/photo/60d9d142-73c3-11f1-b9bc-22d334599d9c.jpeg",
+"t": 1797304823.754531,
+"src": "https://feverup.com/m/676381"
+},
+"cientocero": {
+"url": "",
+"t": 1797304824.5566025,
+"src": ""
+},
+"kelipe-flamenco-show-in-malaga": {
+"url": "https://applications-media.feverup.com/image/upload/f_auto,ar_15:8,c_fill/fever2/plan/photo/fcc097e6-677b-11ee-b8c6-3ec1f7e12dff",
+"t": 1797304829.0653076,
+"src": "https://feverup.com/m/141765"
+},
+"rockin-race-jamboree-2027": {
+"url": "https://rockinrace.com/wp-content/uploads/2026/03/BONO-2027-ticket.jpg",
+"t": 1797304830.6009848,
+"src": "https://rockinrace.com/entradas/"
+},
+"the-rapants": {
+"url": "",
+"t": 1797304831.2165287,
 "src": ""
 }
 }
