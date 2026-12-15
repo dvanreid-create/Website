@@ -1,7 +1,7 @@
 {
   "_comment": "Auto-written by tours_scrape.py each sweep; read by build_site.py for Málaga Tours & More. Tours first (biggest Fever commission).",
-  "generated": "2026-12-14",
-  "count": 113,
+  "generated": "2026-12-15",
+  "count": 114,
   "items": [
     {
       "sku": "194665",
@@ -141,7 +141,7 @@
       "url": "https://feverup.com/m/872171/en",
       "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=872171&u=https%3A%2F%2Ffeverup.com%2Fm%2F872171&intsrc=CATF_15532",
       "feat": 0,
-      "d": "Disfruta de \"Himar Armas: Adulto en Prácticas\" en Belushi Club de Comedia, Zaragoza. Un monólogo lleno de humor e interacción sobre sobrevivir a la vida adulta. ¡Consigue ya tus entradas!"
+      "d": "Enjoy \"Himar Armas: Adulto en Prácticas\" at Belushi Club de Comedia, Zaragoza. A monologue full of humour and interaction about surviving adult life. Get your tickets now!"
     },
     {
       "sku": "141812",
@@ -478,6 +478,20 @@
       "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=409385&u=https%3A%2F%2Ffeverup.com%2Fm%2F409385&intsrc=CATF_15532",
       "feat": 0,
       "d": "Delve into history and mystery with a night visit to the English cemetery. A route illuminated by lanterns that reveals legends, forgotten characters and the silent charm of this heritage site. Ideal for lovers of the occult, history and out-of-the-ordinary experiences."
+    },
+    {
+      "sku": "141792",
+      "n": "Doña Felisa Winery: Guided tour and wine tasting or lunch",
+      "c": "tours",
+      "cat": "Walking Tour",
+      "v": "Málaga",
+      "area": "Málaga",
+      "p": "From €15",
+      "img": "e5802140-677c-11ee-95ff-d6a9f1426772",
+      "url": "https://feverup.com/m/141792/en",
+      "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=141792&u=https%3A%2F%2Ffeverup.com%2Fm%2F141792&intsrc=CATF_15532",
+      "feat": 0,
+      "d": "Discover the secrets of wine and let yourself be surprised at Bodega Doña Felisa. Get your tickets!"
     },
     {
       "sku": "837649",
@@ -1522,7 +1536,7 @@
       "cat": "Games",
       "v": "Málaga",
       "area": "Málaga",
-      "p": "From €22",
+      "p": "From €20",
       "img": "94e2e4c8-1271-11f1-9fde-5a92634d281f.jpg",
       "url": "https://feverup.com/m/813144/en",
       "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=813144&u=https%3A%2F%2Ffeverup.com%2Fm%2F813144&intsrc=CATF_15532",
