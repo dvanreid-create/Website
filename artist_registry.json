@@ -3142,7 +3142,7 @@
 "name": "El Fantasma de la Ópera",
 "mles": 0.0,
 "links": [
-"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fteatro%2Fentradas-el-fantasma-de-la-opera-malaga%2F"
+"https://www.giglon.com/web/guest/todos?idEvent=el-fantasma-de-la-opera-concierto-a-piano-y-voz-esad-malaga"
 ],
 "genre": "classical"
 },
@@ -4613,5 +4613,29 @@
 "https://www.enterticket.es/eventos/concierto-the-rapants-malaga-sala-marte-viernes-5-de-febrero-750313"
 ],
 "genre": "pop"
+},
+"la-bella-y-la-bestia-tributo-musical": {
+"name": "La Bella y la Bestia, Tributo Musical",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fen-familia%2Fentradas-la-bella-y-la-bestia-tributo-musical-malaga%2F"
+],
+"genre": "tribute"
+},
+"el-rey-leon-tributo-musical": {
+"name": "El Rey León, Tributo Musical",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fen-familia%2Fentradas-el-rey-leon-tributo-musical-malaga-32580325801796%2F"
+],
+"genre": "tribute"
+},
+"cenicienta-tributo-musical": {
+"name": "Cenicienta, Tributo Musical",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fteatro%2Fentradas-cenicienta-tributo-musical-malaga-35426354261796%2F"
+],
+"genre": "tribute"
 }
 }
