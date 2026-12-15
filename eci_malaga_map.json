@@ -1,8 +1,8 @@
 {
   "_comment": "EL CORTE INGLES — MALAGA PROVINCE MUSIC INVENTORY. Built 2026-09-21 by reading ECI's own recinto directory (elcorteingles.es/entradas/recintos/malaga/) and every venue page under it, in Sofia's browser session — the box and the Claude sandbox are both IP-blocked by ECI. PURPOSE: eci_resolve() in build_site.py only ever runs for STARLITE rows (its first line returns unchanged unless the venue contains 'starlite'), so ECI was invisible for every other Malaga room. Leoni Torres (18 Oct, Sala Paris 15) was live on a promoter page paying NOTHING while ECI sold the same night at 48,50 EUR. Sofia: 'we need to make sure ECI is always covered, not only linked to Starlite'. This file is that coverage. REFRESH IT from the same directory whenever the window rolls.",
-  "generated": "2026-12-01",
+  "generated": "2026-12-15",
   "source": "https://www.elcorteingles.es/entradas/recintos/malaga/",
-  "venues_scanned": 26,
+  "venues_scanned": 23,
   "events": [
     {
       "act": "Antoñito Molina",
@@ -29,22 +29,6 @@
       "city": "Torremolinos"
     },
     {
-      "act": "DJ Symphonic - 80s & 90s Edition",
-      "ymd": "2026-12-06",
-      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-dj-symphonic-80s-90s-edition-malaga-54973549733113/",
-      "eci_from": 35,
-      "venue": "FYCMA",
-      "city": "Málaga"
-    },
-    {
-      "act": "Dj Symphonic & Royal Film Concert Orchestra",
-      "ymd": "2026-12-06",
-      "url": "https://www.elcorteingles.es/entradas/festivales/entradas-dj-symphonic-royal-film-concert-orchestra-malaga-55052550523113/",
-      "eci_from": 35,
-      "venue": "FYCMA",
-      "city": "Málaga"
-    },
-    {
       "act": "DJ Symphonic New Edition",
       "ymd": "2027-01-28",
       "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-dj-symphonic-new-edition-malaga/",
@@ -59,6 +43,14 @@
       "eci_from": 60,
       "venue": "Málaga Forum",
       "city": "Málaga"
+    },
+    {
+      "act": "Festival de Rock de Fuengirola",
+      "ymd": "2027-06-05",
+      "url": "https://www.elcorteingles.es/entradas/festivales/entradas-festival-de-rock-de-fuengirola-fuengirola-ROCKMARE27ROCKMARE27MARE/",
+      "eci_from": 45,
+      "venue": "Marenostrum Fuengirola",
+      "city": "Fuengirola"
     },
     {
       "act": "Alejandro Sanz - ¿Y Ahora Qué +?",
@@ -197,6 +189,14 @@
       "city": "Marbella"
     },
     {
+      "act": "Pablo Alborán - Starlite Occident 2027",
+      "ymd": "2027-07-02",
+      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-pablo-alboran-starlite-occident-2027-marbella/",
+      "eci_from": 63,
+      "venue": "Starlite Festival",
+      "city": "Marbella"
+    },
+    {
       "act": "Alice Cooper - Starlite Occident 2027",
       "ymd": "2027-07-08",
       "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-alice-cooper-starlite-occident-2027-marbella/",
@@ -277,6 +277,14 @@
       "city": "Málaga"
     },
     {
+      "act": "Concierto de Cuaresma",
+      "ymd": "2027-03-12",
+      "url": "https://www.elcorteingles.es/entradas/teatro/entradas-concierto-de-cuaresma-malaga-2027-03-12/",
+      "eci_from": 25,
+      "venue": "Teatro del Soho CaixaBank",
+      "city": "Málaga"
+    },
+    {
       "act": "Pedro el Granaíno - Pan de Oro - Flamenco en el Soho",
       "ymd": "2027-03-18",
       "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-pedro-el-granaino-pan-de-oro-malaga-62060620603087/",
@@ -301,6 +309,38 @@
       "city": "Málaga"
     },
     {
+      "act": "Luar Na Lubre",
+      "ymd": "2027-04-14",
+      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-luar-na-lubre-malaga-62894628943087/",
+      "eci_from": 26.75,
+      "venue": "Teatro del Soho CaixaBank",
+      "city": "Málaga"
+    },
+    {
+      "act": "Popurri - Isabel do Diego - Autóctonxs by San Miguel",
+      "ymd": "2027-05-08",
+      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-popurri-isabel-do-diego-malaga-62782627823087/",
+      "eci_from": 20,
+      "venue": "Teatro del Soho CaixaBank",
+      "city": "Málaga"
+    },
+    {
+      "act": "Pentagrama Español Larios Pop",
+      "ymd": "2027-05-20",
+      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-pentagrama-espanol-larios-pop-malaga-59017590173087/",
+      "eci_from": 25,
+      "venue": "Teatro del Soho CaixaBank",
+      "city": "Málaga"
+    },
+    {
+      "act": "El Fantasma de la Ópera, Concierto a Piano y Voz",
+      "ymd": "2026-12-26",
+      "url": "https://www.elcorteingles.es/entradas/teatro/entradas-el-fantasma-de-la-opera-malaga/",
+      "eci_from": 24.26,
+      "venue": "Teatro ESAD",
+      "city": "Málaga"
+    },
+    {
       "act": "Capullo de Jerez",
       "ymd": "2027-02-26",
       "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-capullo-de-jerez-malaga-60927609271796/",
@@ -315,22 +355,6 @@
       "eci_from": 22.05,
       "venue": "Teatro ESAD",
       "city": "Málaga"
-    },
-    {
-      "act": "Pitingo - Navidades del Mundo",
-      "ymd": "2026-12-04",
-      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-pitingo-navidades-del-mundo-velez-malaga/",
-      "eci_from": 33,
-      "venue": "Teatro Lope de Vega",
-      "city": "Vélez-Málaga"
-    },
-    {
-      "act": "Zambomba Manuel Periquín",
-      "ymd": "2026-12-12",
-      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-zambomba-manuel-periquin-velez-malaga/",
-      "eci_from": 17.5,
-      "venue": "Teatro Lope de Vega",
-      "city": "Vélez-Málaga"
     }
   ]
 }
