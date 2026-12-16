@@ -35,7 +35,7 @@ piece("3a-data-xmas",
   "data-xmas=\"1\"' if _xmas_pred(e)")
 
 piece("3b-state",
-  "fArea=null, thOn=false, xmasOn=false;",
+  "fArea=null, thOn=false;",
   "fArea=null, thOn=false, xmasOn=false, dateFrom='', dateTo='';",
   "xmasOn=false, dateFrom='', dateTo='';")
 
@@ -50,17 +50,18 @@ piece("3cr-range-match",
   "if(dateFrom&&dd<dateFrom)return false;")
 
 piece("3d1-anyfilter-range",
-  "||thOn||xmasOn||(fArea&&fArea.length));}",
-  "||thOn||xmasOn||dateFrom||dateTo||(fArea&&fArea.length));}",
+  "||freeOn||dateMode||thOn||(fArea&&fArea.length));}",
+  "||freeOn||dateMode||thOn||xmasOn||dateFrom||dateTo||(fArea&&fArea.length));}",
   "||xmasOn||dateFrom||dateTo||")
 piece("3d2-daterange-expose",
-  "window.__mlXmas=function(v){xmasOn=(v===undefined?!xmasOn:!!v);apply();if(xmasOn){_evScroll();}return xmasOn;};",
+  "var farBox=null;",
   "window.__mlXmas=function(v){xmasOn=(v===undefined?!xmasOn:!!v);apply();if(xmasOn){_evScroll();}return xmasOn;};"
-  "window.__mlDateState=function(){return !!(dateFrom||dateTo||(datef&&datef.value));};window.__mlDateRange=function(a,b){dateFrom=a||'';dateTo=b||'';if(datef){datef.value='';}dateMode='';document.querySelectorAll('.chip[data-mode]').forEach(function(o){o.classList.remove('chip-on');o.classList.add('chip-off');});apply();if(dateFrom||dateTo){_evScroll();}return true;};",
+  "window.__mlDateState=function(){return !!(dateFrom||dateTo||(datef&&datef.value));};window.__mlDateRange=function(a,b){dateFrom=a||'';dateTo=b||'';if(datef){datef.value='';}dateMode='';document.querySelectorAll('.chip[data-mode]').forEach(function(o){o.classList.remove('chip-on');o.classList.add('chip-off');});apply();if(dateFrom||dateTo){_evScroll();}return true;};"
+  "var farBox=null;",
   "window.__mlDateRange=function(a,b)")
 
 piece("3e-reset",
-  "dateMode='';freeOn=false;xmasOn=false;expanded=true;",
+  "dateMode='';freeOn=false;expanded=true;",
   "dateMode='';freeOn=false;xmasOn=false;dateFrom='';dateTo='';expanded=true;",
   "xmasOn=false;dateFrom='';dateTo='';expanded=true;")
 
