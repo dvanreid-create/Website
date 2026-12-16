@@ -621,7 +621,11 @@
 },
 "jose-fermin-fernandez": {
 "name": "José Fermín Fernández",
-"mles": 54.7
+"mles": 54.7,
+"links": [
+"https://www.teatrocervantes.com/es/genero/musica/flamenco-lo-seras-tu-2027/jose-fermin-fernandez-2417"
+],
+"genre": "flamenco"
 },
 "joni-jimenez-y-jesus-mendez": {
 "name": "Joni Jiménez y Jesús Méndez",
@@ -4714,5 +4718,93 @@
 "https://www.unientradas.es/es/espectaculo/manuel-lombo-piano-piano/26-27LomboPiano"
 ],
 "genre": "flamenco"
+},
+"manuel-de-la-nina": {
+"name": "Manuel de la Niña",
+"mles": 0.0,
+"links": [
+"https://www.teatrocervantes.com/es/genero/musica/flamenco-lo-seras-tu-2027/manuel-de-la-nina-2416"
+],
+"genre": "flamenco"
+},
+"arcangel-y-sergio-de-lope": {
+"name": "Arcángel y Sergio de Lope",
+"mles": 0.0,
+"links": [
+"https://www.teatrocervantes.com/es/genero/musica/flamenco-lo-seras-tu-2027/arcangel-y-sergio-de-lope-2274"
+],
+"genre": "flamenco"
+},
+"sandra-carrasco-y-david-de-arahal": {
+"name": "Sandra Carrasco y David de Arahal",
+"mles": 0.0,
+"links": [
+"https://www.teatrocervantes.com/es/genero/musica/flamenco-lo-seras-tu-2027/sandra-carrasco-con-david-de-arahal-2248"
+],
+"genre": "flamenco"
+},
+"jesus-mendez": {
+"name": "Jesús Méndez",
+"mles": 0.0,
+"links": [
+"https://www.teatrocervantes.com/es/genero/musica/flamenco-lo-seras-tu-2027/jesus-mendez-2275"
+],
+"genre": "flamenco"
+},
+"antonio-rey": {
+"name": "Antonio Rey",
+"mles": 0.0,
+"links": [
+"https://www.teatrocervantes.com/es/genero/musica/flamenco-lo-seras-tu-2027/antonio-rey-2249"
+],
+"genre": "flamenco"
+},
+"rafael-ramirez": {
+"name": "Rafael Ramírez",
+"mles": 0.0,
+"links": [
+"https://www.teatrocervantes.com/es/genero/musica/flamenco-lo-seras-tu-2027/rafael-ramirez-2250"
+],
+"genre": "flamenco"
+},
+"galacho-de-malaga": {
+"name": "Galacho de Málaga",
+"mles": 0.0,
+"links": [
+"https://www.teatrocervantes.com/es/genero/musica/flamenco-lo-seras-tu-2027/galacho-de-malaga-2418"
+],
+"genre": "flamenco"
+},
+"tino-di-geraldo": {
+"name": "Tino di Geraldo",
+"mles": 0.0,
+"links": [
+"https://www.teatrocervantes.com/es/genero/musica/flamenco-lo-seras-tu-2027/tino-di-geraldo-2299"
+],
+"genre": "flamenco"
+},
+"teresa-hernandez": {
+"name": "Teresa Hernández",
+"mles": 0.0,
+"links": [
+"https://www.teatrocervantes.com/es/genero/musica/flamenco-lo-seras-tu-2027/teresa-hernandez-2419"
+],
+"genre": "flamenco"
+},
+"andres-barrios": {
+"name": "Andrés Barrios",
+"mles": 0.0,
+"links": [
+"https://www.teatrocervantes.com/es/genero/musica/flamenco-lo-seras-tu-2027/andres-barrios-2266"
+],
+"genre": "flamenco"
+},
+"la-dolorosa-y-antologia-de-la-zarzuela": {
+"name": "La Dolorosa y Antología de la Zarzuela",
+"mles": 0.0,
+"links": [
+"https://www.teatrocervantes.com/es/genero/musica/temporada-2026-27/la-dolorosa-y-antologia-de-zarzuela-2392"
+],
+"genre": "classical"
 }
 }
