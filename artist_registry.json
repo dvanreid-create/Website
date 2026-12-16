@@ -609,7 +609,11 @@
 },
 "daniel-casares": {
 "name": "Daniel Casares",
-"mles": 0.0
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-daniel-casares-malaga-62036620363087%2F"
+],
+"genre": "flamenco"
 },
 "daniel-zapico": {
 "name": "Daniel Zapico",
@@ -4637,5 +4641,38 @@
 "https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fteatro%2Fentradas-cenicienta-tributo-musical-malaga-35426354261796%2F"
 ],
 "genre": "tribute"
+},
+"fito-fitipaldis": {
+"name": "Fito & Fitipaldis",
+"mles": 0.0,
+"links": [
+"https://www.enterticket.es/eventos/fitofitipaldis-en-torremolinos-130248",
+"https://www.enterticket.es/artists/fito-y-fitipaldis"
+],
+"genre": "rock"
+},
+"concierto-de-cuaresma": {
+"name": "Concierto de Cuaresma",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fteatro%2Fentradas-concierto-de-cuaresma-malaga-2027-03-12%2F"
+],
+"genre": "classical"
+},
+"te-atrevo": {
+"name": "Te Atrevo",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-te-atrevo-agueda-saavedra-juan-tomas-de-la-molia-malaga-62055620553087%2F"
+],
+"genre": "flamenco"
+},
+"pedro-el-granaino": {
+"name": "Pedro el Granaíno",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-pedro-el-granaino-pan-de-oro-malaga-62060620603087%2F"
+],
+"genre": "flamenco"
 }
 }

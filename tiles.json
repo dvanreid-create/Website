@@ -2257,6 +2257,126 @@
     "fi": "Liput →"
    },
    "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-25f6b765a42ee4d9.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "Tribute to Coldplay",
+   "headBottom": true,
+   "expires": "2027-02-26",
+   "sub": {
+    "en": "Fri 26 Feb · Iglesia del Sagrado Corazón · Málaga",
+    "es": "Vie 26 feb · Iglesia del Sagrado Corazón · Málaga",
+    "de": "Fr 26 Feb · Iglesia del Sagrado Corazón · Málaga",
+    "fr": "ven. 26 févr. · Iglesia del Sagrado Corazón · Málaga",
+    "sv": "fre 26 feb · Iglesia del Sagrado Corazón · Málaga",
+    "no": "fre 26 feb · Iglesia del Sagrado Corazón · Málaga",
+    "da": "fre 26 feb · Iglesia del Sagrado Corazón · Málaga",
+    "fi": "pe 26 helmik. · Iglesia del Sagrado Corazón · Málaga"
+   },
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=809216&u=https%3A%2F%2Ffeverup.com%2Fm%2F809216&intsrc=CATF_15532",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-2c891d7019fa2c2c.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 22%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "Tribute to Adele",
+   "headBottom": true,
+   "expires": "2027-02-27",
+   "sub": {
+    "en": "Sat 27 Feb · Salón Real del Gran Hotel Miramar · Málaga",
+    "es": "Sáb 27 feb · Salón Real del Gran Hotel Miramar · Málaga",
+    "de": "Sa 27 Feb · Salón Real del Gran Hotel Miramar · Málaga",
+    "fr": "sam. 27 févr. · Salón Real del Gran Hotel Miramar · Málaga",
+    "sv": "lör 27 feb · Salón Real del Gran Hotel Miramar · Málaga",
+    "no": "lør 27 feb · Salón Real del Gran Hotel Miramar · Málaga",
+    "da": "lør 27 feb · Salón Real del Gran Hotel Miramar · Málaga",
+    "fi": "la 27 helmik. · Salón Real del Gran Hotel Miramar · Málaga"
+   },
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=466821&u=https%3A%2F%2Ffeverup.com%2Fm%2F466821&intsrc=CATF_15532",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": "Photo: Kristopher Harris · CC BY 2.0"
+  },
+  {
+   "photo": "/assets/tiles/ext-5ac58627f281af07.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "The Best of Ennio Morricone",
+   "headBottom": true,
+   "expires": "2027-02-28",
+   "sub": {
+    "en": "Sun 28 Feb · Salón Real del Gran Hotel Miramar · Málaga",
+    "es": "Dom 28 feb · Salón Real del Gran Hotel Miramar · Málaga",
+    "de": "So 28 Feb · Salón Real del Gran Hotel Miramar · Málaga",
+    "fr": "dim. 28 févr. · Salón Real del Gran Hotel Miramar · Málaga",
+    "sv": "sön 28 feb · Salón Real del Gran Hotel Miramar · Málaga",
+    "no": "søn 28 feb · Salón Real del Gran Hotel Miramar · Málaga",
+    "da": "søn 28 feb · Salón Real del Gran Hotel Miramar · Málaga",
+    "fi": "su 28 helmik. · Salón Real del Gran Hotel Miramar · Málaga"
+   },
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=198778&u=https%3A%2F%2Ffeverup.com%2Fm%2F198778&intsrc=CATF_15532",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
   }
  ],
  "info": [
