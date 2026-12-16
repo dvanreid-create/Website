@@ -4647,7 +4647,7 @@
 "mles": 0.0,
 "links": [
 "https://www.enterticket.es/eventos/fitofitipaldis-en-torremolinos-130248",
-"https://www.enterticket.es/artists/fito-y-fitipaldis"
+"https://www.enterticket.es/eventos/fitofitipaldis-en-torremolinos-2a-fecha-639131"
 ],
 "genre": "rock"
 },
@@ -4672,6 +4672,46 @@
 "mles": 0.0,
 "links": [
 "https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-pedro-el-granaino-pan-de-oro-malaga-62060620603087%2F"
+],
+"genre": "flamenco"
+},
+"mujeres": {
+"name": "Mujeres",
+"mles": 0.0,
+"links": [
+"https://www.enterticket.es/eventos/concierto-mujeres-malaga-sala-trinchera-viernes-26-de-486912"
+],
+"genre": "rock"
+},
+"j-abdiel": {
+"name": "J Abdiel",
+"mles": 0.0,
+"links": [
+"https://www.enterticket.es/eventos/j-abdiel-en-malaga-168401"
+],
+"genre": "urban"
+},
+"ginebras": {
+"name": "Ginebras",
+"mles": 0.0,
+"links": [
+"https://www.enterticket.es/eventos/concierto-ginebras-malaga-sala-trinchera-sabado-13-de-marzo-872814"
+],
+"genre": "pop"
+},
+"cantores-de-hispalis": {
+"name": "Cantores de Híspalis",
+"mles": 0.0,
+"links": [
+"https://www.unientradas.es/es/espectaculo/cantores-de-hispalis/26-27HispalisCre"
+],
+"genre": "classical"
+},
+"manuel-lombo": {
+"name": "Manuel Lombo",
+"mles": 0.0,
+"links": [
+"https://www.unientradas.es/es/espectaculo/manuel-lombo-piano-piano/26-27LomboPiano"
 ],
 "genre": "flamenco"
 }
