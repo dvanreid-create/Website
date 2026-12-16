@@ -1,6 +1,6 @@
 {
   "_comment": "Auto-written by tours_scrape.py each sweep; read by build_site.py for Málaga Tours & More. Tours first (biggest Fever commission).",
-  "generated": "2026-12-15",
+  "generated": "2026-12-16",
   "count": 114,
   "items": [
     {
@@ -186,20 +186,6 @@
       "d": "Enjoy a pure and intimate flamenco show in the heart of Málaga. Get your tickets now!"
     },
     {
-      "sku": "837633",
-      "n": "Avengers: Doomsday",
-      "c": "tours",
-      "cat": "Experience",
-      "v": "Málaga",
-      "area": "Málaga",
-      "p": "From €7",
-      "img": "0ca9d87a-c5d0-476f-a6d4-302f97a0760d.jpg",
-      "url": "https://feverup.com/m/837633/en",
-      "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=837633&u=https%3A%2F%2Ffeverup.com%2Fm%2F837633&intsrc=CATF_15532",
-      "feat": 0,
-      "d": "<empty>"
-    },
-    {
       "sku": "477262",
       "n": "Bachelorette party in Malaga: The great gymkhana",
       "c": "tours",
@@ -382,20 +368,6 @@
       "d": "Discover the magic of Christmas in Malaga with an interactive treasure hunt. Get your tickets now!"
     },
     {
-      "sku": "837650",
-      "n": "Clayface",
-      "c": "tours",
-      "cat": "Experience",
-      "v": "Málaga",
-      "area": "Málaga",
-      "p": "From €7",
-      "img": "2079f1e8-7abe-472c-bea2-9c420ca8b47b.jpg",
-      "url": "https://feverup.com/m/837650/en",
-      "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=837650&u=https%3A%2F%2Ffeverup.com%2Fm%2F837650&intsrc=CATF_15532",
-      "feat": 0,
-      "d": "<empty>"
-    },
-    {
       "sku": "545186",
       "n": "Córdoba Murder Mystery 2: Crime on Date Night!",
       "c": "tours",
@@ -436,20 +408,6 @@
       "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=388877&u=https%3A%2F%2Ffeverup.com%2Fm%2F388877&intsrc=CATF_15532",
       "feat": 0,
       "d": "Disfruta de una búsqueda del tesoro autoguiada de 2 horas especial para parejas. ¡Consigue ya tus entradas!"
-    },
-    {
-      "sku": "788820",
-      "n": "Digger",
-      "c": "tours",
-      "cat": "Experience",
-      "v": "Málaga",
-      "area": "Málaga",
-      "p": "From €7",
-      "img": "aab3f146-be58-11f1-ab9e-3ea664810669.jpg",
-      "url": "https://feverup.com/m/788820/en",
-      "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=788820&u=https%3A%2F%2Ffeverup.com%2Fm%2F788820&intsrc=CATF_15532",
-      "feat": 0,
-      "d": "<empty>"
     },
     {
       "sku": "328893",
@@ -662,20 +620,6 @@
       "d": "Enjoy Classic Salmon Duo in Madrid: gyozas, salmon bowls and soft drinks in a healthy and delicious plan. Get yours now!"
     },
     {
-      "sku": "788821",
-      "n": "Heart of the Beast",
-      "c": "tours",
-      "cat": "Experience",
-      "v": "Málaga",
-      "area": "Málaga",
-      "p": "From €7",
-      "img": "af8f828e-be58-11f1-bb24-fac54e61d555.jpg",
-      "url": "https://feverup.com/m/788821/en",
-      "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=788821&u=https%3A%2F%2Ffeverup.com%2Fm%2F788821&intsrc=CATF_15532",
-      "feat": 0,
-      "d": "<empty>"
-    },
-    {
       "sku": "92941",
       "n": "I play in the streets of Malaga: Magic Portal",
       "c": "tours",
@@ -688,20 +632,6 @@
       "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=92941&u=https%3A%2F%2Ffeverup.com%2Fm%2F92941&intsrc=CATF_15532",
       "feat": 0,
       "d": "Take on a team challenge! Close a magical portal and save the world from chaos. Get your tickets for the game on the streets of Malaga now: Magic Portal!"
-    },
-    {
-      "sku": "837670",
-      "n": "Karateka",
-      "c": "tours",
-      "cat": "Experience",
-      "v": "Málaga",
-      "area": "Málaga",
-      "p": "From €7",
-      "img": "0d0061c1-7aac-4670-8436-1d62b65dd023.jpg",
-      "url": "https://feverup.com/m/837670/en",
-      "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=837670&u=https%3A%2F%2Ffeverup.com%2Fm%2F837670&intsrc=CATF_15532",
-      "feat": 0,
-      "d": "<empty>"
     },
     {
       "sku": "141765",
@@ -730,20 +660,6 @@
       "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=553173&u=https%3A%2F%2Ffeverup.com%2Fm%2F553173&intsrc=CATF_15532",
       "feat": 0,
       "d": "Explore the city with a superhero adventure! Kid Quest combines puzzles, urban exploration and outdoor fun for 4-8 year olds - get your tickets now!"
-    },
-    {
-      "sku": "752415",
-      "n": "La bola negra",
-      "c": "tours",
-      "cat": "Experience",
-      "v": "Málaga",
-      "area": "Málaga",
-      "p": "From €7",
-      "img": "c01c209c-ac3a-11f1-8fb9-066cef84a08c.jpg",
-      "url": "https://feverup.com/m/752415/en",
-      "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=752415&u=https%3A%2F%2Ffeverup.com%2Fm%2F752415&intsrc=CATF_15532",
-      "feat": 0,
-      "d": "<empty>"
     },
     {
       "sku": "653967",
@@ -900,6 +816,20 @@
       "d": "Enjoy a sunset cruise and dinner in Malaga! Sail along the coast, watch the sunset and enjoy a delicious Mediterranean dinner - get your tickets now!"
     },
     {
+      "sku": "593470",
+      "n": "Tasting and Pairing in Cordoba: 4 Wines + 4 Tapas",
+      "c": "tours",
+      "cat": "Day Trip",
+      "v": "Málaga",
+      "area": "Málaga",
+      "p": "From €45",
+      "img": "720c78a8-1724-11f1-9031-1641f266fa20.png",
+      "url": "https://feverup.com/m/593470/en",
+      "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=593470&u=https%3A%2F%2Ffeverup.com%2Fm%2F593470&intsrc=CATF_15532",
+      "feat": 0,
+      "d": "Enjoy a wine and food pairing tasting in Cordoba with 4 wines and 4 selected tapas. Buy your ticket now and live a unique experience at VinumPlay."
+    },
+    {
       "sku": "808404",
       "n": "The Alhambra and the Nasrid Palaces: Skip-the-line admission",
       "c": "tours",
@@ -968,20 +898,6 @@
       "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=326636&u=https%3A%2F%2Ffeverup.com%2Fm%2F326636&intsrc=CATF_15532",
       "feat": 0,
       "d": "Forget candlelight dinners and classic dates: this treasure hunt offers you a unique experience full of adventure and excitement. Get your tickets now!"
-    },
-    {
-      "sku": "788819",
-      "n": "Verity",
-      "c": "tours",
-      "cat": "Experience",
-      "v": "Málaga",
-      "area": "Málaga",
-      "p": "From €7",
-      "img": "a51a75de-be58-11f1-a2ca-b6e7e3cc226b.jpg",
-      "url": "https://feverup.com/m/788819/en",
-      "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=788819&u=https%3A%2F%2Ffeverup.com%2Fm%2F788819&intsrc=CATF_15532",
-      "feat": 0,
-      "d": "<empty>"
     },
     {
       "sku": "141791",
@@ -1214,7 +1130,7 @@
       "cat": "Food & Drink",
       "v": "Málaga",
       "area": "Málaga",
-      "p": "From €36",
+      "p": "From €34",
       "img": "ae7b34c0-794c-11f1-9162-f6ecba384b1c.jpg",
       "url": "https://feverup.com/m/677296/en",
       "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=677296&u=https%3A%2F%2Ffeverup.com%2Fm%2F677296&intsrc=CATF_15532",
@@ -1234,6 +1150,20 @@
       "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=765350&u=https%3A%2F%2Ffeverup.com%2Fm%2F765350&intsrc=CATF_15532",
       "feat": 0,
       "d": "Enjoy \"An Idiot’s Guide to Wine\" at Hotel ILUNION Málaga! A Fun Stand-Up Comedy Show with Wine Tasting. Get Your Tickets Today!"
+    },
+    {
+      "sku": "879591",
+      "n": "An Idiot’s Guide to Wine: Comedia entre copas",
+      "c": "food",
+      "cat": "Food & Drink",
+      "v": "Málaga",
+      "area": "Málaga",
+      "p": "From €34",
+      "img": "ae7b34c0-794c-11f1-9162-f6ecba384b1c.jpg",
+      "url": "https://feverup.com/m/879591/en",
+      "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=879591&u=https%3A%2F%2Ffeverup.com%2Fm%2F879591&intsrc=CATF_15532",
+      "feat": 0,
+      "d": "⭐ ¡El exitoso show de stand-up comedy, An Idiot’s Guide to Wine , ha llegado a Granada! Disfruta de una velada que marida lo mejor de la comedia con una cata guiada de cinco vinos diferentes . Es una mezcla extraordinaria de dos placeres que rara vez se encuentran, ofreciendo una oportunidad única p"
     },
     {
       "sku": "534149",
@@ -1584,6 +1514,76 @@
       "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=599380&u=https%3A%2F%2Ffeverup.com%2Fm%2F599380&intsrc=CATF_15532",
       "feat": 0,
       "d": "Discover your city with an interactive outdoor exploration game full of history, puzzles and landmarks - get your access now!"
+    },
+    {
+      "sku": "879399",
+      "n": "[MODEL] [MALAGA] CINEMA BASE PLAN",
+      "c": "cinema",
+      "cat": "Cinema",
+      "v": "Málaga",
+      "area": "Málaga",
+      "p": "From €7",
+      "img": "720ea4b5-5d20-4881-98dd-104deac73546.jpg",
+      "url": "https://feverup.com/m/879399/en",
+      "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=879399&u=https%3A%2F%2Ffeverup.com%2Fm%2F879399&intsrc=CATF_15532",
+      "feat": 0,
+      "d": "<empty>"
+    },
+    {
+      "sku": "879408",
+      "n": "[MODEL] [MALAGA] CINEMA BASE PLAN",
+      "c": "cinema",
+      "cat": "Cinema",
+      "v": "Málaga",
+      "area": "Málaga",
+      "p": "From €7",
+      "img": "1fde8f96-8c5e-430b-aecb-4cb47c7129ba.jpg",
+      "url": "https://feverup.com/m/879408/en",
+      "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=879408&u=https%3A%2F%2Ffeverup.com%2Fm%2F879408&intsrc=CATF_15532",
+      "feat": 0,
+      "d": "<empty>"
+    },
+    {
+      "sku": "879409",
+      "n": "[MODEL] [MALAGA] CINEMA BASE PLAN",
+      "c": "cinema",
+      "cat": "Cinema",
+      "v": "Málaga",
+      "area": "Málaga",
+      "p": "From €7",
+      "img": "52665233-9b24-4b9a-929a-ba40b025b6c3.jpg",
+      "url": "https://feverup.com/m/879409/en",
+      "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=879409&u=https%3A%2F%2Ffeverup.com%2Fm%2F879409&intsrc=CATF_15532",
+      "feat": 0,
+      "d": "<empty>"
+    },
+    {
+      "sku": "879413",
+      "n": "[MODEL] [MALAGA] CINEMA BASE PLAN",
+      "c": "cinema",
+      "cat": "Cinema",
+      "v": "Málaga",
+      "area": "Málaga",
+      "p": "From €7",
+      "img": "9727c2b9-17b6-49e3-aae5-aec88bcf063b.jpg",
+      "url": "https://feverup.com/m/879413/en",
+      "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=879413&u=https%3A%2F%2Ffeverup.com%2Fm%2F879413&intsrc=CATF_15532",
+      "feat": 0,
+      "d": "<empty>"
+    },
+    {
+      "sku": "879425",
+      "n": "[MODEL] [MALAGA] CINEMA BASE PLAN",
+      "c": "cinema",
+      "cat": "Cinema",
+      "v": "Málaga",
+      "area": "Málaga",
+      "p": "From €7",
+      "img": "98d2776f-2de3-44d9-bdc8-6a49ed302e34.jpg",
+      "url": "https://feverup.com/m/879425/en",
+      "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=879425&u=https%3A%2F%2Ffeverup.com%2Fm%2F879425&intsrc=CATF_15532",
+      "feat": 0,
+      "d": "<empty>"
     },
     {
       "sku": "158822",

@@ -15704,16 +15704,16 @@
     }
   },
   "viator:374880P16": {
-    "h": "5bb0d0c19279c3747cef2eeae73683b4",
+    "h": "0c1c67196d38af5df2cd1bb2ec39c03b",
     "names": {
-      "en": "Boat: XXL slides, snorkel, activities, lunch and pickup",
-      "es": "Barco: Toboganes XXL, snorkel, actividades, almuerzo y recogida",
-      "de": "Boot: XXL-Rutschen, Schnorcheln, Aktivitäten, Mittagessen und Abholung",
-      "fr": "Bateau : toboggans XXL, snorkeling, activités, déjeuner et prise en charge",
-      "sv": "Båt: XXL-rutschkanor, snorkling, aktiviteter, lunch och upphämtning",
-      "no": "Båt: XXL-sklier, snorkling, aktiviteter, lunsj og henting",
-      "da": "Bådtur: XXL-rutsjebaner, snorkling, aktiviteter, frokost og afhentning",
-      "fi": "Vene: XXL-liukumäet, snorklaus, aktiviteetit, lounas ja kuljetus"
+      "en": "Benalmádena: boat trip, snorkeling, XXL slides and pickup",
+      "es": "Benalmádena: paseo en barco, snorkel, toboganes XXL y recogida",
+      "de": "Benalmádena: Bootstour, Schnorcheln, XXL-Rutschen und Abholung",
+      "fr": "Benalmádena : sortie en bateau, snorkeling, toboggans XXL et prise en charge",
+      "sv": "Benalmádena: båttur, snorkling, XXL-rutschbanor och upphämtning",
+      "no": "Benalmádena: båttur, snorkling, XXL-sklier og henting",
+      "da": "Benalmádena: bådtur, snorkling, XXL-rutsjebaner og afhentning",
+      "fi": "Benalmádena: venereissu, snorklaus, XXL-liukumäet ja nouto"
     }
   },
   "viator:11030P18": {
@@ -15795,16 +15795,16 @@
     }
   },
   "viator:374880P2": {
-    "h": "8108bba482a8d3a0b88e5306a7d4ee9b",
+    "h": "a4c096cbf09bb1e3eb098ef4cecbcea6",
     "names": {
-      "en": "Boat Tour with Snorkeling, Slide, Lunch and Pick Up",
-      "es": "Paseo en barco con snorkel, tobogán, almuerzo y recogida",
-      "de": "Bootstour mit Schnorcheln, Rutsche, Mittagessen und Abholung",
-      "fr": "Excursion en bateau avec snorkeling, toboggan, déjeuner et prise en charge",
-      "sv": "Båttur med snorkling, rutschkana, lunch och upphämtning",
-      "no": "Båttur med snorkling, sklie, lunsj og henting",
-      "da": "Bådtur med snorkling, rutsjebane, frokost og afhentning",
-      "fi": "Veneretki snorklauksella, liukumäellä, lounaalla ja noudolla"
+      "en": "Benalmádena: boat with snorkel, slide, lunch and pick-up",
+      "es": "Benalmádena: barco con snorkel, tobogán, almuerzo y recogida",
+      "de": "Benalmádena: Bootstour mit Schnorcheln, Rutsche, Mittagessen und Abholung",
+      "fr": "Benalmádena : bateau avec snorkeling, toboggan, déjeuner et prise en charge",
+      "sv": "Benalmádena: båttur med snorkling, rutschbana, lunch och upphämtning",
+      "no": "Benalmádena: båttur med snorkling, sklie, lunsj og henting",
+      "da": "Benalmádena: bådtur med snorkling, rutsjebane, frokost og afhentning",
+      "fi": "Benalmádena: venereissu snorklauksella, liukumäellä, lounaalla ja noudolla"
     }
   },
   "viator:105902P4": {
@@ -24124,6 +24124,162 @@
       "da": "Cykeludlejning i Malaga Udforsk i Dit Eget Tempo",
       "fi": "Polkupyörän vuokraus Málagassa – tutustu omaan tahtiin",
       "sv": "Cykeluthyrning i Malaga – utforska i din egen takt"
+    }
+  },
+  "879591": {
+    "h": "d22d24453397f6671f046094d545d309",
+    "names": {
+      "en": "An Idiot’s Guide to Wine: Comedia entre copas",
+      "es": "Guía para Torpes del Vino: Comedia entre copas",
+      "de": "Ein Idioten-Guide zum Wein: Comedia entre copas",
+      "fr": "Le guide du vin pour les nuls : comédie entre deux verres",
+      "sv": "Guide för idioter: Vin - Komedi bland vinglas",
+      "no": "En idiots guide til vin: Komedie mellom vinglass",
+      "da": "Et idiotsikkert vinkursus: Komedie blandt glas",
+      "fi": "Idiootin opas viiniin: Komedia lasien äärellä"
+    }
+  },
+  "879399": {
+    "h": "ebf11e98e5e9b022eb347d933ea1a23f",
+    "names": {
+      "en": "[MODEL] [MALAGA] CINEMA BASE PLAN",
+      "es": "[MODELO] [MÁLAGA] PLAN BASE CINE",
+      "de": "[MODEL] [MALAGA] CINEMA BASE PLAN",
+      "fr": "[MODEL] [MALAGA] FORMULE CINÉMA DE BASE",
+      "sv": "[MODELL] [MALAGA] CINEMA BASPLAN",
+      "no": "[MODELL] [MALAGA] KINO GRUNNPLAN",
+      "da": "[MODEL] [MALAGA] CINEMA BASE PLAN",
+      "fi": "[MALLI] [MALAGA] ELOKUVA PERUSSUUNNITELMA"
+    }
+  },
+  "879408": {
+    "h": "ebf11e98e5e9b022eb347d933ea1a23f",
+    "names": {
+      "en": "[MODEL] [MALAGA] CINEMA BASE PLAN",
+      "es": "[MODELO] [MÁLAGA] PLAN BASE CINE",
+      "de": "[MODEL] [MALAGA] CINEMA BASE PLAN",
+      "fr": "[MODEL] [MALAGA] FORMULE CINÉMA DE BASE",
+      "sv": "[MODELL] [MALAGA] CINEMA BASPLAN",
+      "no": "[MODELL] [MALAGA] KINO GRUNNPLAN",
+      "da": "[MODEL] [MALAGA] CINEMA BASE PLAN",
+      "fi": "[MALLI] [MALAGA] ELOKUVA PERUSSUUNNITELMA"
+    }
+  },
+  "879409": {
+    "h": "ebf11e98e5e9b022eb347d933ea1a23f",
+    "names": {
+      "en": "[MODEL] [MALAGA] CINEMA BASE PLAN",
+      "es": "[MODELO] [MÁLAGA] PLAN BASE CINE",
+      "de": "[MODEL] [MALAGA] CINEMA BASE PLAN",
+      "fr": "[MODEL] [MALAGA] FORMULE CINÉMA DE BASE",
+      "sv": "[MODELL] [MALAGA] CINEMA BASPLAN",
+      "no": "[MODELL] [MALAGA] KINO GRUNNPLAN",
+      "da": "[MODEL] [MALAGA] CINEMA BASE PLAN",
+      "fi": "[MALLI] [MALAGA] ELOKUVA PERUSSUUNNITELMA"
+    }
+  },
+  "879413": {
+    "h": "ebf11e98e5e9b022eb347d933ea1a23f",
+    "names": {
+      "en": "[MODEL] [MALAGA] CINEMA BASE PLAN",
+      "es": "[MODELO] [MÁLAGA] PLAN BASE CINE",
+      "de": "[MODEL] [MALAGA] CINEMA BASE PLAN",
+      "fr": "[MODEL] [MALAGA] FORMULE CINÉMA DE BASE",
+      "sv": "[MODELL] [MALAGA] CINEMA BASPLAN",
+      "no": "[MODELL] [MALAGA] KINO GRUNNPLAN",
+      "da": "[MODEL] [MALAGA] CINEMA BASE PLAN",
+      "fi": "[MALLI] [MALAGA] ELOKUVA PERUSSUUNNITELMA"
+    }
+  },
+  "879425": {
+    "h": "ebf11e98e5e9b022eb347d933ea1a23f",
+    "names": {
+      "en": "[MODEL] [MALAGA] CINEMA BASE PLAN",
+      "es": "[MODELO] [MÁLAGA] PLAN BASE CINE",
+      "de": "[MODEL] [MALAGA] CINEMA BASE PLAN",
+      "fr": "[MODEL] [MALAGA] FORMULE CINÉMA DE BASE",
+      "sv": "[MODELL] [MALAGA] CINEMA BASPLAN",
+      "no": "[MODELL] [MALAGA] KINO GRUNNPLAN",
+      "da": "[MODEL] [MALAGA] CINEMA BASE PLAN",
+      "fi": "[MALLI] [MALAGA] ELOKUVA PERUSSUUNNITELMA"
+    }
+  },
+  "viator:374880P3": {
+    "h": "9c1382ee14b7abaf4065abc3ea5e0e33",
+    "names": {
+      "en": "Málaga: boat trip with snorkeling, slide, lunch and pick-up",
+      "es": "Málaga: paseo en barco con snorkel, tobogán, almuerzo y recogida",
+      "de": "Málaga: Bootstour mit Schnorcheln, Rutsche, Mittagessen und Abholung",
+      "fr": "Malaga : sortie en bateau avec snorkeling, toboggan, déjeuner et prise en charge",
+      "sv": "Málaga: båttur med snorkling, rutschbana, lunch och upphämtning",
+      "no": "Málaga: båttur med snorkling, sklie, lunsj og henting",
+      "da": "Málaga: bådtur med snorkling, rutsjebane, frokost og afhentning",
+      "fi": "Málaga: venereissu snorklauksella, liukumäellä, lounaalla ja noudolla"
+    }
+  },
+  "viator:107388P13": {
+    "h": "3388924a57986b73ed70c551b3299954",
+    "names": {
+      "en": "Tajo Negro Summit Hiking Experience from Marbella",
+      "es": "Experiencia de senderismo a la cumbre del Tajo Negro desde Marbella",
+      "de": "Tajo Negro Gipfelwanderung ab Marbella",
+      "fr": "Randonnée au sommet du Tajo Negro au départ de Marbella",
+      "sv": "Vandringsupplevelse till toppen av Tajo Negro från Marbella",
+      "no": "Tajo Negro topptur fra Marbella",
+      "da": "Tajo Negro Summit vandreoplevelse fra Marbella",
+      "fi": "Tajo Negron huippuvaellus Marbellasta"
+    }
+  },
+  "viator:158317P18": {
+    "h": "337d678591e46fe8d9f97172e558a418",
+    "names": {
+      "en": "Via Ferrata next to the Caminito del Rey K4 Climb in El Chorro",
+      "es": "Vía ferrata junto al Caminito del Rey, escalada K4 en El Chorro",
+      "de": "Klettersteig neben dem Caminito del Rey K4 Climb in El Chorro",
+      "fr": "Via ferrata à côté du Caminito del Rey : ascension K4 à El Chorro",
+      "sv": "Via Ferrata-klättring K4 vid Caminito del Rey i El Chorro",
+      "no": "Via Ferrata ved Caminito del Rey K4-klatring i El Chorro",
+      "da": "Via ferrata ved siden af Caminito del Rey K4-klatring i El Chorro",
+      "fi": "Via ferrata Caminito del Reyn vieressä, K4-kiipeily El Chorrossa"
+    }
+  },
+  "viator:5651018P7": {
+    "h": "ab4dd4ecc836eddc07e567119fd6acd1",
+    "names": {
+      "en": "Beginner Flamenco Castanets Workshop in Málaga",
+      "es": "Taller de castañuelas de flamenco para principiantes en Málaga",
+      "de": "Flamenco-Kastagnetten-Workshop für Anfänger in Málaga",
+      "fr": "Atelier castagnettes flamenco pour débutants à Malaga",
+      "sv": "Nybörjarworkshop i flamencokastanjetter i Málaga",
+      "no": "Nybegynnerkurs i flamenco-kastanjetter i Málaga",
+      "da": "Begynderworkshop i flamenco-kastagnetter i Málaga",
+      "fi": "Flamenco-kastanjettien aloittelijakurssi Málagassa"
+    }
+  },
+  "viator:5717871P1": {
+    "h": "e41b9c2c83711018d2fc3e6331bb55bb",
+    "names": {
+      "en": "Private Photoshoot in Marbella",
+      "es": "Sesión de fotos privada en Marbella",
+      "de": "Privates Fotoshooting in Marbella",
+      "fr": "Séance photo privée à Marbella",
+      "sv": "Privat fotografering i Marbella",
+      "no": "Privat fotoshoot i Marbella",
+      "da": "Privat fotosession i Marbella",
+      "fi": "Yksityinen valokuvaussessio Marbellassa"
+    }
+  },
+  "viator:158317P17": {
+    "h": "93c6d589c25433512b190e709400d6af",
+    "names": {
+      "en": "Castillo del Águila Via Ferrata Guided Climb in Gaucín",
+      "es": "Vía ferrata guiada al Castillo del Águila en Gaucín",
+      "de": "Castillo del Águila Klettersteig: Geführte Besteigung in Gaucín",
+      "fr": "Via ferrata guidée du Castillo del Águila à Gaucín",
+      "sv": "Guidad Via Ferrata-klättring vid Castillo del Águila i Gaucín",
+      "no": "Castillo del Águila Via Ferrata guidet klatring i Gaucín",
+      "da": "Castillo del Águila Via Ferrata guidet klatring i Gaucín",
+      "fi": "Castillo del Águilan via ferrata, opastettu kiipeily Gaucínissa"
     }
   }
 }
