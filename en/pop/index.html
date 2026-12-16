@@ -745,7 +745,7 @@ function apply(){
   if(law)law.style.display=(af||(!expanded&&document.querySelector('.evmore')))?'':'none';
   try{farRes();}catch(e){}
 }
-if(searchf)searchf.addEventListener('input',apply);
+if(searchf)searchf.addEventListener('input',apply);document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&e.target.closest('.heroact');if(a){e.preventDefault();var q=a.getAttribute('data-q')||'';if(searchf){searchf.value=q;searchf.dispatchEvent(new Event('input',{bubbles:true}));}}},true);
 if(genref)genref.addEventListener('change',function(){var l=document.getElementById('genLbl');if(l)l.textContent=genref.options[genref.selectedIndex].text;var ch=genref.parentNode;if(ch){ch.classList.toggle('chip-on',!!genref.value);ch.classList.toggle('chip-off',!genref.value);}apply();});
 if(cityf)cityf.addEventListener('change',function(){if(cityf.value==='__townhall__'){thOn=true;fArea=null;}else{thOn=false;fArea=cityf.value?cityf.value.split(','):null;}var _dd=document.querySelector('.wrap.discovery');if(_dd){_dd.querySelectorAll('a[data-fmatch].sel, a[data-fall].sel, a[data-fth].sel').forEach(function(z){z.classList.remove('sel');});if(cityf.value&&cityf.value!=='__townhall__'){var _mp=_dd.querySelector('a[data-fmatch="'+cityf.value+'"]');if(_mp)_mp.classList.add('sel');}}var l=document.getElementById('cityLbl');if(l)l.textContent=cityf.options[cityf.selectedIndex].text;var ch=cityf.parentNode;if(ch){ch.classList.toggle('chip-on',!!cityf.value);ch.classList.toggle('chip-off',!cityf.value);}apply();});
 document.querySelectorAll('.chip[data-mode]').forEach(function(ch){
