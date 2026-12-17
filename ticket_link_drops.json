@@ -1,10 +1,8 @@
 {
  "_comment": "Events auto-removed by verify_ticket_links.py because their ticket link did not resolve to that event's buying page. Rebuilt every run; an event returns once its link verifies.",
- "generated": "2026-12-16",
+ "generated": "2026-12-17",
  "drops": {
-  "Alejandro Estrada — Zambomba En Navidad": "CANNOT_FIX — no verifiable buy page (search failed (`claude -p` failed (exit 1): You've hit your session limit · resets 9am (Europe/Madrid))) [was GENERIC: trus",
-  "Queen Of Magic — Tributo a Queen": "CANNOT_FIX — no verifiable buy page (search failed (`claude -p` failed (exit 1): You've hit your session limit · resets 9am (Europe/Madrid))) [was WRONG_EVENT: ",
-  "Orquesta Filarmónica de Málaga — Concierto Extraordinario de Año Nuevo (dir. Guillermo García-Calvo)": "CANNOT_FIX — no verifiable buy page (search failed (`claude -p` failed (exit 1): You've hit your session limit · resets 9am (Europe/Madrid))) [was GENERIC: trus",
-  "El Barrio — Gira 2027": "CANNOT_FIX — no verifiable buy page (search failed (`claude -p` failed (exit 1): You've hit your session limit · resets 9am (Europe/Madrid))) [was GENERIC: home"
+  "Orquesta Filarmónica de Málaga — Concierto Extraordinario de Año Nuevo (dir. Guillermo García-Calvo)": "CANNOT_FIX — no verifiable buy page (search failed (`claude -p` failed (exit 1): You've hit your weekly limit · resets Dec 19, 1am (Europe/Madrid))) [was GENERI",
+  "El Barrio — Gira 2027": "CANNOT_FIX — no verifiable buy page (search failed (`claude -p` failed (exit 1): You've hit your weekly limit · resets Dec 19, 1am (Europe/Madrid))) [was GENERI"
  }
 }
