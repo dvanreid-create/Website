@@ -2247,6 +2247,16 @@
      "genre": "Classical & Candlelight",
      "why": "ADDED 2026-10-21 (Sofia: these must be on the site). Fever plan 771782, session read on the Fever plan page 2026-10-21 (Museo Carmen Thyssen Malaga, Sat 28 Nov 22:15, Balcon 28). The sweep had only picked up the Michael Jackson night at this venue. Commissioned (Fever/Impact). Retire after 2026-11-28."
     },
+    "candlelight tribute mecano anantara 26 dic": {
+     "url": "https://feverup.com/m/677231",
+     "prefer": "map",
+     "date": "26/12/2026",
+     "time": "19:00",
+     "venue": "Salón Linares, Anantara Villa Padierna",
+     "venue_name": "Candlelight: Tribute to Mecano",
+     "genre": "Classical & Candlelight",
+     "why": "ADDED 2026-12-18 (Sofia: list sold-out events, never drop). Fever plan 677231 'Candlelight: Tributo a Mecano - Marbella', Salón Linares, Anantara Villa Padierna, Sat 26 Dec 19:00 (session in Fever's own data, firstActive 2026-12-26). The page reads 'de momento no hay entradas disponibles' (SOLD OUT) on 2026-12-18 and Fever hides the price, so no price is printed (card shows Check link). Plan is gone from Fever's Marbella Candlelight list, which is why the feed dropped it. Commissioned (Fever/Impact). Retire after 2026-12-26."
+    },
     "candlelight tribute bad bunny thyssen 12 dic": {
      "url": "https://feverup.com/m/806339",
      "prefer": "map",
