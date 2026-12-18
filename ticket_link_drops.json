@@ -1,8 +1,7 @@
 {
  "_comment": "Events auto-removed by verify_ticket_links.py because their ticket link did not resolve to that event's buying page. Rebuilt every run; an event returns once its link verifies.",
- "generated": "2026-12-17",
+ "generated": "2026-12-18",
  "drops": {
-  "Orquesta Filarmónica de Málaga — Concierto Extraordinario de Año Nuevo (dir. Guillermo García-Calvo)": "CANNOT_FIX — no verifiable buy page (search failed (`claude -p` failed (exit 1): You've hit your weekly limit · resets Dec 19, 1am (Europe/Madrid))) [was GENERI",
-  "El Barrio — Gira 2027": "CANNOT_FIX — no verifiable buy page (search failed (`claude -p` failed (exit 1): You've hit your weekly limit · resets Dec 19, 1am (Europe/Madrid))) [was GENERI"
+  "Orquesta Filarmónica de Málaga — Concierto Extraordinario de Año Nuevo (dir. Guillermo García-Calvo)": "CANNOT_FIX — no verifiable buy page (search failed (`claude -p` failed (exit 1): You've hit your weekly limit · resets 1am (Europe/Madrid))) [was GENERIC: trust"
  }
 }

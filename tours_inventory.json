@@ -1,7 +1,7 @@
 {
   "_comment": "Auto-written by tours_scrape.py each sweep; read by build_site.py for Málaga Tours & More. Tours first (biggest Fever commission).",
-  "generated": "2026-12-17",
-  "count": 112,
+  "generated": "2026-12-18",
+  "count": 111,
   "items": [
     {
       "sku": "194665",
@@ -186,6 +186,20 @@
       "d": "Enjoy a pure and intimate flamenco show in the heart of Málaga. Get your tickets now!"
     },
     {
+      "sku": "837633",
+      "n": "Avengers: Doomsday",
+      "c": "tours",
+      "cat": "Experience",
+      "v": "Málaga",
+      "area": "Málaga",
+      "p": "From €7",
+      "img": "0ca9d87a-c5d0-476f-a6d4-302f97a0760d.jpg",
+      "url": "https://feverup.com/m/837633/en",
+      "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=837633&u=https%3A%2F%2Ffeverup.com%2Fm%2F837633&intsrc=CATF_15532",
+      "feat": 0,
+      "d": "<empty>"
+    },
+    {
       "sku": "477262",
       "n": "Bachelorette party in Malaga: The great gymkhana",
       "c": "tours",
@@ -313,7 +327,7 @@
     },
     {
       "sku": "693795",
-      "n": "Caminito del Rey: Guided Tour + Shuttle Bus from El Chorro",
+      "n": "Caminito del Rey: guided tour + shuttle bus from El Chorro",
       "c": "tours",
       "cat": "Day Trip",
       "v": "Málaga",
@@ -323,7 +337,7 @@
       "url": "https://feverup.com/m/693795/en",
       "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=693795&u=https%3A%2F%2Ffeverup.com%2Fm%2F693795&intsrc=CATF_15532",
       "feat": 0,
-      "d": "Caminito del Rey: Guided tour + Shuttle bus from El Chorro in Málaga. Get your tickets on Fever now!"
+      "d": "Caminito del Rey: guided tour + shuttle bus from El Chorro in Málaga. Get your tickets on Fever now!"
     },
     {
       "sku": "589867",
@@ -548,20 +562,6 @@
       "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=879408&u=https%3A%2F%2Ffeverup.com%2Fm%2F879408&intsrc=CATF_15532",
       "feat": 0,
       "d": "🎬 Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg"
-    },
-    {
-      "sku": "708013",
-      "n": "FORMULA 1 LENOVO GRAN PREMIO DE ESPAÑA 2027",
-      "c": "tours",
-      "cat": "Experience",
-      "v": "Málaga",
-      "area": "Málaga",
-      "p": "From €325",
-      "img": "e18c85c4-b2b0-11f1-84dd-8e6b9a8f3083.jpg",
-      "url": "https://feverup.com/m/708013/en",
-      "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=708013&u=https%3A%2F%2Ffeverup.com%2Fm%2F708013&intsrc=CATF_15532",
-      "feat": 0,
-      "d": "MADRING is preparing to host the FORMULA 1 LENOVO GRAN PREMIO DE ESPAÑA in September 2027. Get your tickets now for F1® in Madrid!"
     },
     {
       "sku": "590844",
@@ -1172,7 +1172,7 @@
       "cat": "Food & Drink",
       "v": "Málaga",
       "area": "Málaga",
-      "p": "From €40",
+      "p": "From €42",
       "img": "ae7b34c0-794c-11f1-9162-f6ecba384b1c.jpg",
       "url": "https://feverup.com/m/677296/en",
       "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=677296&u=https%3A%2F%2Ffeverup.com%2Fm%2F677296&intsrc=CATF_15532",
@@ -1444,20 +1444,6 @@
       "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=544679&u=https%3A%2F%2Ffeverup.com%2Fm%2F544679&intsrc=CATF_15532",
       "feat": 0,
       "d": "Discover your city with an interactive outdoor exploration game full of history, puzzles and landmarks - get your access now!"
-    },
-    {
-      "sku": "545122",
-      "n": "Marbella Murder Mystery 2: Crime on Date Night!",
-      "c": "games",
-      "cat": "Games",
-      "v": "Málaga",
-      "area": "Málaga",
-      "p": "From €13",
-      "img": "3b9e513e-ec76-11f0-82bb-069802080da4.png",
-      "url": "https://feverup.com/m/545122/en",
-      "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=545122&u=https%3A%2F%2Ffeverup.com%2Fm%2F545122&intsrc=CATF_15532",
-      "feat": 0,
-      "d": "An urban mystery game with the Questo app: explore the city, question suspects and solve the case in 60–90 minutes. Get your tickets now"
     },
     {
       "sku": "92885",
