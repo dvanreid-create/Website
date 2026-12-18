@@ -419,46 +419,6 @@
    "credit": "Photo: Zoran Veselinovic · CC BY-SA 2.0"
   },
   {
-   "photo": "/assets/tiles/ext-94dc684b65eecdef.jpg",
-   "tint": "rgba(8,10,16,.34)",
-   "pos": "50% 30%",
-   "ribbon": {
-    "en": "Candlelight event",
-    "es": "Concierto Candlelight",
-    "de": "Candlelight-Konzert",
-    "fr": "Concert Candlelight",
-    "sv": "Candlelight-konsert",
-    "no": "Candlelight-konsert",
-    "da": "Candlelight-koncert",
-    "fi": "Candlelight-konsertti"
-   },
-   "head": "Coldplay vs. Ed Sheeran",
-   "headBottom": true,
-   "expires": "2026-12-19",
-   "sub": {
-    "en": "Sat 19 Dec · Salón Linares, Anantara Villa Padierna · Marbella",
-    "es": "Sáb 19 dic · Salón Linares, Anantara Villa Padierna · Marbella",
-    "de": "Sa 19 Dez · Salón Linares, Anantara Villa Padierna · Marbella",
-    "fr": "sam. 19 déc. · Salón Linares, Anantara Villa Padierna · Marbella",
-    "sv": "lör 19 dec · Salón Linares, Anantara Villa Padierna · Marbella",
-    "no": "lør 19 des · Salón Linares, Anantara Villa Padierna · Marbella",
-    "da": "lør 19 dec · Salón Linares, Anantara Villa Padierna · Marbella",
-    "fi": "la 19 jouluk. · Salón Linares, Anantara Villa Padierna · Marbella"
-   },
-   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=677230&u=https%3A%2F%2Ffeverup.com%2Fm%2F677230&intsrc=CATF_15532",
-   "cta": {
-    "en": "Get tickets →",
-    "es": "Entradas →",
-    "de": "Tickets →",
-    "fr": "Billets →",
-    "sv": "Biljetter →",
-    "no": "Billetter →",
-    "da": "Billetter →",
-    "fi": "Liput →"
-   },
-   "credit": null
-  },
-  {
    "photo": "/assets/tiles/ext-93a8727ea1ccba47.jpg",
    "tint": "rgba(8,10,16,.34)",
    "pos": "50% 30%",
@@ -897,46 +857,6 @@
     "fi": "Liput →"
    },
    "credit": "Photo: Zoran Veselinovic · CC BY-SA 2.0"
-  },
-  {
-   "photo": "/assets/tiles/ext-9038e3d47275175b.jpg",
-   "tint": "rgba(8,10,16,.34)",
-   "pos": "50% 30%",
-   "ribbon": {
-    "en": "Candlelight event",
-    "es": "Concierto Candlelight",
-    "de": "Candlelight-Konzert",
-    "fr": "Concert Candlelight",
-    "sv": "Candlelight-konsert",
-    "no": "Candlelight-konsert",
-    "da": "Candlelight-koncert",
-    "fi": "Candlelight-konsertti"
-   },
-   "head": "Christmas: Christmas Soundtracks",
-   "headBottom": true,
-   "expires": "2026-12-26",
-   "sub": {
-    "en": "Sat 26 Dec · Salón Linares, Anantara Villa Padierna · Marbella",
-    "es": "Sáb 26 dic · Salón Linares, Anantara Villa Padierna · Marbella",
-    "de": "Sa 26 Dez · Salón Linares, Anantara Villa Padierna · Marbella",
-    "fr": "sam. 26 déc. · Salón Linares, Anantara Villa Padierna · Marbella",
-    "sv": "lör 26 dec · Salón Linares, Anantara Villa Padierna · Marbella",
-    "no": "lør 26 des · Salón Linares, Anantara Villa Padierna · Marbella",
-    "da": "lør 26 dec · Salón Linares, Anantara Villa Padierna · Marbella",
-    "fi": "la 26 jouluk. · Salón Linares, Anantara Villa Padierna · Marbella"
-   },
-   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=142331&u=https%3A%2F%2Ffeverup.com%2Fm%2F142331&intsrc=CATF_15532",
-   "cta": {
-    "en": "Get tickets →",
-    "es": "Entradas →",
-    "de": "Tickets →",
-    "fr": "Billets →",
-    "sv": "Biljetter →",
-    "no": "Billetter →",
-    "da": "Billetter →",
-    "fi": "Liput →"
-   },
-   "credit": null
   },
   {
    "photo": "/assets/tiles/ext-0bc5de741556b2fb.jpg",
