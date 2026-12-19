@@ -1,8 +1,8 @@
-checked 2026-12-18T06:46:44Z
-newest_calendar 2026-12-09_malaga-concerts-festivals_next60days.xlsx age_days 9
-selfheal regen OK 2026-12-17T04:11:40Z -> 2026-12-17_malaga-concerts-festivals_next60days.xlsx
-===== selfheal regen START 2026-12-17T06:47:03Z =====
+checked 2026-12-19T03:20:27Z
+newest_calendar 2026-12-09_malaga-concerts-festivals_next60days.xlsx age_days 10
 selfheal regen FAILED 2026-12-17T06:47:06Z (rc=0)
 ===== selfheal regen START 2026-12-18T03:10:55Z =====
 selfheal regen FAILED 2026-12-18T03:10:57Z (rc=0)
 ===== selfheal regen START 2026-12-18T06:46:44Z =====
+selfheal regen FAILED 2026-12-18T06:46:46Z (rc=0)
+===== selfheal regen START 2026-12-19T03:20:27Z =====
