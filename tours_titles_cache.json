@@ -6903,16 +6903,15 @@
     }
   },
   "viator:374880P17": {
-    "h": "af2be84654401f8a850aa82edc10b867",
+    "h": "89b3c5e37f1d453c2fdcbff8d6b99188",
     "names": {
-      "en": "Benalmádena: 2 - Hour Dolphin & Marine Wildlife Watching Cruise",
-      "es": "Benalmádena: crucero de 2 horas de avistamiento de delfines y fauna marina",
-      "de": "Benalmádena: 2-stündige Delfin- und Meeresbeobachtungstour",
-      "fr": "Benalmádena : croisière de 2 heures d'observation des dauphins et de la faune marine",
-      "sv": "Benalmádena: 2-timmars kryssning med val av delfiner och marint vildliv",
-      "no": "Benalmádena: 2-timers delfin- og sjødyrsafari med båt",
-      "da": "Benalmádena: 2-timers krydstogt med delfin- og havdyrsafari",
-      "fi": "Benalmádena: 2 tunnin delfiini- ja merenelämän tarkkailuristeily"
+      "en": "Benalmádena: 1.5-Hour Dolphin & Marine Wildlife Watching Cruise",
+      "es": "Benalmádena: crucero de avistamiento de delfines y vida marina de 1,5 horas",
+      "de": "Benalmádena: 1,5-stündige Delfin- und Meereswildtier-Beobachtungstour per Boot",
+      "fr": "Benalmádena : croisière de 1,5 heure pour observer les dauphins et la faune marine",
+      "no": "Benalmádena: 1,5-timers delfin- og dyrelivssafari til sjøs",
+      "da": "Benalmádena: 1,5 timers delfin- og havdyrsafari",
+      "fi": "Benalmádena: 1,5 tunnin delfiini- ja merieläinten tarkkailuristeily"
     }
   },
   "viator:120944P53": {
@@ -18356,16 +18355,15 @@
     }
   },
   "693795": {
-    "h": "69303c72df025b3f7260aba69d14084a",
+    "h": "87e005723e1da5a7de1ef0a42ae38db7",
     "names": {
-      "en": "Caminito del Rey: Guided Tour + Shuttle Bus from El Chorro",
-      "es": "Caminito del Rey: Tour guiado + Autobús lanzadera desde El Chorro",
+      "en": "Caminito del Rey: guided tour + shuttle bus from El Chorro",
+      "es": "Caminito del Rey: visita guiada + autobús lanzadera desde El Chorro",
       "de": "Caminito del Rey: Geführte Tour + Shuttlebus ab El Chorro",
       "fr": "Caminito del Rey : visite guidée + navette depuis El Chorro",
-      "sv": "Caminito del Rey: Guidad tur + Transferbuss från El Chorro",
-      "no": "Caminito del Rey: Guidet tur + skyttelbuss fra El Chorro",
-      "da": "Caminito del Rey: Guidet tur + Shuttlebus fra El Chorro",
-      "fi": "Caminito del Rey: Opastettu kierros + sukkulabussi El Chorrosta"
+      "no": "Caminito del Rey: guidet tur + skyttelbuss fra El Chorro",
+      "da": "Caminito del Rey: guidet tur + shuttlebus fra El Chorro",
+      "fi": "Caminito del Rey: opastettu kierros + sukkulabussi El Chorrosta"
     }
   },
   "589867": {
@@ -24280,6 +24278,18 @@
       "no": "Castillo del Águila Via Ferrata guidet klatring i Gaucín",
       "da": "Castillo del Águila Via Ferrata guidet klatring i Gaucín",
       "fi": "Castillo del Águilan via ferrata, opastettu kiipeily Gaucínissa"
+    }
+  },
+  "viator:374880P11": {
+    "h": "091d880240ccb71bc35e894d554015e6",
+    "names": {
+      "en": "Torremolinos: boat trip, snorkeling, XXL slides and pickup",
+      "es": "Torremolinos: paseo en barco, snorkel, toboganes XXL y recogida",
+      "de": "Torremolinos: Bootstour, Schnorcheln, XXL-Rutschen und Abholservice",
+      "fr": "Torremolinos : sortie en bateau, snorkeling, toboggans XXL et prise en charge",
+      "no": "Torremolinos: båttur, snorkling, XXL-sklier og henting",
+      "da": "Torremolinos: bådtur, snorkling, XXL-rutsjebaner og afhentning",
+      "fi": "Torremolinos: venematka, snorklaus, XXL-liukumäet ja nouto"
     }
   }
 }
