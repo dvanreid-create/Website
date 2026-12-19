@@ -1819,6 +1819,46 @@
    "credit": "Photo: kitmasterbloke · CC BY 2.0"
   },
   {
+   "photo": "/assets/tiles/ext-8ab191215473d9aa.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "Tribute to Bad Bunny",
+   "headBottom": true,
+   "expires": "2027-01-23",
+   "sub": {
+    "en": "Sat 23 Jan · Museo Carmen Thyssen Málaga · Málaga",
+    "es": "Sáb 23 ene · Museo Carmen Thyssen Málaga · Málaga",
+    "de": "Sa 23 Jan · Museo Carmen Thyssen Málaga · Málaga",
+    "fr": "sam. 23 janv. · Museo Carmen Thyssen Málaga · Málaga",
+    "sv": "lör 23 jan · Museo Carmen Thyssen Málaga · Málaga",
+    "no": "lør 23 jan · Museo Carmen Thyssen Málaga · Málaga",
+    "da": "lør 23 jan · Museo Carmen Thyssen Málaga · Málaga",
+    "fi": "la 23 tammik. · Museo Carmen Thyssen Málaga · Málaga"
+   },
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=806339&u=https%3A%2F%2Ffeverup.com%2Fm%2F806339&intsrc=CATF_15532",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
    "photo": "/assets/tiles/ext-e0735180d3702d59.jpg",
    "tint": "rgba(8,10,16,.34)",
    "pos": "50% 30%",
@@ -2126,6 +2166,46 @@
     "fi": "pe 12 helmik. · Sala Fundación Unicaja María Cristina · Málaga"
    },
    "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=519651&u=https%3A%2F%2Ffeverup.com%2Fm%2F519651&intsrc=CATF_15532",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-8ab191215473d9aa.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "Tribute to Bad Bunny",
+   "headBottom": true,
+   "expires": "2027-02-20",
+   "sub": {
+    "en": "Sat 20 Feb · Museo Carmen Thyssen Málaga · Málaga",
+    "es": "Sáb 20 feb · Museo Carmen Thyssen Málaga · Málaga",
+    "de": "Sa 20 Feb · Museo Carmen Thyssen Málaga · Málaga",
+    "fr": "sam. 20 févr. · Museo Carmen Thyssen Málaga · Málaga",
+    "sv": "lör 20 feb · Museo Carmen Thyssen Málaga · Málaga",
+    "no": "lør 20 feb · Museo Carmen Thyssen Málaga · Málaga",
+    "da": "lør 20 feb · Museo Carmen Thyssen Málaga · Málaga",
+    "fi": "la 20 helmik. · Museo Carmen Thyssen Málaga · Málaga"
+   },
+   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=806339&u=https%3A%2F%2Ffeverup.com%2Fm%2F806339&intsrc=CATF_15532",
    "cta": {
     "en": "Get tickets →",
     "es": "Entradas →",
