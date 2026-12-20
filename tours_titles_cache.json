@@ -6911,7 +6911,8 @@
       "fr": "Benalmádena : croisière de 1,5 heure pour observer les dauphins et la faune marine",
       "no": "Benalmádena: 1,5-timers delfin- og dyrelivssafari til sjøs",
       "da": "Benalmádena: 1,5 timers delfin- og havdyrsafari",
-      "fi": "Benalmádena: 1,5 tunnin delfiini- ja merieläinten tarkkailuristeily"
+      "fi": "Benalmádena: 1,5 tunnin delfiini- ja merieläinten tarkkailuristeily",
+      "sv": "Benalmádena: 1,5-timmars båttur för att se delfiner och marint vilda djurliv"
     }
   },
   "viator:120944P53": {
@@ -18363,7 +18364,8 @@
       "fr": "Caminito del Rey : visite guidée + navette depuis El Chorro",
       "no": "Caminito del Rey: guidet tur + skyttelbuss fra El Chorro",
       "da": "Caminito del Rey: guidet tur + shuttlebus fra El Chorro",
-      "fi": "Caminito del Rey: opastettu kierros + sukkulabussi El Chorrosta"
+      "fi": "Caminito del Rey: opastettu kierros + sukkulabussi El Chorrosta",
+      "sv": "Caminito del Rey: guidad tur + shuttlebuss från El Chorro"
     }
   },
   "589867": {
@@ -24289,7 +24291,47 @@
       "fr": "Torremolinos : sortie en bateau, snorkeling, toboggans XXL et prise en charge",
       "no": "Torremolinos: båttur, snorkling, XXL-sklier og henting",
       "da": "Torremolinos: bådtur, snorkling, XXL-rutsjebaner og afhentning",
-      "fi": "Torremolinos: venematka, snorklaus, XXL-liukumäet ja nouto"
+      "fi": "Torremolinos: venematka, snorklaus, XXL-liukumäet ja nouto",
+      "sv": "Torremolinos: båttur, snorkling, XXL-rutschbanor och hämtning"
+    }
+  },
+  "859878": {
+    "h": "b13297fd6443faf420a35bf9fdf4fab3",
+    "names": {
+      "en": "Create your own creative ceramic piece at Bspark",
+      "es": "Crea tu propia pieza de cerámica creativa en Bspark",
+      "de": "Gestalte dein eigenes kreatives Keramikstück bei Bspark",
+      "fr": "Créez votre propre pièce en céramique chez Bspark",
+      "sv": "Skapa ditt eget kreativa keramikstycke på Bspark",
+      "no": "Lag ditt eget kreative keramikkstykke hos Bspark",
+      "da": "Lav dit eget kreative keramikstykke hos Bspark",
+      "fi": "Luo oma luova keramiikkateos Bsparkissa"
+    }
+  },
+  "859876": {
+    "h": "123a98caa91dd3eb960310246d289fef",
+    "names": {
+      "en": "Neón Art&Wine: neon paint workshop with unlimited wine for 2 hours",
+      "es": "Neón Art&Wine: taller de pintura neón con vino ilimitado durante 2 horas",
+      "de": "Neón Art&Wine: Neonfarben-Workshop mit unbegrenztem Wein für 2 Stunden",
+      "fr": "Neón Art&Wine : atelier de peinture au néon avec vin à volonté pendant 2 heures",
+      "sv": "Neón Art&Wine: neonmålningsworkshop med obegränsat vin i 2 timmar",
+      "no": "Neón Art&Wine: neonmaling-workshop med ubegrenset vin i 2 timer",
+      "da": "Neón Art&Wine: neon-malerworkshop med ubegrænset vin i 2 timer",
+      "fi": "Neón Art&Wine: neontaidetyöpaja ja rajoittamaton viini 2 tunnin ajan"
+    }
+  },
+  "859875": {
+    "h": "35349eabf9010470d73efeac49399b6c",
+    "names": {
+      "en": "Paint your own ceramic piece with unlimited wine at Bspark",
+      "es": "Pinta tu propia pieza de cerámica con vino ilimitado en Bspark",
+      "de": "Bemale dein eigenes Keramikstück mit unbegrenztem Wein bei Bspark",
+      "fr": "Peignez votre propre pièce en céramique avec vin à volonté chez Bspark",
+      "sv": "Måla ditt eget keramikstycke med obegränsat vin på Bspark",
+      "no": "Mal ditt eget keramikkstykke med ubegrenset vin hos Bspark",
+      "da": "Mal dit eget keramikstykke med ubegrænset vin hos Bspark",
+      "fi": "Maalaa oma keramiikkateos ja nauti rajoittamattomasta viinistä Bsparkissa"
     }
   }
 }

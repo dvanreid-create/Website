@@ -1,7 +1,7 @@
 {
   "_comment": "Auto-written by tours_scrape.py each sweep; read by build_site.py for Málaga Tours & More. Tours first (biggest Fever commission).",
-  "generated": "2026-12-19",
-  "count": 114,
+  "generated": "2026-12-20",
+  "count": 115,
   "items": [
     {
       "sku": "194665",
@@ -396,6 +396,20 @@
       "d": "Discover the magic of Christmas in Malaga with an interactive treasure hunt. Get your tickets now!"
     },
     {
+      "sku": "859878",
+      "n": "Create your own creative ceramic piece at Bspark",
+      "c": "tours",
+      "cat": "Experience",
+      "v": "Málaga",
+      "area": "Málaga",
+      "p": "From €60",
+      "img": "c96af413-e87a-4c42-88a4-8a392539bd5c.jpeg",
+      "url": "https://feverup.com/m/859878/en",
+      "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=859878&u=https%3A%2F%2Ffeverup.com%2Fm%2F859878&intsrc=CATF_15532",
+      "feat": 0,
+      "d": "Shape and decorate your own ceramic piece in a 2.5-hour guided workshop with unlimited wine, suitable for beginners and in a relaxed atmosphere. Get your tickets now!"
+    },
+    {
       "sku": "545186",
       "n": "Córdoba Murder Mystery 2: Crime on Date Night!",
       "c": "tours",
@@ -578,20 +592,6 @@
       "d": "MADRING is preparing to host the FORMULA 1 LENOVO GRAN PREMIO DE ESPAÑA in September 2027. Get your tickets now for F1® in Madrid!"
     },
     {
-      "sku": "632234",
-      "n": "Funzo in Málaga",
-      "c": "tours",
-      "cat": "Experience",
-      "v": "Málaga",
-      "area": "Málaga",
-      "p": "From €26",
-      "img": "c7ffa166-3eef-11f1-8e0f-ea9ced2918a7.jpg",
-      "url": "https://feverup.com/m/632234/en",
-      "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=632234&u=https%3A%2F%2Ffeverup.com%2Fm%2F632234&intsrc=CATF_15532",
-      "feat": 0,
-      "d": "Funzo presents his new album TDAH on January 09, 2027, at Sala Paris 15, Málaga. Get your tickets now!"
-    },
-    {
       "sku": "590844",
       "n": "Geoparque de Granada: Tour guiado + Transporte",
       "c": "tours",
@@ -730,20 +730,6 @@
       "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=553173&u=https%3A%2F%2Ffeverup.com%2Fm%2F553173&intsrc=CATF_15532",
       "feat": 0,
       "d": "Explore the city with a superhero adventure! Kid Quest combines puzzles, urban exploration and outdoor fun for 4-8 year olds - get your tickets now!"
-    },
-    {
-      "sku": "653967",
-      "n": "La La Love You Tour - Malaga - Paris 15",
-      "c": "tours",
-      "cat": "Experience",
-      "v": "Málaga",
-      "area": "Málaga",
-      "p": "From €30",
-      "img": "0ff84774-599f-11f1-b141-ee2a4135a7f2.png",
-      "url": "https://feverup.com/m/653967/en",
-      "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=653967&u=https%3A%2F%2Ffeverup.com%2Fm%2F653967&intsrc=CATF_15532",
-      "feat": 0,
-      "d": "La La Love You presents “La La Tour” on February 26, 2027, at Sala Paris 15, Malaga. Get your tickets to experience a unique live punk pop concert!"
     },
     {
       "sku": "693799",
@@ -1278,6 +1264,20 @@
       "d": "Experience a day of wellness and gastronomy at La Zambra Resort Mijas with spa, wine tasting and dinner included. Relax and taste in one plan, Get your tickets today!"
     },
     {
+      "sku": "859876",
+      "n": "Neón Art&Wine: neon paint workshop with unlimited wine for 2 hours",
+      "c": "food",
+      "cat": "Food & Drink",
+      "v": "Málaga",
+      "area": "Málaga",
+      "p": "From €46",
+      "img": "f0e4252f-0833-49c1-b549-5cb38af401cc.png",
+      "url": "https://feverup.com/m/859876/en",
+      "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=859876&u=https%3A%2F%2Ffeverup.com%2Fm%2F859876&intsrc=CATF_15532",
+      "feat": 0,
+      "d": "Guided neon painting workshop with music, UV light and unlimited wine for 2 hours. Beginners welcome. Get your tickets now!"
+    },
+    {
       "sku": "776543",
       "n": "Paint Your Ceramic Piece with Unlimited Wine at Bspark Malaga",
       "c": "food",
@@ -1304,6 +1304,20 @@
       "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=859837&u=https%3A%2F%2Ffeverup.com%2Fm%2F859837&intsrc=CATF_15532",
       "feat": 0,
       "d": "Paint a ceramic piece in a relaxed 90-minute session with unlimited wine or a complimentary drink, then pick it up later, glazed. Get your tickets now!"
+    },
+    {
+      "sku": "859875",
+      "n": "Paint your own ceramic piece with unlimited wine at Bspark",
+      "c": "food",
+      "cat": "Food & Drink",
+      "v": "Málaga",
+      "area": "Málaga",
+      "p": "From €35",
+      "img": "ace4055b-ba24-4e56-9724-ed42c723ee0e.jpeg",
+      "url": "https://feverup.com/m/859875/en",
+      "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=859875&u=https%3A%2F%2Ffeverup.com%2Fm%2F859875&intsrc=CATF_15532",
+      "feat": 0,
+      "d": "Paint a ceramic piece, enjoy unlimited wine and collect your glazed creation a week later! Beginner-friendly activity in Málaga. Get your tickets now!"
     },
     {
       "sku": "475995",

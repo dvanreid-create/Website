@@ -1,10 +1,8 @@
 {
  "_comment": "Events auto-removed by verify_ticket_links.py because their ticket link did not resolve to that event's buying page. Rebuilt every run; an event returns once its link verifies.",
- "generated": "2026-12-19",
+ "generated": "2026-12-20",
  "drops": {
-  "Orquesta Filarmónica de Málaga — Concierto Extraordinario de Año Nuevo (dir. Guillermo García-Calvo)": "CANNOT_FIX — no verifiable buy page (candidate rejected (GENERIC: homepage/search/listing: https://www.unientradas.es/?Nivel=Evento&idEvento=230515INOLV)) [was ",
-  "Soul Brothers Duo": "CANNOT_FIX — no verifiable buy page (no live buy page found) [was UNVERIFIED: host blocks bots and no matching browser-verified URL -> https://www.viralagenda.c",
-  "La Verbena de la Paloma – Teatro Lírico Andaluz": "CANNOT_FIX — no verifiable buy page (no live buy page found) [was GENERIC: homepage/search/listing: https://alhaurindelatorre.es/agenda/ -> https://alhaurindela",
-  "Credo – Cantores de Híspalis / Grupo Mundo": "CANNOT_FIX — no verifiable buy page (no live buy page found) [was GENERIC: homepage/search/listing: https://alhaurindelatorre.es/agenda/ -> https://alhaurindela"
+  "Orquesta Filarmónica de Málaga — Concierto Extraordinario de Año Nuevo (dir. Guillermo García-Calvo)": "CANNOT_FIX — no verifiable buy page (search failed (`claude -p` failed (exit 1): You've hit your session limit · resets 8:50am (Europe/Madrid))) [was GENERIC: t",
+  "Lito Fernández Roots Quartet": "CANNOT_FIX — no verifiable buy page (search failed (`claude -p` failed (exit 1): You've hit your session limit · resets 8:50am (Europe/Madrid))) [was DEAD: HTTP"
  }
 }
