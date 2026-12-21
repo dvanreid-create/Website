@@ -4822,5 +4822,21 @@
 "https://lacocheraentradas.com/shows/details/2710/noche-habanera"
 ],
 "genre": "mixed"
+},
+"la-corredera": {
+"name": "La Corredera",
+"mles": 0.0,
+"links": [
+"https://www.enterticket.es/eventos/la-corredera-en-malaga-140030"
+],
+"genre": "flamenco"
+},
+"the-nu-metal-resurrection-by-roots": {
+"name": "The Nu Metal Resurrection by ROOTS",
+"mles": 0.0,
+"links": [
+"https://www.enterticket.es/eventos/the-nu-metal-resurrection-by-roots-en-malaga-925558"
+],
+"genre": "tribute"
 }
 }
