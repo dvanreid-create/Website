@@ -976,7 +976,7 @@
 "mles": 53.9,
 "links": [
 "https://conciertos.club/malaga/conciertos/126795-queen-of-magic-tributo-a-queen",
-"https://conciertos.club/malaga/conciertos/126794-queen-of-magic-tributo-a-queen"
+"https://conciertos.club/malaga/locales/louie-louie"
 ],
 "genre": "tribute"
 },
@@ -1306,9 +1306,7 @@
 "mles": 57.8,
 "links": [
 "https://www.unientradas.es/es/espectaculo/concierto-extraordinario-de-ano-nuevo/26-27NuevoConcie",
-"https://www.unientradas.es/es/espectaculo/concierto-ofm-programa-7/26-27FM07",
-"https://www.teatrocervantes.com/es/genero/musica/temporada-2026-27/m-i-glinka-p-i-tchaikovsky-i-stravinsky-m-de-falla-2340",
-"https://www.teatrocervantes.com/es/genero/musica/temporada-2026-27/semana-santa-j-brahms-2341"
+"https://www.unientradas.es/es/espectaculo/concierto-ofm-programa-7/26-27FM07"
 ],
 "genre": "classical"
 },
@@ -3679,7 +3677,7 @@
 "name": "Alejandro Estrada",
 "mles": 60.3,
 "links": [
-"https://www.teatrocervantes.com/es/genero/musica/temporada-2026-27/zambomba-flamenca-de-alejandro-estrada-2230"
+"https://www.teatrocervantes.com/es/genero/musica/"
 ],
 "genre": "flamenco"
 },
@@ -4049,7 +4047,7 @@
 "name": "La Verbena de la Paloma",
 "mles": 0.0,
 "links": [
-"https://culturalh.cliqueo.es/es/teatro-metropolitano/la-verbena-de-la-paloma/"
+"https://culturalh.cliqueo.es/es/?space=2"
 ],
 "genre": "classical"
 },
@@ -4513,7 +4511,7 @@
 "name": "El Barrio",
 "mles": 0.0,
 "links": [
-"https://www.enterticket.es/paginas/el-barrio-lo-que-guardas-te-hace-volver-30",
+"https://cantautorelbarrio.com/",
 "https://www.enterticket.es/eventos/el-barrio-malaga-gira-2027-577729"
 ],
 "genre": "flamenco"
