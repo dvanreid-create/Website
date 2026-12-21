@@ -484,6 +484,46 @@
    "_eci": "MARENOSTRUM SELLS THROUGH EL CORTE INGLES (verified 16 Jul 2026): its own COMPRAR AHORA button posts to checkoutentradas.elcorteingles.es. Same seller = the price CANNOT differ, so the gate passes by construction and every one of these routes to ECI for 1% (Awin 13034). Spot-checked: Alejandro Sanz 71,50 on both. The checkout URL itself carries an expiring JWT and is NOT linkable - always link the ECI event page below, which eci_aff() wraps. Prices here are ECI's 'Desde' read 16 Jul 2026.",
    "note": "The homepage lists the whole 2026 season with per-event deep links and dates. Acts NOT on this list are not playing this venue - see Thirty Seconds to Mars (15 Jul) and Maria Pelae (6 Aug), both of which our calendar carried but the venue does not list.",
    "acts": {
+    "fulanita fest 27": {
+     "url": "https://marenostrumfuengirola.com/eventos/fulanita-fest-27/",
+     "date": "27-28-29-30/05/2027",
+     "venue_name": "FULANITA FEST 27"
+    },
+    "festival de rock marenostrum fuengirola": {
+     "url": "https://marenostrumfuengirola.com/eventos/festival-de-rock-marenostrum-fuengirola/",
+     "date": "05/06/2027",
+     "venue_name": "FESTIVAL DE ROCK MARENOSTRUM FUENGIROLA"
+    },
+    "siloe": {
+     "url": "https://marenostrumfuengirola.com/eventos/siloe/",
+     "date": "11/06/2027",
+     "venue_name": "SILOE"
+    },
+    "los estanques y el canijo de jerez": {
+     "url": "https://marenostrumfuengirola.com/eventos/los-estanques-y-el-canijo-de-jerez/",
+     "date": "12/06/2027",
+     "venue_name": "LOS ESTANQUES Y EL CANIJO DE JEREZ"
+    },
+    "la cochera comedy sohail petite lorena": {
+     "url": "https://marenostrumfuengirola.com/eventos/la-cochera-comedy-sohail-petite-lorena/",
+     "date": "13/06/2027",
+     "venue_name": "LA COCHERA COMEDY SOHAIL – PETITE LORENA"
+    },
+    "la cochera comedy sohail el brujo comico": {
+     "url": "https://marenostrumfuengirola.com/eventos/la-cochera-comedy-sohail-el-brujo-comico/",
+     "date": "27/06/2027",
+     "venue_name": "LA COCHERA COMEDY SOHAIL – EL BRUJO «CÓMICO»"
+    },
+    "rick astley": {
+     "url": "https://marenostrumfuengirola.com/eventos/rick-astley/",
+     "date": "09/07/2027",
+     "venue_name": "RICK ASTLEY"
+    },
+    "alejandro sanz": {
+     "url": "https://marenostrumfuengirola.com/eventos/alejandro-sanz-2/",
+     "date": "10/07/2027",
+     "venue_name": "ALEJANDRO SANZ"
+    },
     "take that": {
      "url": "https://marenostrumfuengirola.com/eventos/take-that/",
      "date": "11/07/2027",
@@ -493,6 +533,66 @@
      "url": "https://marenostrumfuengirola.com/eventos/don-omar/",
      "date": "16/07/2027",
      "venue_name": "DON OMAR"
+    },
+    "marc anthony": {
+     "url": "https://marenostrumfuengirola.com/eventos/marc-anthony/",
+     "date": "18/07/2027",
+     "venue_name": "MARC ANTHONY"
+    },
+    "david bisbal": {
+     "url": "https://marenostrumfuengirola.com/eventos/david-bisbal/",
+     "date": "22/07/2027",
+     "venue_name": "DAVID BISBAL"
+    },
+    "tony hadley": {
+     "url": "https://marenostrumfuengirola.com/eventos/tony-hadley/",
+     "date": "25/07/2027",
+     "venue_name": "TONY HADLEY"
+    },
+    "god save the queen": {
+     "url": "https://marenostrumfuengirola.com/eventos/god-the-save-queen/",
+     "date": "29/07/2027",
+     "venue_name": "GOD SAVE THE QUEEN"
+    },
+    "gipsy kings by andre reyes": {
+     "url": "https://marenostrumfuengirola.com/eventos/gipsy-kings-by-andre-reyes/",
+     "date": "05/08/2027",
+     "venue_name": "GIPSY KINGS by André Reyes"
+    },
+    "pecos": {
+     "url": "https://marenostrumfuengirola.com/eventos/pecos/",
+     "date": "07/08/2027",
+     "venue_name": "PECOS"
+    },
+    "the beatles": {
+     "url": "https://marenostrumfuengirola.com/eventos/the-beatles/",
+     "date": "12/08/2027",
+     "venue_name": "THE BEATLES"
+    },
+    "luna sur": {
+     "url": "https://marenostrumfuengirola.com/eventos/luna-sur-2027/",
+     "date": "14/08/2027",
+     "venue_name": "LUNA SUR"
+    },
+    "cantajuego coco y pepe": {
+     "url": "https://marenostrumfuengirola.com/eventos/cantajuego-coco-y-pepe/",
+     "date": "18/08/2027",
+     "venue_name": "CANTAJUEGO – COCO Y PEPE"
+    },
+    "impulse tributo a pink floyd": {
+     "url": "https://marenostrumfuengirola.com/eventos/impulse-tributo-a-pink-floyd/",
+     "date": "19/08/2027",
+     "venue_name": "IMPULSE – TRIBUTO A PINK FLOYD"
+    },
+    "melendi": {
+     "url": "https://marenostrumfuengirola.com/eventos/melendi/",
+     "date": "21/08/2027",
+     "venue_name": "MELENDI"
+    },
+    "bryan adams": {
+     "url": "https://marenostrumfuengirola.com/eventos/bryan-adams/",
+     "date": "22/08/2027",
+     "venue_name": "BRYAN ADAMS"
     }
    }
   },
@@ -1379,201 +1479,10 @@
    "gate": false,
    "note": "Sala París 15, C/ La Orotava 27, Málaga city — ~3,000 capacity, the largest private room in the city, open since 2010. ADDED 2026-09-14 (Sofia). WHY: on that date the venue had 14 in-window shows and malagalivepulse.com carried TWO of them (Ciro y Los Persas, Raimundo Amador). It was named in source_calendar.py with no URL, exactly like Teatro Cervantes, so the weekly LLM sweep re-guessed it each week and mostly returned nothing — and at least four of the missing shows sold through sellers that PAY us (Villano Antillano and Carlos Ares on entradas.com/Awin, Sidecars and Binomio de Oro on El Corte Inglés, La K'onga on Fever), so the gap cost commission as well as coverage. Refreshed weekly by refresh_venue_map.py using the dedicated 'paris15' parser, which reads the venue's own server-rendered /eventos/ page. complete:true so backfill_calendar injects the bill on EVERY build regardless of what the sweep found. gate:false ON PURPOSE: this listing is the venue's own and is good, but it is not provably exhaustive, so it must never be used as authority to phantom-delete a París 15 show it does not list. 'acts' starts empty and is filled by the first refresher run; an empty block injects nothing, so this is safe to ship before that run happens.",
    "acts": {
-    "los herrera": {
-     "url": "https://paris15.es/event/los-herrera/",
-     "date": "17/09/2026",
-     "venue_name": "LOS HERRERA",
-     "time": "20:00"
-    },
-    "back to glory days": {
-     "url": "https://paris15.es/event/back-to-glory-days/",
-     "date": "19/09/2026",
-     "venue_name": "BACK TO GLORY DAYS",
-     "time": "21:00"
-    },
-    "ciro y los persas": {
-     "url": "https://www.entradas.com/en/event/ciro-y-los-persas-sala-paris-15-20865104/",
-     "date": "24/09/2026",
-     "venue_name": "CIRO Y LOS PERSAS",
-     "time": "21:00",
-     "prefer": "map",
-     "why": "prefer:map activated 2026-09-21 by the daily browser audit — COMMISSION RECOVERY. The calendar link paris15.es/event/ciro-y-los-persas/ is a deep link, so rule 2 of venue_resolve left it alone and the map's entradas.com URL never shipped. paris15.es IS NOT A SELLER: its own page (read in browser 2026-09-21) says 'Entradas ya disponibles en Entradas.com' and its only 'comprar entradas' anchor is https://www.entradas.com/event/ciro-y-los-persas-sala-paris-15-20865104/ — the exact page mapped here. So this is the same seller at the same price with one fewer hop, and it is an Awin merchant (mid 24761), which the venue page is not. No cheaper-seller question arises: there is no other checkout. entradas.com page read in browser 2026-09-21: 'Ciro y los Persas, Thursday, 24/09/2026 | 21:00, Malaga | Sala Paris 15', 'No Numerado Entrada General Fase 2 EUR 44.00' with a live 'Add to shopping cart'. paris15.es still advertises 'desde 38,50 EUR' but has no checkout to honour it — Fase 1 is gone."
-    },
-    "90roll": {
-     "url": "https://paris15.es/event/90roll/",
-     "date": "25/09/2026",
-     "venue_name": "90ROLL",
-     "time": "23:00",
-     "prefer": "map",
-     "why": "prefer:map activated 2026-09-20 (was WRONG_EVENT on the calendar link)."
-    },
-    "raimundo amador": {
-     "url": "https://www.entradas.com/en/event/raimundo-amador-gira-2026-sala-paris-15-21342141/",
-     "date": "26/09/2026",
-     "venue_name": "RAIMUNDO AMADOR",
-     "time": "21:30",
-     "prefer": "map",
-     "why": "prefer:map activated 2026-09-21 by the daily browser audit — COMMISSION RECOVERY, and a REGRESSION repaired: this show was routed to the paying seller in August (price-matched, so the cheaper-seller rule did not bite) and had since fallen back to the venue page. The calendar link paris15.es/event/raimundo-amador/ is a deep link, so venue_resolve rule 2 never replaced it. paris15.es IS NOT A SELLER: read in browser 2026-09-21 it says 'Entradas disponibles en Entradas.com / Venta anticipada 27,50 EUR' and its only 'comprar entradas' anchor is https://www.entradas.com/event/raimundo-amador-gira-2026-sala-paris-15-21342141/. The mapped entradas.com page, read in browser 2026-09-21: 'Raimundo Amador Gira 2026, Saturday, 26/09/2026 | 21:30, Malaga | Sala Paris 15', 'General General Admission EUR 27.50' with a live 'Add to shopping cart'. PRICE IS IDENTICAL (27.50 = 27,50), so routing to the Awin merchant (mid 24761) costs the reader nothing and earns."
-    },
-    "sidecars": {
-     "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-sidecars-malaga-2026-05-23/",
-     "date": "03/04/2027",
-     "venue_name": "SIDECARS",
-     "time": "21:00",
-     "prefer": "map",
-     "eci_from": 33.0,
-     "box_from": 33.0,
-     "why": "ROUTED TO ECI 2026-09-21 by the daily browser audit — COMMISSION RECOVERY at an EQUAL price. Before: the card pointed at paris15.es/event/sidecars-2/, which is not a checkout — read in browser 2026-09-21 the venue page quotes '33€' and its only 'comprar entradas' anchor goes to malagaentradas.com (a non-paying box office this project deliberately excludes). ECI page read in browser 2026-09-21: 'SIDECARS - GIRA PRESENTACION EVEREST EN MALAGA, Fechas: 2 de Octubre de 2026, Horario: A las 21:00h, Recinto: Sala Paris 15', listing price 'Desde 33,00€', COMPRAR control live. PRICE IS EQUAL (33,00 = 33), so the reader pays no more and ECI is an Awin merchant (mid 13034) — the cheaper-seller rule does not bite. prefer:map is required because paris15.es/event/sidecars-2/ passes _is_deep(), so venue_resolve rule 2 would otherwise never replace it."
-    },
-    "robot rock alive": {
-     "url": "https://paris15.es/event/robot-rock-alive/",
-     "date": "03/10/2026",
-     "venue_name": "ROBOT ROCK ALIVE",
-     "time": "21:30",
-     "prefer": "map",
-     "why": "prefer:map activated 2026-09-20 (was WRONG_EVENT on the calendar link)."
-    },
-    "valeria lynch": {
-     "url": "https://conciertosya.com/Valeria-Lynch-en-Malaga/",
-     "prefer": "map",
-     "date": "13/10/2026",
-     "venue_name": "Valeria Lynch en Málaga",
-     "time": "21:00",
-     "price": "33.00 EUR",
-     "why": "PRICE RE-READ 2026-10-07 (web fetch of the ConciertosYa page): 30.00 EUR + 3.00 EUR fees = 33.00 EUR all-in, 13-10-2026 21:00, doors 20:00, Sala Paris 15 (it was 41.25 on 2026-10-04). REPROGRAMMED 2026-10-04 (Sofia, Sala París 15 Instagram poster: REPROGRAMACIÓN 13 octubre). The map still said 04/10, so a card for a show that is not happening shipped on 4 Oct. Seller is ConciertosYa (poster), browser-confirmed: 13-10-2026 21:00, doors 20:00, 37.50 + 3.75 fees = 41.25 EUR, live COMPRAR; paris15.es/event/ now redirects to a vibess list with no event."
-    },
-    "la konga": {
-     "url": "https://feverup.com/m/643664",
-     "date": "08/10/2026",
-     "venue_name": "LA KONGA",
-     "time": "21:00"
-    },
-    "hechizo": {
-     "url": "https://paris15.es/event/hechizo-2/",
-     "date": "10/10/2026",
-     "venue_name": "HECHIZO",
-     "time": "21:00"
-    },
-    "binomio de oro": {
-     "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-festival-vallenato-binomio-de-oro-de-america-malaga/",
-     "date": "11/10/2026",
-     "venue_name": "BINOMIO DE ORO",
-     "time": "19:30"
-    },
-    "sober": {
-     "url": "https://paris15.es/event/sober-2/",
-     "date": "17/10/2026",
-     "venue_name": "SÔBER",
-     "time": "21:00"
-    },
-    "leoni torres": {
-     "url": "https://paris15.es/event/leoni-torres/",
-     "date": "18/10/2026",
-     "venue_name": "LEONI TORRES",
-     "time": "20:00"
-    },
-    "las pelotas cruzando el charco": {
-     "url": "https://paris15.es/event/las-pelotas-cruzando-el-charco/",
-     "date": "21/10/2026",
-     "venue_name": "LAS PELOTAS + CRUZANDO EL CHARCO",
-     "time": "20:00"
-    },
-    "no te va a gustar": {
-     "url": "https://paris15.es/event/no-te-va-a-gustar/",
-     "date": "23/10/2026",
-     "venue_name": "NO TE VA A GUSTAR",
-     "time": "21:00"
-    },
-    "abhir": {
-     "url": "https://www.ticketmaster.es/event/abhir-entradas/1218088577",
-     "prefer": "map",
-     "date": "24/10/2026",
-     "venue_name": "ABHIR",
-     "time": "21:00"
-    },
-    "sobredosis de soda": {
-     "url": "https://paris15.es/event/sobredosis-de-soda/",
-     "date": "04/11/2026",
-     "venue_name": "SOBREDOSIS DE SODA",
-     "time": "21:00"
-    },
-    "grupo liberacion": {
-     "url": "https://paris15.es/event/grupo-liberacion/",
-     "date": "11/11/2026",
-     "venue_name": "GRUPO LIBERACIÓN",
-     "time": "20:00"
-    },
-    "las pastillas del abuelo": {
-     "url": "https://paris15.es/event/las-pastillas-del-abuelo/",
-     "date": "12/11/2026",
-     "venue_name": "LAS PASTILLAS DEL ABUELO",
-     "time": "21:00"
-    },
-    "melon diesel": {
-     "url": "https://www.entradas.com/event/melon-diesel-la-gira-de-mr-bond-sala-paris-15-21491835/",
-     "date": "13/11/2026",
-     "venue_name": "MELÓN DIESEL",
-     "time": "21:30"
-    },
-    "neon collective the 80s show": {
-     "url": "https://paris15.es/event/neon-collective-u2-depeche-mode-the-cure/",
-     "date": "14/11/2026",
-     "venue_name": "NEON COLLECTIVE: THE 80s SHOW",
-     "time": "20:00"
-    },
-    "carlos ares": {
-     "url": "https://www.entradas.com/event/carlos-ares-sala-paris-15-21699135/",
-     "date": "21/11/2026",
-     "venue_name": "CARLOS ARES",
-     "time": "21:00"
-    },
-    "los fabulosos cadillacs": {
-     "url": "https://paris15.es/event/los-fabulosos-cadillacs-2/",
-     "date": "24/11/2026",
-     "venue_name": "LOS FABULOSOS CADILLACS",
-     "time": "20:00"
-    },
-    "salistre": {
-     "url": "https://paris15.es/event/salistre/",
-     "date": "27/11/2026",
-     "venue_name": "SALISTRE",
-     "time": "21:00"
-    },
-    "ruslana": {
-     "url": "https://paris15.es/event/ruslana-2/",
-     "date": "28/11/2026",
-     "venue_name": "RUSLANA",
-     "time": "21:00"
-    },
-    "miss caffeina": {
-     "url": "https://www.baila.fm/es/evento/miss-caffeina-gira-aniversario-detroit-malaga-2026",
-     "prefer": "map",
-     "date": "05/12/2026",
-     "venue_name": "MISS CAFFEINA",
-     "time": "21:00"
-    },
-    "cyril kamer": {
-     "url": "https://paris15.es/event/cyril-kamer/",
-     "date": "11/12/2026",
-     "venue_name": "CYRIL KAMER",
-     "time": "21:00"
-    },
-    "la banda sabinera": {
-     "url": "https://paris15.es/event/la-banda-sabinera/",
-     "date": "12/12/2026",
-     "venue_name": "LA BANDA SABINERA",
-     "time": "21:00"
-    },
-    "walls": {
-     "url": "https://paris15.es/event/walls/",
-     "date": "18/12/2026",
-     "venue_name": "WALLS",
-     "time": "20:30"
-    },
-    "serko": {
-     "url": "https://paris15.es/event/serko/",
-     "date": "19/12/2026",
-     "venue_name": "SERKO",
+    "rufus t firefly": {
+     "url": "https://paris15.es/event/rufus-t-firefly/",
+     "date": "08/01/2027",
+     "venue_name": "RUFUS T. FIREFLY",
      "time": "21:00"
     },
     "funzo": {
@@ -1588,11 +1497,41 @@
      "venue_name": "KABRÖNES",
      "time": "21:00"
     },
+    "estados de animo": {
+     "url": "https://paris15.es/event/estados-de-animos/",
+     "date": "16/01/2027",
+     "venue_name": "ESTADOS DE ÁNIMO",
+     "time": "21:00"
+    },
+    "assault": {
+     "url": "https://paris15.es/event/assault/",
+     "date": "16/01/2027",
+     "venue_name": "ASSAULT",
+     "time": "23:59"
+    },
     "los zigarros": {
      "url": "https://paris15.es/event/los-zigarros/",
      "date": "22/01/2027",
      "venue_name": "LOS ZIGARROS",
      "time": "21:30"
+    },
+    "ele a el dominio": {
+     "url": "https://paris15.es/event/ele-a-el-dominio/",
+     "date": "23/01/2027",
+     "venue_name": "ELE A EL DOMINIO",
+     "time": "20:30"
+    },
+    "retroessence": {
+     "url": "https://paris15.es/event/retroessence/",
+     "date": "23/01/2027",
+     "venue_name": "RETROESSENCE",
+     "time": "23:59"
+    },
+    "miguel zaguan": {
+     "url": "https://paris15.es/event/manuel-zagan/",
+     "date": "29/01/2027",
+     "venue_name": "MIGUEL ZAGUÁN",
+     "time": "21:00"
     },
     "javi medina": {
      "url": "https://paris15.es/event/javi-medina/",
@@ -1612,16 +1551,118 @@
      "venue_name": "RODRIGO CUEVAS",
      "time": "21:00"
     },
+    "dmana": {
+     "url": "https://paris15.es/event/dmana/",
+     "date": "12/02/2027",
+     "venue_name": "+dMANÁ",
+     "time": "21:30"
+    },
+    "nina polaca": {
+     "url": "https://paris15.es/event/nina-polaca/",
+     "date": "13/02/2027",
+     "venue_name": "NIÑA POLACA",
+     "time": "21:00"
+    },
+    "dread mar i": {
+     "url": "https://paris15.es/event/dread-mar-i/",
+     "date": "14/02/2027",
+     "venue_name": "DREAD MAR I",
+     "time": "21:00"
+    },
+    "the nu metal resurrection": {
+     "url": "https://paris15.es/event/the-nu-metal-resurrection/",
+     "date": "19/02/2027",
+     "venue_name": "THE NU-METAL RESURRECTION",
+     "time": "21:30"
+    },
+    "c mari": {
+     "url": "https://www.ticketmaster.es/event/1987627211?brand=base_mb_es",
+     "date": "21/02/2027",
+     "venue_name": "C. MARI",
+     "time": "21:00"
+    },
     "la la love you": {
      "url": "https://feverup.com/m/653967",
      "date": "26/02/2027",
      "venue_name": "LA LA LOVE YOU",
      "time": "21:30"
     },
-    "pibes chorros": {
-     "url": "https://paris15.es/event/pibes-chorros/",
-     "date": "11/04/2027",
-     "venue_name": "PIBES CHORROS",
+    "neon collective brit festival": {
+     "url": "https://paris15.es/event/neon-collective-a-brit-show/",
+     "date": "27/02/2027",
+     "venue_name": "NEON COLLECTIVE: BRIT FESTIVAL",
+     "time": "21:00"
+    },
+    "siempre heroes": {
+     "url": "https://www.ticketmaster.es/event/siempre-heroes-entradas/1517415792",
+     "date": "28/02/2027",
+     "venue_name": "SIEMPRE HÉROES",
+     "time": "21:00"
+    },
+    "pignoise": {
+     "url": "https://paris15.es/event/pignoise-2/",
+     "date": "05/03/2027",
+     "venue_name": "PIGNOISE",
+     "time": "21:00"
+    },
+    "j abdiel": {
+     "url": "https://paris15.es/event/j-abdiel/",
+     "date": "11/03/2027",
+     "venue_name": "J ABDIEL",
+     "time": "21:30"
+    },
+    "carmen aviles": {
+     "url": "https://paris15.es/event/carmen-aviles/",
+     "date": "13/03/2027",
+     "venue_name": "CARMEN AVILÉS",
+     "time": "21:00"
+    },
+    "space hammu": {
+     "url": "https://paris15.es/event/space-hammu/",
+     "date": "19/03/2027",
+     "venue_name": "SPACE HAMMU",
+     "time": "21:00"
+    },
+    "alvaro de luna": {
+     "url": "https://paris15.es/event/alvaro-de-luna/",
+     "date": "20/03/2027",
+     "venue_name": "ÁLVARO DE LUNA",
+     "time": "21:30"
+    },
+    "holi not holi": {
+     "url": "https://paris15.es/event/holi-not-holi/",
+     "date": "02/04/2027",
+     "venue_name": "HOLI NOT HOLI",
+     "time": "20:00"
+    },
+    "sidecars": {
+     "url": "https://paris15.es/event/sidecars-2/",
+     "date": "03/04/2027",
+     "venue_name": "SIDECARS",
+     "time": "21:00"
+    },
+    "marwan": {
+     "url": "https://paris15.es/event/marwan/",
+     "date": "09/04/2027",
+     "venue_name": "MARWÁN",
+     "time": "21:00"
+    },
+    "conchita": {
+     "url": "https://paris15.es/event/conchita/",
+     "date": "16/04/2027",
+     "venue_name": "CONCHITA",
+     "time": "21:00"
+    },
+    "lucho rk": {
+     "url": "https://paris15.es/event/lucho-rk/",
+     "date": "17/04/2027",
+     "venue_name": "LUCHO RK (AGOTADO)",
+     "time": "21:00"
+    },
+    "alchemy project": {
+     "url": "https://paris15.es/event/alchemy-project/",
+     "date": "23/04/2027",
+     "venue_name": "ALCHEMY PROJECT",
      "time": "21:00"
     },
     "linkoln park": {
@@ -1630,16 +1671,52 @@
      "venue_name": "LINKOLN PARK",
      "time": "21:30"
     },
+    "ana carla maza": {
+     "url": "https://paris15.es/event/ana-carla-maza/",
+     "date": "02/05/2027",
+     "venue_name": "ANA CARLA MAZA",
+     "time": "21:00"
+    },
     "mescalina": {
      "url": "https://www.entradas.com/event/mescalina-80senespanol-sala-paris-15-21952075/",
      "date": "07/05/2027",
      "venue_name": "MESCALINA",
      "time": "21:30"
     },
+    "pibes chorros": {
+     "url": "https://paris15.es/event/pibes-chorros/",
+     "date": "13/05/2027",
+     "venue_name": "PIBES CHORROS",
+     "time": "21:00"
+    },
     "raule": {
      "url": "https://paris15.es/event/raule-2/",
      "date": "14/05/2027",
      "venue_name": "RAULE",
+     "time": "21:00"
+    },
+    "cris lora": {
+     "url": "https://paris15.es/event/cris-lora/",
+     "date": "21/05/2027",
+     "venue_name": "CRIS LORA",
+     "time": "21:00"
+    },
+    "nil moliner": {
+     "url": "https://paris15.es/event/nil-moliner/",
+     "date": "22/05/2027",
+     "venue_name": "NIL MOLINER",
+     "time": "21:00"
+    },
+    "foyone": {
+     "url": "https://www.entradas.com/event/foyone-en-la-casa-sala-paris-15-22293834/?affiliate=TTZ",
+     "date": "28/05/2027",
+     "venue_name": "FOYONE",
+     "time": "21:00"
+    },
+    "la fuga": {
+     "url": "https://paris15.es/event/la-fuga/",
+     "date": "22/10/2027",
+     "venue_name": "LA FUGA",
      "time": "21:00"
     }
    }
@@ -5962,75 +6039,18 @@
   "torremolinoscultura": {
    "complete": true,
    "source": "https://torremolinoscultura.es/eventos/getforcategory/musica",
-   "note": "Ayuntamiento de Torremolinos' official agenda (/eventos/getforcategory/musica). complete:true => BACKFILL-INJECTED so the town-hall events appear (the sweep only ever returned Clarence). RULE (DLR 2026-08-10): include an event only if it maps to a genre in our list (Jazz, Classical, Rock & Indie, Pop, Urban, Mixed, ...). 'Loco Bongo' (interactive game/comedy show) has NO music genre -> EXCLUDED. 'Furor, The Show' is a live TV music game show -> INCLUDED as Pop. 'Bresh' mixes reggaeton/pop/cumbia/house -> genre 'Mixed'. Each act carries its own venue/time/price/genre; city = Torremolinos; source = torremolinoscultura.es (this tags them 'Ayuntamiento').",
+   "note": "Auto-refreshed weekly by refresh_townhalls.py — town-hall-owned live music only.",
    "acts": {
-    "el kanka": {
-     "url": "https://www.torremolinoscultura.es/es/eventos/detail/feria-de-san-miguel-2026-hmfu",
-     "date": "29/09/2026",
-     "time": "20:00",
-     "venue": "Plaza Pablo Ruiz Picasso",
-     "venue_name": "El Kanka",
-     "genre": "Pop",
+    "gala flamenca con esperanza marquez 03/01/2027 11:30 plaza costa del sol": {
+     "date": "03/01/2027",
+     "time": "11:30",
+     "venue": "Plaza Costa del Sol",
+     "venue_name": "Gala Flamenca con Esperanza Márquez",
+     "genre": "flamenco",
      "paid_free": "Free",
      "price": "Free",
-     "why": "Ayuntamiento de Torremolinos — Feria de San Miguel 2026. El cantautor malagueño El Kanka encabeza el concierto de clausura de la feria en la Plaza Pablo Ruiz Picasso (con Falete, Los Aslándticos y Pepe y Vizio en el cartel). Entrada gratuita. Fuente: torremolinoscultura.es (detalle Feria de San Miguel 2026). BROWSER-CONFIRMED 2026-09-21 (DLR): cost 'Free admission', 29 Sep 2026 20:00, Plaza Pablo Ruiz Picasso, Torremolinos. venue_name kept as 'El Kanka' so the municipal-validity gate (build_site _muni_valid) matches the calendar's own act name."
-    },
-    "alberto raya": {
-     "url": "https://torremolinoscultura.es/es/eventos/detail/summer-jazz-festival-alberto-raya-mkoy",
-     "date": "17/08/2026",
-     "time": "21:30",
-     "venue": "Parque de la Batería",
-     "venue_name": "Summer Jazz Festival: Alberto Raya",
-     "genre": "Jazz & Soul",
-     "paid_free": "Free",
-     "price": "Free",
-     "why": "Ayuntamiento de Torremolinos + Clarence Jazz Club. Closing night of the Summer Jazz Festival: pianist Alberto Raya presents 'Texture', flamenco jazz. Page states 'Todos los conciertos son de acceso gratuito'."
-    },
-    "zarzuela agua azucarillos y aguardiente": {
-     "url": "https://torremolinoscultura.es/es/eventos/detail/zarzuela-agua-azucarillos-y-aguardiente-qlyf",
-     "date": "25/08/2026",
-     "time": "21:00",
-     "venue": "Casa de los Navajas",
-     "venue_name": "Zarzuela 'Agua, azucarillos y aguardiente' — Teatro Lírico Andaluz",
-     "genre": "Classical & Candlelight",
-     "paid_free": "Paid",
-     "price": "€10",
-     "why": "III Festival Lírico de Torremolinos. Zarzuela in one act, libretto Ramos Carrión, music Federico Chueca. Two shows, 21:00 and 22:30; unnumbered seats, single price €10, sold at Viajes Pinsapo (Plaza de la Nogalera) - no online ticketing, so the link is the official event page."
-    },
-    "canela party 2026": {
-     "url": "https://ingresse.com/canela-party-2026/",
-     "date": "27-29/08/2026",
-     "time": "20:00",
-     "venue": "Plaza de Toros de Torremolinos",
-     "venue_name": "Canela Party 2026",
-     "genre": "Rock & Indie",
-     "paid_free": "Paid",
-     "price": "Check link",
-     "why": "Three-day indie festival. _date_range clamps a run to one row, so this ships as a single 27 Aug entry covering 27-29.",
-     "prefer": "eci"
-    },
-    "bresh": {
-     "url": "https://torremolinoscultura.es/es/eventos/detail/bresh-la-fiesta-mas-linda-del-mundo-lvwa",
-     "date": "12/09/2026",
-     "time": "18:30",
-     "venue": "Plaza de Toros de Torremolinos",
-     "venue_name": "Bresh — la fiesta más linda del mundo",
-     "genre": "Mixed",
-     "paid_free": "Paid",
-     "price": "Desde €15",
-     "why": "DJ party, pop/reggaeton/cumbia, 18:30-01:00, from €15. JUDGEMENT CALL: its own page says 'No es una discoteca, no es un festival' - it is a DJ night, not a billed live act. Kept because it is music-led and ticketed; delete this act to drop it."
-    },
-    "furor the show": {
-     "url": "https://site.fourvenues.com/es/furor-furor-torremolinos/events/furor-the-show---torremolinos---plaza-paraiso-30-08-2026-62HH",
-     "date": "30/08/2026",
-     "time": "19:00",
-     "venue": "Plaza de Toros de Torremolinos",
-     "venue_name": "Furor, The Show",
-     "genre": "Pop",
-     "paid_free": "Paid",
-     "price": "Check link",
-     "why": "Ayuntamiento de Torremolinos — 'Furor, The Show', el concurso musical de televisión llevado al directo, presentado por Alonso Caparrós.",
-     "prefer": "eci"
+     "url": "https://torremolinoscultura.es/es/eventos/detail/gala-flamenca-con-esperanza-marquez-sscd",
+     "why": "Concierto flamenco organizado por el Área de Cultura del Ayuntamiento de Torremolinos."
     }
    }
   },
@@ -6200,18 +6220,29 @@
   "benalmadenacultura": {
    "complete": true,
    "source": "https://www.benalmadena.es/pags/agenda.php",
-   "note": "Ayuntamiento de Benalmádena — Delegación de Cultura agenda. TOWN-HALL-OWNED music only (DLR rule 2026-08-10): third-party promoter shows at municipal venues are EXCLUDED (e.g. the Flamenco Guitar Fest organised by Peña Flamenca La Repompa — town hall only collaborates). Only events with a genre in our list. source=benalmadena.es tags these 'Ayuntamiento'.",
+   "note": "Auto-refreshed weekly by refresh_townhalls.py — town-hall-owned live music only.",
    "acts": {
-    "cuadro flamenco luis el salao": {
-     "url": "https://www.benalmadena.es/agenda/A7943/CULTURA-EN-LA-CALLE-CUADRO-FLAMENCO-LUIS-EL-SALAO.html",
-     "date": "11/08/2026",
-     "time": "22:00",
-     "venue": "Castillo de Bil Bil",
-     "venue_name": "Cultura en la Calle: Cuadro Flamenco Luis El Salao",
-     "genre": "Flamenco",
+    "concierto de navidad: opera cenicienta en navidad 20/12/2026 18:00 casa de la cultura": {
+     "date": "20/12/2026",
+     "time": "18:00",
+     "venue": "Casa de la Cultura",
+     "venue_name": "CONCIERTO DE NAVIDAD: ÓPERA CENICIENTA EN NAVIDAD",
+     "genre": "classical",
      "paid_free": "Free",
      "price": "Free",
-     "why": "Delegación de Cultura de Benalmádena — programa gratuito 'Cultura en la Calle'. Cuadro flamenco en directo en el Castillo de Bil Bil."
+     "url": "https://www.benalmadena.es/agenda/A8126/CONCIERTO-DE-NAVIDAD.html",
+     "why": "Concierto de ópera organizado por Delegación de Cultura con entrada gratuita con invitación."
+    },
+    "concierto familiar de navidad 30/12/2026 12:00 casa de la cultura": {
+     "date": "30/12/2026",
+     "time": "12:00",
+     "venue": "Casa de la Cultura",
+     "venue_name": "CONCIERTO FAMILIAR DE NAVIDAD",
+     "genre": "classical",
+     "paid_free": "Free",
+     "price": "Free",
+     "url": "https://www.benalmadena.es/agenda/A8137/CONCIERTO-FAMILIAR-DE-NAVIDAD.html",
+     "why": "Concierto familiar organizado por Delegación de Cultura con entrada gratuita con invitación."
     }
    }
   },
@@ -6556,19 +6587,19 @@
   },
   "marbellacultura": {
    "complete": true,
-   "source": "https://www.marbella.es/agenda/cultura-y-ensenanza.html",
-   "note": "Verified municipal music events (manual seed 2026-08-11); auto-refreshed weekly by refresh_townhalls.py.",
+   "source": "https://www.marbella.es/agenda.html",
+   "note": "Auto-refreshed weekly by refresh_townhalls.py — town-hall-owned live music only.",
    "acts": {
-    "noches de tango la portena 20/08/2026": {
-     "date": "20/08/2026",
-     "time": "",
-     "venue": "Auditorio José Pernía Calderón",
-     "venue_name": "Noches de Tango — La Porteña",
-     "genre": "Mixed",
-     "paid_free": "Paid",
-     "price": "25€",
-     "url": "https://www.mientrada.net/evento/marbella-noches-de-tango-2026/",
-     "why": "Concierto de tango en el Auditorio municipal. Ticket link fixed 2026-08-14 (browser-confirmed): the marbella.es agenda page is a listing, the town hall event page links to mientrada.net where the 20 Aug 2026 date is on sale (COMPRAR ENTRADAS, 25€)."
+    "certamen infantil de chirigotas del carnaval 03/02/2027 08:00 palacio de ferias y congresos de marbella": {
+     "date": "03/02/2027",
+     "time": "08:00",
+     "venue": "Palacio de Ferias y Congresos de Marbella",
+     "venue_name": "Certamen Infantil de Chirigotas del Carnaval",
+     "genre": "mixed",
+     "paid_free": "Free",
+     "price": "Free",
+     "url": "https://www.marbella.es/agenda/fiestas/certamen-infantil-de-chirigotas-del-carnaval.html",
+     "why": "Concurso de grupos de chirigotas (coros infantiles) organizado por la Delegación de Fiestas del Ayuntamiento de Marbella."
     }
    }
   },
@@ -7052,6 +7083,90 @@
      "venue_name": "CABARET 2.0",
      "genre": "Tribute",
      "why": "TIME-ONLY ENTRY for the 11 Oct night - see 'cabaret 2 0' above."
+    }
+   }
+  },
+  "malagacultura": {
+   "complete": true,
+   "source": "https://cultura.malaga.eu/es/banda-municipal-de-musica/programacion-general/",
+   "note": "Auto-refreshed weekly by refresh_townhalls.py — town-hall-owned live music only.",
+   "acts": {
+    "banda municipal de musica 24/01/2027 12:00 jardin botanico-historico la concepcion": {
+     "date": "24/01/2027",
+     "time": "12:00",
+     "venue": "Jardín Botánico-Histórico La Concepción",
+     "venue_name": "Banda Municipal de Música",
+     "genre": "classical",
+     "paid_free": "Free",
+     "price": "Free",
+     "url": "https://cultura.malaga.eu/es/banda-municipal-de-musica/programacion-general/",
+     "why": "Concierto de la Banda Municipal de Música, entrada gratuita."
+    },
+    "banda municipal de musica 07/02/2027 12:00 museo de malaga": {
+     "date": "07/02/2027",
+     "time": "12:00",
+     "venue": "Museo de Málaga",
+     "venue_name": "Banda Municipal de Música",
+     "genre": "classical",
+     "paid_free": "Free",
+     "price": "Free",
+     "url": "https://cultura.malaga.eu/es/banda-municipal-de-musica/programacion-general/",
+     "why": "Concierto de la Banda Municipal de Música, entrada gratuita."
+    },
+    "banda municipal de musica 21/02/2027 12:00 jardin botanico-historico la concepcion": {
+     "date": "21/02/2027",
+     "time": "12:00",
+     "venue": "Jardín Botánico-Histórico La Concepción",
+     "venue_name": "Banda Municipal de Música",
+     "genre": "classical",
+     "paid_free": "Free",
+     "price": "Free",
+     "url": "https://cultura.malaga.eu/es/banda-municipal-de-musica/programacion-general/",
+     "why": "Concierto de la Banda Municipal de Música, entrada gratuita."
+    },
+    "banda municipal de musica - lenten performance 07/03/2027 17:00 iglesia del sagrado corazon": {
+     "date": "07/03/2027",
+     "time": "17:00",
+     "venue": "Iglesia del Sagrado Corazón",
+     "venue_name": "Banda Municipal de Música - Lenten Performance",
+     "genre": "classical",
+     "paid_free": "Free",
+     "price": "Free",
+     "url": "https://cultura.malaga.eu/es/banda-municipal-de-musica/programacion-general/",
+     "why": "Concierto especial de Cuaresma de la Banda Municipal, entrada gratuita."
+    },
+    "banda municipal de musica 04/04/2027 12:00 jardin botanico-historico la concepcion": {
+     "date": "04/04/2027",
+     "time": "12:00",
+     "venue": "Jardín Botánico-Histórico La Concepción",
+     "venue_name": "Banda Municipal de Música",
+     "genre": "classical",
+     "paid_free": "Free",
+     "price": "Free",
+     "url": "https://cultura.malaga.eu/es/banda-municipal-de-musica/programacion-general/",
+     "why": "Concierto de la Banda Municipal de Música, entrada gratuita."
+    },
+    "banda municipal de musica 18/04/2027 12:00 museo de malaga": {
+     "date": "18/04/2027",
+     "time": "12:00",
+     "venue": "Museo de Málaga",
+     "venue_name": "Banda Municipal de Música",
+     "genre": "classical",
+     "paid_free": "Free",
+     "price": "Free",
+     "url": "https://cultura.malaga.eu/es/banda-municipal-de-musica/programacion-general/",
+     "why": "Concierto de la Banda Municipal de Música, entrada gratuita."
+    },
+    "banda municipal de musica 02/05/2027 12:00 ies vicente espinel": {
+     "date": "02/05/2027",
+     "time": "12:00",
+     "venue": "IES Vicente Espinel",
+     "venue_name": "Banda Municipal de Música",
+     "genre": "classical",
+     "paid_free": "Free",
+     "price": "Free",
+     "url": "https://cultura.malaga.eu/es/banda-municipal-de-musica/programacion-general/",
+     "why": "Concierto de la Banda Municipal de Música, entrada gratuita."
     }
    }
   }

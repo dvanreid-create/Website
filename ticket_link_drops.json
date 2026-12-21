@@ -1,8 +1,8 @@
 {
  "_comment": "Events auto-removed by verify_ticket_links.py because their ticket link did not resolve to that event's buying page. Rebuilt every run; an event returns once its link verifies.",
- "generated": "2026-12-20",
+ "generated": "2026-12-21",
  "drops": {
-  "Orquesta Filarmónica de Málaga — Concierto Extraordinario de Año Nuevo (dir. Guillermo García-Calvo)": "CANNOT_FIX — no verifiable buy page (search failed (`claude -p` failed (exit 1): You've hit your session limit · resets 8:50am (Europe/Madrid))) [was GENERIC: t",
-  "Lito Fernández Roots Quartet": "CANNOT_FIX — no verifiable buy page (search failed (`claude -p` failed (exit 1): You've hit your session limit · resets 8:50am (Europe/Madrid))) [was DEAD: HTTP"
+  "Orquesta Filarmónica de Málaga — Concierto Extraordinario de Año Nuevo (dir. Guillermo García-Calvo)": "CANNOT_FIX — no verifiable buy page (candidate rejected (GENERIC: homepage/search/listing: https://www.unientradas.es/?Nivel=Evento&idEvento=230515INOLV)) [was ",
+  "El Barrio — Gira 2027": "CANNOT_FIX — no verifiable buy page (verified but pin write failed) [was GENERIC: homepage/search/listing: https://www.enterticket.es/ -> https://www.enterticke"
  }
 }
