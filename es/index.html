@@ -59,13 +59,13 @@ header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0
 .epill-lab{font-size:13px;font-weight:700;color:var(--ink);}
 .epill-dot{color:var(--mut);font-weight:700;}
 .epill-tmf{height:26px;width:auto;display:block;}
-/* ML-EPILL-MOBILE-2026-12-21: mobile header row — Editorial pill = logo only, language pill drops its 8-languages prefix, so all three pills fit one line */
+/* ML-EPILL-MOBILE2-2026-12-21: mobile header — full 'Editorial · The Music Files' pill (small logo) + language pill without the 8-languages prefix, so all three pills fit one line */
 @media(max-width:1000px){
-.epill{margin-top:12px;padding:0 12px;gap:6px;}
-.epill .epill-lab,.epill .epill-dot{display:none;}
-.epill-tmf{height:18px;}
+.hright{gap:7px;flex-wrap:wrap;}
+.epill{margin-top:12px;padding:0 9px;gap:4px;}
+.epill-lab{font-size:12px;}
+.epill-tmf{height:14px;}
 .langsel .langcount{display:none;}
-.hright{flex-wrap:wrap;}
 }
 .topnav a:hover{color:var(--coral);}
 @media(max-width:1000px){.topnav{margin-top:20px;}}  /* 20px: MEASURED (DLR 2026-09-30) — with pills at 12px on mobile, nav text centre = heart centre (0.00px), text -0.08px */  /* nudge Concerts/Festivals down ~12px so their bottom lines up with the language pill's bottom (DLR 2026-09-25) */
