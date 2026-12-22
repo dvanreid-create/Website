@@ -1,7 +1,7 @@
 {
   "_comment": "Auto-written by tours_scrape.py each sweep; read by build_site.py for Málaga Tours & More. Tours first (biggest Fever commission).",
-  "generated": "2026-12-21",
-  "count": 116,
+  "generated": "2026-12-22",
+  "count": 115,
   "items": [
     {
       "sku": "194665",
@@ -170,6 +170,20 @@
       "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=835269&u=https%3A%2F%2Ffeverup.com%2Fm%2F835269&intsrc=CATF_15532",
       "feat": 0,
       "d": "Alhambra: Skip-the-line Admission + Guided Tour in Málaga. Get your tickets on Fever now!"
+    },
+    {
+      "sku": "883396",
+      "n": "Alpujarra: Tour guiado desde Granada",
+      "c": "tours",
+      "cat": "Day Trip",
+      "v": "Málaga",
+      "area": "Málaga",
+      "p": "From €55",
+      "img": "c30708ec-fa29-4991-9b1a-3a6d10889679.jpg",
+      "url": "https://feverup.com/m/883396/en",
+      "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=883396&u=https%3A%2F%2Ffeverup.com%2Fm%2F883396&intsrc=CATF_15532",
+      "feat": 0,
+      "d": "Embárcate en un viaje inolvidable para explorar la encantadora comarca de la Alpujarra. Descubre el histórico puente nazarí de Tablate, en Lanjarón, y capta la profunda conexión Moriscos-Alpujarra. Disfruta de impresionantes vistas desde el castillo nazarí, captando la belleza del valle del Poqueira"
     },
     {
       "sku": "676381",
@@ -522,27 +536,13 @@
       "d": "🎬 An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness. 🕒 Release date: 2026-11-11 🎥 Director: Ti West ⭐ C"
     },
     {
-      "sku": "860077",
-      "n": "Edgar Allan Poe Speakeasy Malaga",
-      "c": "tours",
-      "cat": "Experience",
-      "v": "Málaga",
-      "area": "Málaga",
-      "p": "From €33",
-      "img": "55b4bbf4-195c-11f1-8bbb-e6d239827f8b.jpg",
-      "url": "https://feverup.com/m/860077/en",
-      "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=860077&u=https%3A%2F%2Ffeverup.com%2Fm%2F860077&intsrc=CATF_15532",
-      "feat": 0,
-      "d": "Enjoy the works of Edgar Allan Poe told by expert historians and paired with themed cocktails in Málaga. Get your tickets!"
-    },
-    {
       "sku": "720957",
       "n": "Edgar Allan Poe Speakeasy Málaga",
       "c": "tours",
       "cat": "Experience",
       "v": "Málaga",
       "area": "Málaga",
-      "p": "From €32",
+      "p": "From €33",
       "img": "55b4bbf4-195c-11f1-8bbb-e6d239827f8b.jpg",
       "url": "https://feverup.com/m/720957/en",
       "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=720957&u=https%3A%2F%2Ffeverup.com%2Fm%2F720957&intsrc=CATF_15532",
@@ -730,20 +730,6 @@
       "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=553173&u=https%3A%2F%2Ffeverup.com%2Fm%2F553173&intsrc=CATF_15532",
       "feat": 0,
       "d": "Explore the city with a superhero adventure! Kid Quest combines puzzles, urban exploration and outdoor fun for 4-8 year olds - get your tickets now!"
-    },
-    {
-      "sku": "653967",
-      "n": "La La Love You Tour - Malaga - Paris 15",
-      "c": "tours",
-      "cat": "Experience",
-      "v": "Málaga",
-      "area": "Málaga",
-      "p": "From €30",
-      "img": "0ff84774-599f-11f1-b141-ee2a4135a7f2.png",
-      "url": "https://feverup.com/m/653967/en",
-      "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=653967&u=https%3A%2F%2Ffeverup.com%2Fm%2F653967&intsrc=CATF_15532",
-      "feat": 0,
-      "d": "La La Love You presents “La La Tour” on February 26, 2027, at Sala Paris 15, Malaga. Get your tickets to experience a unique live punk pop concert!"
     },
     {
       "sku": "693799",
