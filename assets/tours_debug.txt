@@ -1,9 +1,9 @@
-=== tours_debug Tue Dec 22 01:20:53 PM UTC 2026 ===
-srchash=1cd797e42cf6a8788e15732a8405b59a
+=== tours_debug Tue Dec 22 04:36:03 PM UTC 2026 ===
+srchash=600e3ef37f0286ae96c552d5dc95c3e6
 --- rebuild procs ---
 none
 --- tours_rebuild.log (tail 80) ---
-HEAD is now at 1fa9c901de Tours rebuild 2026-12-22T12:41:28Z [vps]
+HEAD is now at 7e5f361ded Tours rebuild 2026-12-22T14:51:27Z [vps]
 [tours] HOME_ONLY=1 -> rebuild home pages + Top 10 only (no scrape, no copy/i18n, no per-offering pages)
 [tours] area override: 'Off-Road Guided Quad Tour in Costa del Sol from Mijas' 'Marbella' -> 'Mijas'
 [tours] hotel_scores.json overlaid 100 live Booking.com scores (/app/runtime/Website/hotel_scores.json, generated 2026-09-04T05:38:47)
@@ -20,5 +20,5 @@ HEAD is now at 1fa9c901de Tours rebuild 2026-12-22T12:41:28Z [vps]
 Built 8 languages · 192 landing pages · 1404 tour pages · 28 guide pages · 2128 URLs in sitemap → /app/runtime/tours_repo
 Experiences: 1404 (featured: 10) · landings: ronda, marbella, benalmadena, fuengirola, torremolinos, malaga-tours, day-trips-from-malaga, walking-tours-malaga, city-tours-malaga, malaga-museums, boat-trips-costa-del-sol, experiences-malaga, family-attractions-malaga, immersive-shows-malaga, food-drink-malaga, games-mystery-malaga, cinema-malaga, sports-adventure-malaga, wellness-spa-malaga, workshops-malaga, water-sports-malaga, transportation-malaga, nerja-tours, flamenco-shows-malaga
 To github.com:dvanreid-create/malagatoursandmore.git
-   1fa9c901de..3d8d025923  main -> main
+   7e5f361ded..736a8acb18  main -> main
 [tours] push complete -> Netlify deploys any new commit (~1-2 min)
