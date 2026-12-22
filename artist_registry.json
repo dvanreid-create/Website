@@ -4838,5 +4838,53 @@
 "https://www.enterticket.es/eventos/the-nu-metal-resurrection-by-roots-en-malaga-925558"
 ],
 "genre": "tribute"
+},
+"alma-lirica": {
+"name": "Alma Lírica",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-alma-lirica-malaga%2F"
+],
+"genre": "classical"
+},
+"dante-spinetta": {
+"name": "Dante Spinetta",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=819046&u=https%3A%2F%2Ffeverup.com%2Fm%2F819046&intsrc=CATF_15532"
+],
+"genre": "pop"
+},
+"la-gran-fiesta-de-los-80-y-90": {
+"name": "La Gran Fiesta de los 80 y 90",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-la-gran-fiesta-de-los-80-y-90-malaga-57393573934690%2F"
+],
+"genre": "pop"
+},
+"balkan-paradise-orchestra": {
+"name": "Balkan Paradise Orchestra",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=670578&u=https%3A%2F%2Ffeverup.com%2Fm%2F670578&intsrc=CATF_15532"
+],
+"genre": "folk-&-country"
+},
+"pentagrama-espanol-larios-pop": {
+"name": "Pentagrama Español Larios Pop",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-pentagrama-espanol-larios-pop-malaga-59017590173087%2F"
+],
+"genre": "classical"
+},
+"foyone-en-la-casa": {
+"name": "Foyone En La Casa",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=24761&awinaffid=2958081&ued=https%3A%2F%2Fwww.entradas.com%2Fevent%2Ffoyone-en-la-casa-sala-paris-15-22293834%2F"
+],
+"genre": "urban"
 }
 }
