@@ -3999,7 +3999,7 @@
 },
 "alegria-malaga-flamenco-show": {
 "name": "Alegria Malaga: Flamenco Show",
-"mles": 50.1,
+"mles": 47.5,
 "links": [
 "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=141812&u=https%3A%2F%2Ffeverup.com%2Fm%2F141812&intsrc=CATF_15532"
 ],
@@ -4886,5 +4886,21 @@
 "https://www.awin1.com/cread.php?awinmid=24761&awinaffid=2958081&ued=https%3A%2F%2Fwww.entradas.com%2Fevent%2Ffoyone-en-la-casa-sala-paris-15-22293834%2F"
 ],
 "genre": "urban"
+},
+"john-williams-hans-zimmer": {
+"name": "John Williams & Hans Zimmer",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-john-williams-hans-zimmer-todos-11831183KBN56%2F"
+],
+"genre": "classical"
+},
+"gilberto-santa-rosa": {
+"name": "Gilberto Santa Rosa",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-gilberto-santa-rosa-malaga-malaga-GILBERTOSRMLGGILBERTOSRMLGCARPENA%2F"
+],
+"genre": "pop"
 }
 }
