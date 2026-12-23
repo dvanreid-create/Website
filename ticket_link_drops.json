@@ -1,6 +1,6 @@
 {
  "_comment": "Events auto-removed by verify_ticket_links.py because their ticket link did not resolve to that event's buying page. Rebuilt every run; an event returns once its link verifies.",
- "generated": "2026-12-22",
+ "generated": "2026-12-23",
  "drops": {
   "Orquesta Filarmónica de Málaga — Concierto Extraordinario de Año Nuevo (dir. Guillermo García-Calvo)": "CANNOT_FIX — no verifiable buy page (candidate rejected (PAST_EVENT: URL carries an earlier year ['2025'] than the event year 2027)) [was GENERIC: trusted host "
  }
