@@ -1,9 +1,7 @@
-=== tours_debug Wed Dec 23 05:35:29 AM UTC 2026 ===
+=== tours_debug Wed Dec 23 08:40:52 AM UTC 2026 ===
 srchash=24736275045b0776df31ee532b87ee35
 --- rebuild procs ---
-2511673 /bin/bash -c cd /app/runtime && ML_ROOT=/app/runtime HOME=/root python /app/orchestrator/run.py tours_deploy -- bash /app/orchestrator/tours_deploy.sh >> /app/logs/cron_tours_deploy.log 2>&1
-2511680 python /app/orchestrator/run.py tours_deploy -- bash /app/orchestrator/tours_deploy.sh
-2511686 bash /app/orchestrator/tours_deploy.sh
+none
 --- tours_rebuild.log (tail 80) ---
 HEAD is now at ea64189e42 Tours rebuild 2026-12-23T00:18:37Z [vps]
 [tours] HOME_ONLY=1 -> rebuild home pages + Top 10 only (no scrape, no copy/i18n, no per-offering pages)
