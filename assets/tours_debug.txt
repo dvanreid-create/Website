@@ -1,5 +1,5 @@
-=== tours_debug Wed Dec 23 05:14:37 PM UTC 2026 ===
-srchash=24736275045b0776df31ee532b87ee35
+=== tours_debug Wed Dec 23 07:58:46 PM UTC 2026 ===
+srchash=a928879972ee87526a22da5bfca20c7a
 --- rebuild procs ---
 none
 --- tours_rebuild.log (tail 80) ---
@@ -17,8 +17,8 @@ HEAD is now at ea64189e42 Tours rebuild 2026-12-23T00:18:37Z [vps]
 [guides] resized butibamba-lomo-la-cala-de-mijas.jpg 4624x2084 -> 1120x720
 [bygo] gallery self-hosted images: 44 of 62
 [viator] wrote reviews for 791 products -> /_vdata/ (robots-blocked)
-Built 8 languages · 192 landing pages · 1404 tour pages · 28 guide pages · 2128 URLs in sitemap → /app/runtime/tours_repo
-Experiences: 1404 (featured: 10) · landings: ronda, marbella, benalmadena, fuengirola, torremolinos, malaga-tours, day-trips-from-malaga, walking-tours-malaga, city-tours-malaga, malaga-museums, boat-trips-costa-del-sol, experiences-malaga, family-attractions-malaga, immersive-shows-malaga, food-drink-malaga, games-mystery-malaga, cinema-malaga, sports-adventure-malaga, wellness-spa-malaga, workshops-malaga, water-sports-malaga, transportation-malaga, nerja-tours, flamenco-shows-malaga
-[tours] no changes to publish
+Built 8 languages · 200 landing pages · 1408 tour pages · 28 guide pages · 2160 URLs in sitemap → /app/runtime/tours_repo
+Experiences: 1408 (featured: 10) · landings: ronda, marbella, benalmadena, fuengirola, torremolinos, malaga-tours, day-trips-from-malaga, walking-tours-malaga, city-tours-malaga, malaga-museums, boat-trips-costa-del-sol, experiences-malaga, family-attractions-malaga, immersive-shows-malaga, food-drink-malaga, games-mystery-malaga, cinema-malaga, sports-adventure-malaga, wellness-spa-malaga, workshops-malaga, water-sports-malaga, transportation-malaga, musicals-theatre-malaga, nerja-tours, flamenco-shows-malaga
+To github.com:dvanreid-create/malagatoursandmore.git
+   ea64189e42..8d9f4c1a98  main -> main
 [tours] push complete -> Netlify deploys any new commit (~1-2 min)
-Everything up-to-date
