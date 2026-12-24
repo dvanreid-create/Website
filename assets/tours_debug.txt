@@ -1,4 +1,4 @@
-=== tours_debug Wed Dec 23 07:58:46 PM UTC 2026 ===
+=== tours_debug Wed Dec 23 09:04:06 PM UTC 2026 ===
 srchash=a928879972ee87526a22da5bfca20c7a
 --- rebuild procs ---
 none
