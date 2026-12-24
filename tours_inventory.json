@@ -1,7 +1,7 @@
 {
   "_comment": "Auto-written by tours_scrape.py each sweep; read by build_site.py for Málaga Tours & More. Tours first (biggest Fever commission).",
-  "generated": "2026-12-23",
-  "count": 117,
+  "generated": "2026-12-24",
+  "count": 116,
   "items": [
     {
       "sku": "194665",
@@ -141,7 +141,7 @@
       "url": "https://feverup.com/m/872171/en",
       "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=872171&u=https%3A%2F%2Ffeverup.com%2Fm%2F872171&intsrc=CATF_15532",
       "feat": 0,
-      "d": "Enjoy \"Himar Armas: Adulto en Prácticas\" at Belushi Club de Comedia, Zaragoza. A monologue full of humour and interaction about surviving adult life. Get your tickets now!"
+      "d": "Enjoy “Himar Armas: Adulto en Prácticas” Monologue at Belushi Club de Comedia in Zaragoza. A hilarious, interactive monologue about surviving adult life. Get your tickets now!"
     },
     {
       "sku": "141812",
@@ -156,20 +156,6 @@
       "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=141812&u=https%3A%2F%2Ffeverup.com%2Fm%2F141812&intsrc=CATF_15532",
       "feat": 0,
       "d": "Experience the passion of flamenco in the heart of Seville! Get your tickets now!"
-    },
-    {
-      "sku": "835269",
-      "n": "Alhambra: Skip-the-line admission + Guided tour",
-      "c": "tours",
-      "cat": "Walking Tour",
-      "v": "Málaga",
-      "area": "Málaga",
-      "p": "From €42",
-      "img": "11d8819b-2afb-4b1c-8617-7775946d8887.jpeg",
-      "url": "https://feverup.com/m/835269/en",
-      "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=835269&u=https%3A%2F%2Ffeverup.com%2Fm%2F835269&intsrc=CATF_15532",
-      "feat": 0,
-      "d": "Alhambra: Skip-the-line Admission + Guided Tour in Málaga. Get your tickets on Fever now!"
     },
     {
       "sku": "883396",
@@ -416,7 +402,7 @@
       "cat": "Experience",
       "v": "Málaga",
       "area": "Málaga",
-      "p": "From €60",
+      "p": "From €30",
       "img": "c96af413-e87a-4c42-88a4-8a392539bd5c.jpeg",
       "url": "https://feverup.com/m/859878/en",
       "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=859878&u=https%3A%2F%2Ffeverup.com%2Fm%2F859878&intsrc=CATF_15532",
@@ -542,7 +528,7 @@
       "cat": "Experience",
       "v": "Málaga",
       "area": "Málaga",
-      "p": "From €33",
+      "p": "From €34",
       "img": "55b4bbf4-195c-11f1-8bbb-e6d239827f8b.jpg",
       "url": "https://feverup.com/m/720957/en",
       "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=720957&u=https%3A%2F%2Ffeverup.com%2Fm%2F720957&intsrc=CATF_15532",
@@ -576,20 +562,6 @@
       "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=879408&u=https%3A%2F%2Ffeverup.com%2Fm%2F879408&intsrc=CATF_15532",
       "feat": 0,
       "d": "🎬 Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg"
-    },
-    {
-      "sku": "708013",
-      "n": "FORMULA 1 LENOVO GRAN PREMIO DE ESPAÑA 2027",
-      "c": "tours",
-      "cat": "Experience",
-      "v": "Málaga",
-      "area": "Málaga",
-      "p": "From €325",
-      "img": "e18c85c4-b2b0-11f1-84dd-8e6b9a8f3083.jpg",
-      "url": "https://feverup.com/m/708013/en",
-      "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=708013&u=https%3A%2F%2Ffeverup.com%2Fm%2F708013&intsrc=CATF_15532",
-      "feat": 0,
-      "d": "MADRING is preparing to host the FORMULA 1 LENOVO GRAN PREMIO DE ESPAÑA in September 2027. Get your tickets now for F1® in Madrid!"
     },
     {
       "sku": "632234",
@@ -800,6 +772,20 @@
       "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=323631&u=https%3A%2F%2Ffeverup.com%2Fm%2F323631&intsrc=CATF_15532",
       "feat": 0,
       "d": "Ready to test your wits and immerse yourself in the mystery of Nerja? Gather your team or go solo and experience an unforgettable adventure!"
+    },
+    {
+      "sku": "883022",
+      "n": "No eres tú, soy yo... pero tú también un poco in Málaga",
+      "c": "tours",
+      "cat": "Experience",
+      "v": "Málaga",
+      "area": "Málaga",
+      "p": "From €14",
+      "img": "bf5c9cf9-8de2-447b-963c-f9f8757021ab.jpg",
+      "url": "https://feverup.com/m/883022/en",
+      "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=883022&u=https%3A%2F%2Ffeverup.com%2Fm%2F883022&intsrc=CATF_15532",
+      "feat": 0,
+      "d": "A funny monologue to share with your friends. Get your tickets now!"
     },
     {
       "sku": "141843",
@@ -1298,7 +1284,7 @@
       "cat": "Food & Drink",
       "v": "Málaga",
       "area": "Málaga",
-      "p": "From €46",
+      "p": "From €23",
       "img": "f0e4252f-0833-49c1-b549-5cb38af401cc.png",
       "url": "https://feverup.com/m/859876/en",
       "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=859876&u=https%3A%2F%2Ffeverup.com%2Fm%2F859876&intsrc=CATF_15532",
@@ -1312,7 +1298,7 @@
       "cat": "Food & Drink",
       "v": "Málaga",
       "area": "Málaga",
-      "p": "From €23",
+      "p": "From €20",
       "img": "ed5a25c8-b73d-11f1-834d-e6e5e2d14467.jpeg",
       "url": "https://feverup.com/m/776543/en",
       "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=776543&u=https%3A%2F%2Ffeverup.com%2Fm%2F776543&intsrc=CATF_15532",
@@ -1326,7 +1312,7 @@
       "cat": "Food & Drink",
       "v": "Málaga",
       "area": "Málaga",
-      "p": "From €35",
+      "p": "From €18",
       "img": "50d86eb6-79fc-48e2-94eb-29e0918f7c53.jpeg",
       "url": "https://feverup.com/m/859837/en",
       "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=859837&u=https%3A%2F%2Ffeverup.com%2Fm%2F859837&intsrc=CATF_15532",
@@ -1340,7 +1326,7 @@
       "cat": "Food & Drink",
       "v": "Málaga",
       "area": "Málaga",
-      "p": "From €35",
+      "p": "From €18",
       "img": "ace4055b-ba24-4e56-9724-ed42c723ee0e.jpeg",
       "url": "https://feverup.com/m/859875/en",
       "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=859875&u=https%3A%2F%2Ffeverup.com%2Fm%2F859875&intsrc=CATF_15532",
@@ -1578,7 +1564,7 @@
       "cat": "Games",
       "v": "Málaga",
       "area": "Málaga",
-      "p": "From €20",
+      "p": "From €18",
       "img": "94e2e4c8-1271-11f1-9fde-5a92634d281f.jpg",
       "url": "https://feverup.com/m/813144/en",
       "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=813144&u=https%3A%2F%2Ffeverup.com%2Fm%2F813144&intsrc=CATF_15532",
