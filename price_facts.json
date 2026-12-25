@@ -826,6 +826,13 @@
    "date": "2026-12-18",
    "price": "Desde 12 EUR",
    "source": "teatrocervantes.com note read 2026-11-15 (desde 12 EUR); 17 Dec row 12,00 EUR; unientradas 26-27OFM06 shows 17+18 Dec 20:00"
+  },
+  {
+   "act": "Yerai Cortés",
+   "venue": "malagueta",
+   "date": "2027-06-26",
+   "price": "Desde 38,50 EUR",
+   "source": "elcorteingles.es/entradas/conciertos/entradas-yerai-cortes-malaga read in the Claude built-in browser 2026-12-25: Desde 38,50 EUR (Plaza de Toros de La Malagueta, 26/06/2027). Weekly link check 24 Dec flagged the card as price-less."
   }
  ]
 }

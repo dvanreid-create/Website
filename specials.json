@@ -194,6 +194,13 @@
    "expires": "2027-07-22"
   },
   {
+   "label": "Triana",
+   "program": "box office",
+   "aliases": [],
+   "host": "giglon.com/todos?idEvent=triana-en-concierto-estepona",
+   "expires": "2027-01-29"
+  },
+  {
    "label": "André Rieu",
    "program": "Ticketmaster",
    "aliases": [],
