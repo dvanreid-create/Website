@@ -1,23 +1,7 @@
 {
- "count": 8,
- "generated": "2026-12-24T05:19:00Z",
+ "count": 10,
+ "generated": "2026-12-25T05:18:58Z",
  "items": [
-  {
-   "sku": "entradas-gran-circo-del-agua",
-   "n": "Gran Circo del Agua",
-   "c": "family",
-   "cat": "Family",
-   "v": "Málaga",
-   "area": "Málaga",
-   "p": "From €11.10",
-   "img": "https://www.entradas.com/obj/media/ES-eventim/teaser/222x222/2026/grancircoagua_222x222_promoh30.jpg",
-   "src": "entradas",
-   "ticket": "https://www.awin1.com/cread.php?awinmid=24761&awinaffid=2958081&ued=https%3A%2F%2Fwww.entradas.com%2Fen%2Fartist%2Fgran-circo-del-agua%2F",
-   "url": "https://www.entradas.com/en/artist/gran-circo-del-agua/",
-   "rating": 0,
-   "nrev": 0,
-   "idx": 1
-  },
   {
    "sku": "entradas-leyendas-y-misteros",
    "n": "Leyendas y Misteros",
@@ -115,6 +99,22 @@
    "idx": 1
   },
   {
+   "sku": "entradas-museo-del-automovil-y-la-moda",
+   "n": "Descubre el Museo del Automóvil y laModa",
+   "c": "museums",
+   "cat": "Museum",
+   "v": "Museo del Automóvil y la Moda · Málaga",
+   "area": "Málaga",
+   "p": "From €20.11",
+   "img": "https://www.entradas.com/obj/media/ES-eventim/teaser/222x222/2024-222x222/MuseoAutomovilModa_222x222.jpg",
+   "src": "entradas",
+   "ticket": "https://www.awin1.com/cread.php?awinmid=24761&awinaffid=2958081&ued=https%3A%2F%2Fwww.entradas.com%2Fen%2Fartist%2Fmuseo-del-automovil-y-la-moda%2F",
+   "url": "https://www.entradas.com/en/artist/museo-del-automovil-y-la-moda/",
+   "rating": 0,
+   "nrev": 0,
+   "idx": 1
+  },
+  {
    "sku": "entradas-la-peste-en-malaga-visita-teatralizada",
    "n": "La Peste en Málaga: Visita teatralizada",
    "c": "museums",
@@ -126,6 +126,38 @@
    "src": "entradas",
    "ticket": "https://www.awin1.com/cread.php?awinmid=24761&awinaffid=2958081&ued=https%3A%2F%2Fwww.entradas.com%2Fen%2Fartist%2Fla-peste-en-malaga-visita-teatralizada%2F",
    "url": "https://www.entradas.com/en/artist/la-peste-en-malaga-visita-teatralizada/",
+   "rating": 0,
+   "nrev": 0,
+   "idx": 1
+  },
+  {
+   "sku": "entradas-hora-y-media-del-club-de-la-comedia",
+   "n": "La Hora y Media de El Club de la Comedia",
+   "c": "theatre",
+   "cat": "Musicals & Theatre",
+   "v": "Málaga",
+   "area": "Málaga",
+   "p": "From €25.00",
+   "img": "https://www.entradas.com/obj/media/ES-eventim/teaser/222x222/2026/ElClubComediaCambioRecinto_222x222.jpg",
+   "src": "entradas",
+   "ticket": "https://www.awin1.com/cread.php?awinmid=24761&awinaffid=2958081&ued=https%3A%2F%2Fwww.entradas.com%2Fen%2Fartist%2Fhora-y-media-del-club-de-la-comedia%2F",
+   "url": "https://www.entradas.com/en/artist/hora-y-media-del-club-de-la-comedia/",
+   "rating": 0,
+   "nrev": 0,
+   "idx": 1
+  },
+  {
+   "sku": "entradas-la-bella-y-la-bestia-el-musical",
+   "n": "The Beauty And The Beast",
+   "c": "theatre",
+   "cat": "Musicals & Theatre",
+   "v": "Málaga",
+   "area": "Málaga",
+   "p": "From €27.00",
+   "img": "https://www.entradas.com/obj/media/ES-eventim/teaser/222x222/2026/labellaylabestia_valladolid_222x222.png",
+   "src": "entradas",
+   "ticket": "https://www.awin1.com/cread.php?awinmid=24761&awinaffid=2958081&ued=https%3A%2F%2Fwww.entradas.com%2Fen%2Fartist%2Fla-bella-y-la-bestia-el-musical%2F",
+   "url": "https://www.entradas.com/en/artist/la-bella-y-la-bestia-el-musical/",
    "rating": 0,
    "nrev": 0,
    "idx": 1
