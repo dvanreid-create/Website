@@ -1623,12 +1623,12 @@
 },
 "W|en|Malú": {
 "q": "Q209409",
-"_t": 1793849540.168715
+"_t": 1798254678.8761086
 },
 "E|Q209409": {
 "qid": "Q209409",
 "label": "Malú",
-"desc": "Spanish singer",
+"desc": "Spanish singer and musician",
 "instance": [
 "human",
 "ser humano"
@@ -1637,11 +1637,17 @@
 "cantante",
 "singer",
 "musician",
-"músico"
+"músico",
+"compositor",
+"composer",
+"actor",
+"actor",
+"presentador de televisión",
+"television presenter"
 ],
 "genre": [],
 "image": "Malú en 2016 3.jpg",
-"_t": 1793849540.6272929
+"_t": 1798254679.6638198
 },
 "_seen|malú": [
 "Q209409"
@@ -1657,7 +1663,7 @@
 "occupation": [],
 "genre": [],
 "image": "",
-"_t": 1793849541.1405258
+"_t": 1798254680.221829
 },
 "E|Q5990827": {
 "qid": "Q5990827",
@@ -1673,11 +1679,11 @@
 "pop music"
 ],
 "image": "",
-"_t": 1793849541.6918397
+"_t": 1798254680.782351
 },
 "S|malú": {
 "n": 1,
-"_t": 1793849541.6933591
+"_t": 1798254680.7826273
 },
 "W|es|Porno alternativo": {
 "q": "Q433245",
@@ -1818,5 +1824,13 @@
 "genre": [],
 "image": "",
 "_t": 1797833399.6686535
-}
+},
+"L|Q33999": [
+"actor",
+"actor"
+],
+"L|Q947873": [
+"presentador de televisión",
+"television presenter"
+]
 }
