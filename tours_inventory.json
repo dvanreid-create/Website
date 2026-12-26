@@ -1,7 +1,7 @@
 {
   "_comment": "Auto-written by tours_scrape.py each sweep; read by build_site.py for Málaga Tours & More. Tours first (biggest Fever commission).",
-  "generated": "2026-12-25",
-  "count": 115,
+  "generated": "2026-12-26",
+  "count": 114,
   "items": [
     {
       "sku": "194665",
@@ -528,7 +528,7 @@
       "cat": "Experience",
       "v": "Málaga",
       "area": "Málaga",
-      "p": "From €34",
+      "p": "From €38",
       "img": "55b4bbf4-195c-11f1-8bbb-e6d239827f8b.jpg",
       "url": "https://feverup.com/m/720957/en",
       "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=720957&u=https%3A%2F%2Ffeverup.com%2Fm%2F720957&intsrc=CATF_15532",
@@ -564,18 +564,18 @@
       "d": "🎬 Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg"
     },
     {
-      "sku": "708013",
-      "n": "FORMULA 1 LENOVO GRAN PREMIO DE ESPAÑA 2027",
+      "sku": "632234",
+      "n": "Funzo in Málaga",
       "c": "tours",
       "cat": "Experience",
       "v": "Málaga",
       "area": "Málaga",
-      "p": "From €325",
-      "img": "e18c85c4-b2b0-11f1-84dd-8e6b9a8f3083.jpg",
-      "url": "https://feverup.com/m/708013/en",
-      "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=708013&u=https%3A%2F%2Ffeverup.com%2Fm%2F708013&intsrc=CATF_15532",
+      "p": "From €26",
+      "img": "c7ffa166-3eef-11f1-8e0f-ea9ced2918a7.jpg",
+      "url": "https://feverup.com/m/632234/en",
+      "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=632234&u=https%3A%2F%2Ffeverup.com%2Fm%2F632234&intsrc=CATF_15532",
       "feat": 0,
-      "d": "MADRING is preparing to host the FORMULA 1 LENOVO GRAN PREMIO DE ESPAÑA in September 2027. Get your tickets now for F1® in Madrid!"
+      "d": "Funzo presents his new album TDAH on January 09, 2027, at Sala Paris 15, Málaga. Get your tickets now!"
     },
     {
       "sku": "590844",
@@ -718,6 +718,20 @@
       "d": "Explore the city with a superhero adventure! Kid Quest combines puzzles, urban exploration and outdoor fun for 4-8 year olds - get your tickets now!"
     },
     {
+      "sku": "653967",
+      "n": "La La Love You Tour - Malaga - Paris 15",
+      "c": "tours",
+      "cat": "Experience",
+      "v": "Málaga",
+      "area": "Málaga",
+      "p": "From €30",
+      "img": "0ff84774-599f-11f1-b141-ee2a4135a7f2.png",
+      "url": "https://feverup.com/m/653967/en",
+      "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=653967&u=https%3A%2F%2Ffeverup.com%2Fm%2F653967&intsrc=CATF_15532",
+      "feat": 0,
+      "d": "La La Love You presents “La La Tour” on February 26, 2027, at Sala Paris 15, Malaga. Get your tickets to experience a unique live punk pop concert!"
+    },
+    {
       "sku": "693799",
       "n": "La Malagueta Bullring: Admission + Audio Guide",
       "c": "tours",
@@ -828,20 +842,6 @@
       "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=826869&u=https%3A%2F%2Ffeverup.com%2Fm%2F826869&intsrc=CATF_15532",
       "feat": 0,
       "d": "Picasso"
-    },
-    {
-      "sku": "693794",
-      "n": "Ronda and Setenil: Day Trip from Málaga",
-      "c": "tours",
-      "cat": "Day Trip",
-      "v": "Málaga",
-      "area": "Málaga",
-      "p": "From €45",
-      "img": "0ff83854-8430-11f1-af76-720cfdd8a8d0.jpeg",
-      "url": "https://feverup.com/m/693794/en",
-      "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=693794&u=https%3A%2F%2Ffeverup.com%2Fm%2F693794&intsrc=CATF_15532",
-      "feat": 0,
-      "d": "Ronda and Setenil: Day Trip from Málaga in Málaga. Get your tickets on Fever now!"
     },
     {
       "sku": "141786",
@@ -976,7 +976,7 @@
       "cat": "Family",
       "v": "Málaga",
       "area": "Málaga",
-      "p": "From €18",
+      "p": "From €20",
       "img": "e4d0cb1e-677c-11ee-95ff-d6a9f1426772",
       "url": "https://feverup.com/m/141791/en",
       "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=141791&u=https%3A%2F%2Ffeverup.com%2Fm%2F141791&intsrc=CATF_15532",
@@ -1276,20 +1276,6 @@
       "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=859876&u=https%3A%2F%2Ffeverup.com%2Fm%2F859876&intsrc=CATF_15532",
       "feat": 0,
       "d": "Guided neon painting workshop with music, UV light and unlimited wine for 2 hours. Beginners welcome. Get your tickets now!"
-    },
-    {
-      "sku": "776543",
-      "n": "Paint Your Ceramic Piece with Unlimited Wine at Bspark Malaga",
-      "c": "food",
-      "cat": "Food & Drink",
-      "v": "Málaga",
-      "area": "Málaga",
-      "p": "From €20",
-      "img": "ed5a25c8-b73d-11f1-834d-e6e5e2d14467.jpeg",
-      "url": "https://feverup.com/m/776543/en",
-      "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=776543&u=https%3A%2F%2Ffeverup.com%2Fm%2F776543&intsrc=CATF_15532",
-      "feat": 0,
-      "d": "Paint your own piece of pottery whilst enjoying unlimited wine or a complimentary drink during a relaxed creative session at Bspark Málaga! Get your tickets now!"
     },
     {
       "sku": "859837",
