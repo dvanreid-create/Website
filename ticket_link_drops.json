@@ -1,5 +1,7 @@
 {
  "_comment": "Events auto-removed by verify_ticket_links.py because their ticket link did not resolve to that event's buying page. Rebuilt every run; an event returns once its link verifies.",
- "generated": "2026-12-25",
- "drops": {}
+ "generated": "2026-12-26",
+ "drops": {
+  "Authentic Flamenco at El Gallo Ronco": "CANNOT_FIX — no verifiable buy page (verified but pin write failed) [was WRONG_EVENT: page 'Fever - Discover the best events in your city' has none of ['authent"
+ }
 }

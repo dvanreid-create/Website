@@ -1,7 +1,7 @@
 {
   "_comment": "Auto-written by tours_scrape.py each sweep; read by build_site.py for Málaga Tours & More. Tours first (biggest Fever commission).",
   "generated": "2026-12-26",
-  "count": 114,
+  "count": 116,
   "items": [
     {
       "sku": "194665",
@@ -564,6 +564,20 @@
       "d": "🎬 Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg"
     },
     {
+      "sku": "708013",
+      "n": "FORMULA 1 LENOVO GRAN PREMIO DE ESPAÑA 2027",
+      "c": "tours",
+      "cat": "Experience",
+      "v": "Málaga",
+      "area": "Málaga",
+      "p": "From €325",
+      "img": "e18c85c4-b2b0-11f1-84dd-8e6b9a8f3083.jpg",
+      "url": "https://feverup.com/m/708013/en",
+      "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=708013&u=https%3A%2F%2Ffeverup.com%2Fm%2F708013&intsrc=CATF_15532",
+      "feat": 0,
+      "d": "MADRING is preparing to host the FORMULA 1 LENOVO GRAN PREMIO DE ESPAÑA in September 2027. Get your tickets now for F1® in Madrid!"
+    },
+    {
       "sku": "632234",
       "n": "Funzo in Málaga",
       "c": "tours",
@@ -816,20 +830,6 @@
       "d": "Guided tour of the Museo Picasso Málaga and Casa Museo Picasso. Discover Picasso"
     },
     {
-      "sku": "578707",
-      "n": "Picasso Museum Malaga: Guided Tour",
-      "c": "tours",
-      "cat": "Walking Tour",
-      "v": "Málaga",
-      "area": "Málaga",
-      "p": "From €25",
-      "img": "91cd03c2-0bf5-11f1-abdb-e672bb262a6d.jpg",
-      "url": "https://feverup.com/m/578707/en",
-      "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=578707&u=https%3A%2F%2Ffeverup.com%2Fm%2F578707&intsrc=CATF_15532",
-      "feat": 0,
-      "d": "Museo Picasso Málaga: Tour guiado in Málaga. Get your tickets on Fever now!"
-    },
-    {
       "sku": "826869",
       "n": "Picasso's Birthplace Museum: Skip-the-line admission + Guided tour",
       "c": "tours",
@@ -842,6 +842,20 @@
       "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=826869&u=https%3A%2F%2Ffeverup.com%2Fm%2F826869&intsrc=CATF_15532",
       "feat": 0,
       "d": "Picasso"
+    },
+    {
+      "sku": "693794",
+      "n": "Ronda and Setenil: Day Trip from Málaga",
+      "c": "tours",
+      "cat": "Day Trip",
+      "v": "Málaga",
+      "area": "Málaga",
+      "p": "From €45",
+      "img": "0ff83854-8430-11f1-af76-720cfdd8a8d0.jpeg",
+      "url": "https://feverup.com/m/693794/en",
+      "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=693794&u=https%3A%2F%2Ffeverup.com%2Fm%2F693794&intsrc=CATF_15532",
+      "feat": 0,
+      "d": "Ronda and Setenil: Day Trip from Málaga in Málaga. Get your tickets on Fever now!"
     },
     {
       "sku": "141786",
@@ -1276,6 +1290,20 @@
       "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=859876&u=https%3A%2F%2Ffeverup.com%2Fm%2F859876&intsrc=CATF_15532",
       "feat": 0,
       "d": "Guided neon painting workshop with music, UV light and unlimited wine for 2 hours. Beginners welcome. Get your tickets now!"
+    },
+    {
+      "sku": "776543",
+      "n": "Paint Your Ceramic Piece with Unlimited Wine at Bspark Malaga",
+      "c": "food",
+      "cat": "Food & Drink",
+      "v": "Málaga",
+      "area": "Málaga",
+      "p": "From €20",
+      "img": "ed5a25c8-b73d-11f1-834d-e6e5e2d14467.jpeg",
+      "url": "https://feverup.com/m/776543/en",
+      "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=776543&u=https%3A%2F%2Ffeverup.com%2Fm%2F776543&intsrc=CATF_15532",
+      "feat": 0,
+      "d": "Paint your own piece of pottery whilst enjoying unlimited wine or a complimentary drink during a relaxed creative session at Bspark Málaga! Get your tickets now!"
     },
     {
       "sku": "859837",

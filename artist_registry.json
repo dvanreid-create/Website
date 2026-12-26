@@ -717,7 +717,11 @@
 },
 "la-juan-roman": {
 "name": "La Juan Román",
-"mles": 59.3
+"mles": 59.3,
+"links": [
+"https://entradas.conciertos.club/es/events/la-juan-roman-cumbia-en-malaga-malaga"
+],
+"genre": "mixed"
 },
 "robot-rock-alive": {
 "name": "ROBOT ROCK ALIVE",
@@ -1725,7 +1729,7 @@
 "links": [
 "https://conciertos.club/malaga/conciertos/127861-kinky-bwoy"
 ],
-"genre": "pop"
+"genre": "urban"
 },
 "heat-remember-fantasy": {
 "name": "Heat: Remember Fantasy",
@@ -1911,8 +1915,7 @@
 "name": "DJ Symphonic",
 "mles": 52.3,
 "links": [
-"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-dj-symphonic-80s-90s-edition-malaga-54973549733113%2F",
-"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Ffestivales%2Fentradas-dj-symphonic-royal-film-concert-orchestra-malaga-55052550523113%2F"
+"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-dj-symphonic-new-edition-malaga%2F"
 ],
 "genre": "classical"
 },
@@ -2878,7 +2881,7 @@
 "name": "Concierto de Navidad en el Soho",
 "mles": 0.0,
 "links": [
-"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&clickref=madrid&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-concierto-de-navidad-en-el-soho-malaga-60316603163087%2F"
+"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-concierto-de-navidad-en-el-soho-malaga-60316603163087%2F"
 ],
 "genre": "classical"
 },
@@ -4910,5 +4913,351 @@
 "https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-luar-na-lubre-malaga-62894628943087%2F"
 ],
 "genre": "folk"
+},
+"tricustico": {
+"name": "Tricústico",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/malaga"
+],
+"genre": "rock"
+},
+"grupo-piruleta": {
+"name": "Grupo Piruleta",
+"mles": 0.0,
+"links": [
+"https://lacocheracabaret.com/evento/grupo-piruleta/"
+],
+"genre": "mixed"
+},
+"el-alboroque-de-wosky": {
+"name": "El Alboroque de Wosky",
+"mles": 0.0,
+"links": [
+"https://lacocheracabaret.com/evento/el-alboroque-de-wosky/"
+],
+"genre": "flamenco"
+},
+"flamenco-en-el-soho": {
+"name": "Flamenco en el Soho",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&ued=https%3A%2F%2Fcheckoutentradas2.elcorteingles.es%2Feci_teatrodelsoho%2Fselect%2F3076792%3FviewCode%3DVista_Principal",
+"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fchannels%2Fteatro-soho%2Fperformance%2Fperformance-62058620583087-soho_onebox-channel",
+"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-te-atrevo-agueda-saavedra-juan-tomas-de-la-molia-malaga-62055620553087%2F"
+],
+"genre": "flamenco"
+},
+"rufus-t-firefly": {
+"name": "Rufus T. Firefly",
+"mles": 0.0,
+"links": [
+"https://ohsalvaje.janto.es/evento/rufus-t-firefly-malaga/Rufusmalaga"
+],
+"genre": "rock"
+},
+"tesay-ro": {
+"name": "Tesay Ro",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/malaga"
+],
+"genre": "rock"
+},
+"sr-chinarro": {
+"name": "Sr. Chinarro",
+"mles": 0.0,
+"links": [
+"https://lacocheracabaret.com/evento/sr-chinarro/"
+],
+"genre": "rock"
+},
+"el-ultimo-tributo": {
+"name": "El Último Tributo",
+"mles": 0.0,
+"links": [
+"https://www.mutick.com/v/sala-la-trinchera"
+],
+"genre": "tribute"
+},
+"gran-concierto-de-ano-nuevo": {
+"name": "Gran Concierto de Año Nuevo",
+"mles": 0.0,
+"links": [
+"https://jpn.koobin.es/es/gran-concierto-de-ano-nuevo-malaga-10012027"
+],
+"genre": "classical"
+},
+"concierto-de-ano-nuevo": {
+"name": "Concierto de Año Nuevo",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/malaga"
+],
+"genre": "classical"
+},
+"ignite": {
+"name": "Ignite",
+"mles": 0.0,
+"links": [
+"https://www.mutick.com/v/sala-la-trinchera"
+],
+"genre": "rock"
+},
+"xv-la-filarmonica-frente-al-mar-no2": {
+"name": "XV La Filarmónica Frente al Mar Nº2",
+"mles": 0.0,
+"links": [
+"https://mientrada.janto.es/espectaculo/evento/15OFMFRENTEALMAR/sesion=0000000001457334"
+],
+"genre": "classical"
+},
+"danzad-malditas": {
+"name": "Danzad Malditas",
+"mles": 0.0,
+"links": [
+"https://culturalh.cliqueo.es/"
+],
+"genre": "jazz"
+},
+"estados-de-animo": {
+"name": "Estados de Ánimo",
+"mles": 0.0,
+"links": [
+"https://entradas.conciertos.club/events/tributo-a-el-canto-del-loco-en-malaga-malaga"
+],
+"genre": "tribute"
+},
+"assault": {
+"name": "Assault",
+"mles": 0.0,
+"links": [
+"https://paris15.es/event/assault/"
+],
+"genre": "rock"
+},
+"fiera": {
+"name": "FIERA",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/malaga"
+],
+"genre": "rock"
+},
+"andre-rieu": {
+"name": "André Rieu",
+"mles": 0.0,
+"links": [
+"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Fandre-rieu-entradas%2F811553694"
+],
+"genre": "classical"
+},
+"grande-royale": {
+"name": "Grande Royale",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/malaga/locales/sala-core"
+],
+"genre": "rock"
+},
+"cora-yako": {
+"name": "Cora Yako",
+"mles": 0.0,
+"links": [
+"https://lacocheracabaret.com/evento/cora-yako/"
+],
+"genre": "rock"
+},
+"ambkor": {
+"name": "Ambkor",
+"mles": 0.0,
+"links": [
+"https://www.mutick.com/v/sala-la-trinchera"
+],
+"genre": "urban"
+},
+"memocracia": {
+"name": "Memocracia",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/malaga/locales/sala-core"
+],
+"genre": "rock"
+},
+"malaga-guitar-experience": {
+"name": "Málaga Guitar Experience",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/malaga"
+],
+"genre": "classical"
+},
+"harry-sinfonico": {
+"name": "Harry Sinfónico",
+"mles": 0.0,
+"links": [
+"https://entradas.ticketlop.es/events/harry-potter-sinfonico-la-magia-continua-malaga-fycma-palacio-de-ferias-y-congresos-de-malaga"
+],
+"genre": "classical"
+},
+"miguel-zaguan": {
+"name": "Miguel Zaguán",
+"mles": 0.0,
+"links": [
+"https://paris15.es/event/manuel-zagan/"
+],
+"genre": "flamenco"
+},
+"tributo-a-mecano-la-oreja-de-van-gogh-y-el-ultimo-de-la-fila": {
+"name": "Tributo a Mecano, La Oreja de Van Gogh y El Último de la Fila",
+"mles": 0.0,
+"links": [
+"https://www.mutick.com/v/sala-la-trinchera"
+],
+"genre": "tribute"
+},
+"piano-y-candelas": {
+"name": "Piano y Candelas",
+"mles": 0.0,
+"links": [
+"https://lacocheracabaret.com/evento/piano-y-candelas/"
+],
+"genre": "classical"
+},
+"orion-pro-dj-pepo": {
+"name": "Orion Pro: DJ Pepo",
+"mles": 0.0,
+"links": [
+"https://paris15.es/event/orion-pro-oscar-mulero/"
+],
+"genre": "electronic"
+},
+"raizlatina-mescalina": {
+"name": "#RaízLatina Mescalina",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=24761&awinaffid=2958081&ued=https%3A%2F%2Fwww.entradas.com%2Fevent%2Fmescalina-raizlatina-sala-la-trinchera-21952065%2F"
+],
+"genre": "urban"
+},
+"tonia-rodriguez": {
+"name": "Tonia Rodríguez",
+"mles": 0.0,
+"links": [
+"https://lacocheracabaret.com/evento/tonia-rodriguez/"
+],
+"genre": "flamenco"
+},
+"oesis": {
+"name": "Oesis",
+"mles": 0.0,
+"links": [
+"https://www.mutick.com/v/sala-la-trinchera"
+],
+"genre": "tribute"
+},
+"the-solfamigos": {
+"name": "The Solfamigos",
+"mles": 0.0,
+"links": [
+"https://lacocheracabaret.com/evento/the-solfamigos/"
+],
+"genre": "mixed"
+},
+"ferran-exceso": {
+"name": "Ferrán Exceso",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/malaga"
+],
+"genre": "rock"
+},
+"freeplay-recital": {
+"name": "Freeplay Recital",
+"mles": 0.0,
+"links": [
+"https://lacocheracabaret.com/evento/freeplay-recital/"
+],
+"genre": "mixed"
+},
+"pim-pau": {
+"name": "Pim Pau",
+"mles": 0.0,
+"links": [
+"https://lacocheracabaret.com/evento/pim-pau-2/"
+],
+"genre": "mixed"
+},
+"una-noche-con-alma": {
+"name": "Una Noche con Alma",
+"mles": 0.0,
+"links": [
+"https://www.teatroechegaray.com/es/genero/musica/"
+],
+"genre": "jazz"
+},
+"las-grandes-orquestas-del-cine": {
+"name": "Las Grandes Orquestas del Cine",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/malaga"
+],
+"genre": "classical"
+},
+"nino-de-elche": {
+"name": "Niño de Elche",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/malaga"
+],
+"genre": "flamenco"
+},
+"the-nu-metal-resurrection": {
+"name": "The Nu-Metal Resurrection",
+"mles": 0.0,
+"links": [
+"https://paris15.es/event/the-nu-metal-resurrection/"
+],
+"genre": "rock"
+},
+"la-frontera": {
+"name": "La Frontera",
+"mles": 0.0,
+"links": [
+"https://www.paris15.es/eventos/"
+],
+"genre": "rock"
+},
+"john-philip-sousa-y-la-musica-del-cine-mudo": {
+"name": "John Philip Sousa y la Música del Cine Mudo",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/malaga"
+],
+"genre": "classical"
+},
+"morcheeba": {
+"name": "Morcheeba",
+"mles": 0.0,
+"links": [
+"https://www.mutick.com/v/sala-la-trinchera"
+],
+"genre": "rock"
+},
+"gata-brand-bass": {
+"name": "Gata Brand Bass",
+"mles": 0.0,
+"links": [
+"https://lacocheracabaret.com/evento/gata-brand-bass/"
+],
+"genre": "electronic"
+},
+"bliss": {
+"name": "Bliss",
+"mles": 0.0,
+"links": [
+"https://lacocheracabaret.com/evento/bliss-tributo-a-muse/"
+],
+"genre": "tribute"
 }
 }
