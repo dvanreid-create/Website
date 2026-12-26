@@ -719,9 +719,9 @@
 "name": "La Juan Román",
 "mles": 59.3,
 "links": [
-"https://entradas.conciertos.club/es/events/la-juan-roman-cumbia-en-malaga-malaga"
+"https://conciertos.club/malaga/locales/sala-marte"
 ],
-"genre": "mixed"
+"genre": "rock"
 },
 "robot-rock-alive": {
 "name": "ROBOT ROCK ALIVE",
@@ -797,7 +797,11 @@
 },
 "espectaculo-flamenco": {
 "name": "Espectáculo Flamenco",
-"mles": 0.0
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&clickref=madrid&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-espectaculo-flamenco-las-tablas-madrid%2F"
+],
+"genre": "flamenco"
 },
 "mocedades": {
 "name": "Mocedades",
@@ -1497,7 +1501,7 @@
 "name": "Cupido",
 "mles": 58.7,
 "links": [
-"https://conciertos.club/malaga/conciertos/125580-cupido"
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=645848&u=https%3A%2F%2Ffeverup.com%2Fm%2F645848%2Fen&subId1=madrid&intsrc=CATF_15532"
 ],
 "genre": "pop"
 },
@@ -1915,7 +1919,7 @@
 "name": "DJ Symphonic",
 "mles": 52.3,
 "links": [
-"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-dj-symphonic-new-edition-malaga%2F"
+"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=728913&clickref=royalfilmc27mal&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-dj-symphonic-new-edition-malaga%2F"
 ],
 "genre": "classical"
 },
@@ -2235,9 +2239,9 @@
 "name": "Space Surimi",
 "mles": 61.6,
 "links": [
-"https://www.taquilla.com/entradas/space-surimi"
+"https://lacocheraentradas.com/shows/details/2755"
 ],
-"genre": "pop"
+"genre": "rock"
 },
 "dualiszt": {
 "name": "DuaLiszt",
@@ -3712,7 +3716,7 @@
 },
 "navidad-en-el-soho": {
 "name": "Navidad en el Soho",
-"mles": 58.0,
+"mles": 61.1,
 "links": [
 "https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-concierto-de-navidad-en-el-soho-malaga-60316603163087%2F"
 ],
@@ -4002,7 +4006,7 @@
 },
 "alegria-malaga-flamenco-show": {
 "name": "Alegria Malaga: Flamenco Show",
-"mles": 51.2,
+"mles": 48.5,
 "links": [
 "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=141812&u=https%3A%2F%2Ffeverup.com%2Fm%2F141812&intsrc=CATF_15532"
 ],
@@ -4204,9 +4208,10 @@
 "name": "Cervatana",
 "mles": 0.0,
 "links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=677140&u=https%3A%2F%2Ffeverup.com%2Fm%2F677140%2Fen&subId1=madrid&intsrc=CATF_15532",
 "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=677139&u=https%3A%2F%2Ffeverup.com%2Fm%2F677139&subId1=madrid&intsrc=CATF_15532"
 ],
-"genre": "electronic"
+"genre": "rock"
 },
 "la-la-love-you": {
 "name": "La La Love You",
@@ -4968,7 +4973,7 @@
 "name": "Sr. Chinarro",
 "mles": 0.0,
 "links": [
-"https://lacocheracabaret.com/evento/sr-chinarro/"
+"https://lacocheraentradas.com/shows/details/2479"
 ],
 "genre": "rock"
 },
@@ -4976,7 +4981,7 @@
 "name": "El Último Tributo",
 "mles": 0.0,
 "links": [
-"https://www.mutick.com/v/sala-la-trinchera"
+"https://mutick.com/v/sala-la-trinchera"
 ],
 "genre": "tribute"
 },
@@ -4992,7 +4997,7 @@
 "name": "Concierto de Año Nuevo",
 "mles": 0.0,
 "links": [
-"https://conciertos.club/malaga"
+"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&clickref=madrid&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-concierto-de-ano-nuevo-madrid-SNA462SNA462SP01%2F"
 ],
 "genre": "classical"
 },
@@ -5000,7 +5005,7 @@
 "name": "Ignite",
 "mles": 0.0,
 "links": [
-"https://www.mutick.com/v/sala-la-trinchera"
+"https://mutick.com/v/sala-la-trinchera"
 ],
 "genre": "rock"
 },
@@ -5024,7 +5029,7 @@
 "name": "Estados de Ánimo",
 "mles": 0.0,
 "links": [
-"https://entradas.conciertos.club/events/tributo-a-el-canto-del-loco-en-malaga-malaga"
+"https://entradium.com/events/tributo-a-el-canto-del-loco-en-malaga-malaga"
 ],
 "genre": "tribute"
 },
@@ -5040,7 +5045,7 @@
 "name": "FIERA",
 "mles": 0.0,
 "links": [
-"https://conciertos.club/malaga"
+"https://entradas.conciertos.club/es/events/suena-presenta-fiera-sprgrs"
 ],
 "genre": "rock"
 },
@@ -5048,7 +5053,7 @@
 "name": "André Rieu",
 "mles": 0.0,
 "links": [
-"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Fandre-rieu-entradas%2F811553694"
+"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fticketmaster-es.tm7508.net%2Fc%2F3875474%2F427744%2F7508%3Fu%3Dhttps%253A%252F%252Fwww.ticketmaster.es%252Fevent%252Fandre-rieu-entradas%252F811553694"
 ],
 "genre": "classical"
 },
@@ -5064,7 +5069,7 @@
 "name": "Cora Yako",
 "mles": 0.0,
 "links": [
-"https://lacocheracabaret.com/evento/cora-yako/"
+"https://lacocheraentradas.com/shows/details/2600"
 ],
 "genre": "rock"
 },
@@ -5072,7 +5077,7 @@
 "name": "Ambkor",
 "mles": 0.0,
 "links": [
-"https://www.mutick.com/v/sala-la-trinchera"
+"https://mutick.com/v/sala-la-trinchera"
 ],
 "genre": "urban"
 },
@@ -5104,7 +5109,7 @@
 "name": "Miguel Zaguán",
 "mles": 0.0,
 "links": [
-"https://paris15.es/event/manuel-zagan/"
+"https://ticketandroll.com/evento/homenaje-a-triana-miguel-zaguan-paris-15-malaga"
 ],
 "genre": "flamenco"
 },
@@ -5112,7 +5117,7 @@
 "name": "Tributo a Mecano, La Oreja de Van Gogh y El Último de la Fila",
 "mles": 0.0,
 "links": [
-"https://www.mutick.com/v/sala-la-trinchera"
+"https://mutick.com/v/sala-la-trinchera"
 ],
 "genre": "tribute"
 },
@@ -5120,9 +5125,9 @@
 "name": "Piano y Candelas",
 "mles": 0.0,
 "links": [
-"https://lacocheracabaret.com/evento/piano-y-candelas/"
+"https://lacocheraentradas.com/shows/details/2536"
 ],
-"genre": "classical"
+"genre": "tribute"
 },
 "orion-pro-dj-pepo": {
 "name": "Orion Pro: DJ Pepo",
@@ -5144,15 +5149,15 @@
 "name": "Tonia Rodríguez",
 "mles": 0.0,
 "links": [
-"https://lacocheracabaret.com/evento/tonia-rodriguez/"
+"https://lacocheraentradas.com/shows/details/2780"
 ],
-"genre": "flamenco"
+"genre": "rock"
 },
 "oesis": {
 "name": "Oesis",
 "mles": 0.0,
 "links": [
-"https://www.mutick.com/v/sala-la-trinchera"
+"https://mutick.com/v/sala-la-trinchera"
 ],
 "genre": "tribute"
 },
@@ -5160,9 +5165,9 @@
 "name": "The Solfamigos",
 "mles": 0.0,
 "links": [
-"https://lacocheracabaret.com/evento/the-solfamigos/"
+"https://lacocheraentradas.com/shows/details/2731"
 ],
-"genre": "mixed"
+"genre": "rock"
 },
 "ferran-exceso": {
 "name": "Ferrán Exceso",
@@ -5176,9 +5181,9 @@
 "name": "Freeplay Recital",
 "mles": 0.0,
 "links": [
-"https://lacocheracabaret.com/evento/freeplay-recital/"
+"https://lacocheraentradas.com/shows/details/2770"
 ],
-"genre": "mixed"
+"genre": "rock"
 },
 "pim-pau": {
 "name": "Pim Pau",
@@ -5248,16 +5253,640 @@
 "name": "Gata Brand Bass",
 "mles": 0.0,
 "links": [
-"https://lacocheracabaret.com/evento/gata-brand-bass/"
+"https://lacocheraentradas.com/shows/details/2768"
 ],
-"genre": "electronic"
+"genre": "rock"
 },
 "bliss": {
 "name": "Bliss",
 "mles": 0.0,
 "links": [
-"https://lacocheracabaret.com/evento/bliss-tributo-a-muse/"
+"https://lacocheraentradas.com/shows/details/2446"
 ],
 "genre": "tribute"
+},
+"bandas-sonoras-de-peliculas-navidenas": {
+"name": "Bandas Sonoras de Películas Navideñas",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=746180&u=https%3A%2F%2Ffeverup.com%2Fm%2F746180&intsrc=CATF_15532"
+],
+"genre": "classical"
+},
+"rancapino-chico": {
+"name": "Rancapino Chico",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=728913&clickref=rancapinoc27mal&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-rancapino-recital-flamenco-malaga-62095620953087%2F"
+],
+"genre": "flamenco"
+},
+"abba-y-mas": {
+"name": "ABBA y Más",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=677232&u=https%3A%2F%2Ffeverup.com%2Fm%2F677232&intsrc=CATF_15532"
+],
+"genre": "classical"
+},
+"el-farru": {
+"name": "El Farru",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=728913&clickref=elfarru27mal&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-farru-fiesta-flamenca-malaga-62058620583087%2F"
+],
+"genre": "flamenco"
+},
+"los-gandules": {
+"name": "Los Gandules",
+"mles": 0.0,
+"links": [
+"https://lacocheraentradas.com/shows/details/2774"
+],
+"genre": "rock"
+},
+"el-rollo-de-siempre": {
+"name": "El Rollo de Siempre",
+"mles": 0.0,
+"links": [
+"https://mutick.com/v/sala-la-trinchera"
+],
+"genre": "tribute"
+},
+"the-buzz-lovers": {
+"name": "The Buzz Lovers",
+"mles": 0.0,
+"links": [
+"https://lacocheraentradas.com/shows/details/2772"
+],
+"genre": "rock"
+},
+"concierto-en-familia": {
+"name": "Concierto en Familia",
+"mles": 0.0,
+"links": [
+"https://mientrada.janto.es/espectaculo/evento/OFMFAMILIA2027"
+],
+"genre": "classical"
+},
+"doble-esfera": {
+"name": "Doble Esfera",
+"mles": 0.0,
+"links": [
+"https://lacocheraentradas.com/shows/details/2776"
+],
+"genre": "rock"
+},
+"michael-jackson": {
+"name": "Michael Jackson",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=753379&u=https%3A%2F%2Ffeverup.com%2Fm%2F753379&intsrc=CATF_15532"
+],
+"genre": "classical"
+},
+"agueda-saavedra-y-juan-tomas-de-la-molia": {
+"name": "Águeda Saavedra y Juan Tomás de la Molía",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=728913&clickref=aguedasaav27mal&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-te-atrevo-agueda-saavedra-juan-tomas-de-la-molia-malaga-62055620553087%2F"
+],
+"genre": "flamenco"
+},
+"disney-love-songs": {
+"name": "Disney Love Songs",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=866274&u=https%3A%2F%2Ffeverup.com%2Fm%2F866274&intsrc=CATF_15532"
+],
+"genre": "classical"
+},
+"mescalina": {
+"name": "Mescalina",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=24761&awinaffid=728913&clickref=mescalina27mal&ued=https%3A%2F%2Fwww.entradas.com%2Fevent%2Fmescalina-raizlatina-sala-la-trinchera-21952065%2F"
+],
+"genre": "rock"
+},
+"cardamomo-flamenco-show": {
+"name": "Cardamomo Flamenco Show",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=176135&u=https%3A%2F%2Ffeverup.com%2Fm%2F176135%2Fen&subId1=madrid&intsrc=CATF_15532"
+],
+"genre": "flamenco"
+},
+"tablao-opera-flamenca": {
+"name": "Tablao Ópera Flamenca",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&clickref=madrid&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fteatro%2Fentradas-tablao-opera-flamenca-madrid-43632436323516%2F"
+],
+"genre": "flamenco"
+},
+"tablao-flamenco-de-leones": {
+"name": "Tablao Flamenco de Leones",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&clickref=madrid&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fexperiencias%2Fentradas-tablao-flamenco-de-leones-madrid-2026-madrid%2F"
+],
+"genre": "flamenco"
+},
+"taburete-el-perro-que-fuma-tour": {
+"name": "Taburete: El Perro Que Fuma Tour",
+"mles": 0.0,
+"links": [
+"https://www.movistararena.es/en/programacion/evento/taburete-el-perro-que-fuma-tour-2026"
+],
+"genre": "rock"
+},
+"aguazero": {
+"name": "Aguazero",
+"mles": 0.0,
+"links": [
+"https://dice.fm/event/x9vp3e-aguazero-27th-dec-siroco-madrid-tickets"
+],
+"genre": "rock"
+},
+"amaral-dolce-vita-tour": {
+"name": "Amaral: Dolce Vita Tour",
+"mles": 0.0,
+"links": [
+"https://www.taquilla.com/entradas/amaral"
+],
+"genre": "pop"
+},
+"la-oreja-de-van-gogh": {
+"name": "La Oreja de Van Gogh",
+"mles": 0.0,
+"links": [
+"https://www.movistararena.es/en/programacion/evento/la-oreja-de-van-gogh-tantas-cosas-que-contar-tour-2026"
+],
+"genre": "pop"
+},
+"alhambra-moments-with-pedro-pastor": {
+"name": "Alhambra Moments with Pedro Pastor",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=592247&u=https%3A%2F%2Ffeverup.com%2Fm%2F592247%2Fen&subId1=madrid&intsrc=CATF_15532"
+],
+"genre": "rock"
+},
+"new-year-s-eve-2026-at-halley-club": {
+"name": "New Year's Eve 2026 at Halley Club",
+"mles": 0.0,
+"links": [
+"https://dice.fm/event/ryamrq-new-years-eve-2026-halley-club-31st-dec-specka-madrid-tickets"
+],
+"genre": "electronic"
+},
+"new-year-s-concert": {
+"name": "New Year's Concert",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=143705&u=https%3A%2F%2Ffeverup.com%2Fm%2F143705%2Fen&subId1=madrid&intsrc=CATF_15532"
+],
+"genre": "classical"
+},
+"concierto-de-ano-nuevo-de-viena": {
+"name": "Concierto de Año Nuevo de Viena",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&clickref=madrid&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-concierto-de-ano-nuevo-de-viena-matinee-madrid%2F"
+],
+"genre": "classical"
+},
+"bsmt-live-presents-richie-hawtin": {
+"name": "BSMT Live presents Richie Hawtin",
+"mles": 0.0,
+"links": [
+"https://technobeatscloud.com/agenda/evento/bsmt-live-richie-hawtin-the-bassement-club-2027-01-02"
+],
+"genre": "electronic"
+},
+"perri-xmas-donde-antes-bailaban": {
+"name": "PERRI XMAS: Donde antes bailaban",
+"mles": 0.0,
+"links": [
+"https://dice.fm/event/dlgv7e-perri-xmas-donde-antes-bailaban-salmonetes-enfadados-santiago-de-aranda-3rd-jan-el-sol-madrid-tickets"
+],
+"genre": "rock"
+},
+"canajazz": {
+"name": "Canajazz",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&clickref=madrid&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-canajazz-madrid%2F"
+],
+"genre": "jazz"
+},
+"fade-out": {
+"name": "Fade Out",
+"mles": 0.0,
+"links": [
+"https://oazis.app/en/event/fade-out-sala-clamores"
+],
+"genre": "jazz"
+},
+"carinito": {
+"name": "Cariñito",
+"mles": 0.0,
+"links": [
+"https://dice.fm/event/2ol8em-cariito-5th-jan-siroco-madrid-tickets"
+],
+"genre": "mixed"
+},
+"hans-zimmer-the-best-epic-film-music": {
+"name": "Hans Zimmer & The Best Epic Film Music",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&clickref=madrid&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-hans-zimmer-the-best-epic-film-music-madrid%2F"
+],
+"genre": "classical"
+},
+"carolina-durante-fin-de-la-aventura": {
+"name": "Carolina Durante: Fin de la Aventura",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=516189&u=https%3A%2F%2Ffeverup.com%2Fm%2F516189%2Fen&subId1=madrid&intsrc=CATF_15532"
+],
+"genre": "rock"
+},
+"captains": {
+"name": "Captains",
+"mles": 0.0,
+"links": [
+"https://dice.fm/event/7d5vg7-captains-en-mazo-8th-jan-wurlitzer-ballroom-madrid-tickets"
+],
+"genre": "rock"
+},
+"discoscuro": {
+"name": "Discoscuro",
+"mles": 0.0,
+"links": [
+"https://dice.fm/event/lq89nx-discoscuro-8th-jan-siroco-madrid-tickets"
+],
+"genre": "electronic"
+},
+"warcry-xxv-aniversario": {
+"name": "Warcry: XXV Aniversario",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&clickref=madrid&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-warcry-xxv-anivrsario-madrid%2F"
+],
+"genre": "rock"
+},
+"dmana-banda-tributo-a-mana": {
+"name": "DMANÁ: Banda Tributo a Maná",
+"mles": 0.0,
+"links": [
+"https://www.movistararena.es/en/programacion/evento/dmana-banda-tributo-a-mana/9-1-2027/21:00"
+],
+"genre": "tribute"
+},
+"tanxugueiras": {
+"name": "Tanxugueiras",
+"mles": 0.0,
+"links": [
+"https://www.bandsintown.com/e/108313307-tanxugueiras-at-sala-riviera"
+],
+"genre": "mixed"
+},
+"ongoing-presents-luxi-villar-all-night-long": {
+"name": "ONGOING presents Luxi Villar All Night Long",
+"mles": 0.0,
+"links": [
+"https://dice.fm/event/nyv9k3-ongoing-pres-luxi-villar-all-night-long-guests-9th-jan-the-bassement-club-madrid-tickets"
+],
+"genre": "electronic"
+},
+"aura": {
+"name": "Aura",
+"mles": 0.0,
+"links": [
+"https://dice.fm/event/m2x3pk-aura-9th-jan-siroco-madrid-tickets"
+],
+"genre": "electronic"
+},
+"the-jazz-room-journey-to-the-heart-of-new-orleans": {
+"name": "The Jazz Room: Journey to the Heart of New Orleans",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=250209&u=https%3A%2F%2Ffeverup.com%2Fm%2F250209%2Fen&subId1=madrid&intsrc=CATF_15532"
+],
+"genre": "jazz"
+},
+"mon-laferte-femme-fatale-tour": {
+"name": "Mon Laferte: Femme Fatale Tour",
+"mles": 0.0,
+"links": [
+"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fartist%2Fmon-laferte-entradas%2F962806&subId1=madrid"
+],
+"genre": "pop"
+},
+"the-new-raemon": {
+"name": "The New Raemon",
+"mles": 0.0,
+"links": [
+"https://dice.fm/event/q2d7kp-the-new-raemon-en-mazo-16th-jan-sala-clamores-madrid-tickets"
+],
+"genre": "rock"
+},
+"fatima-hajji-all-night-long-2027": {
+"name": "Fatima Hajji All Night Long 2027",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=704923&u=https%3A%2F%2Ffeverup.com%2Fm%2F704923%2Fen&subId1=madrid&intsrc=CATF_15532"
+],
+"genre": "electronic"
+},
+"ochoymedio-club-night": {
+"name": "Ochoymedio Club night",
+"mles": 0.0,
+"links": [
+"https://dice.fm/event/qnxw5p-ochoymedio-club-16th-jan-el-sol-madrid-tickets"
+],
+"genre": "electronic"
+},
+"the-jazz-room-tribute-to-marvin-gaye": {
+"name": "The Jazz Room: Tribute to Marvin Gaye",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=419333&u=https%3A%2F%2Ffeverup.com%2Fm%2F419333%2Fen&subId1=madrid&intsrc=CATF_15532"
+],
+"genre": "jazz"
+},
+"portal": {
+"name": "Portal",
+"mles": 0.0,
+"links": [
+"https://dice.fm/event/eo3vm6-portal-17th-jan-siroco-madrid-tickets"
+],
+"genre": "electronic"
+},
+"muse-the-wow-signal-europa-tour": {
+"name": "Muse: The Wow! Signal Europa Tour",
+"mles": 0.0,
+"links": [
+"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fartist%2Fmuse-tickets%2F26326&subId1=madrid"
+],
+"genre": "rock"
+},
+"just-for-fun": {
+"name": "Just For Fun",
+"mles": 0.0,
+"links": [
+"https://dice.fm/event/lqagvx-just-for-fun-en-madrid-son-estrella-galicia-caf-berln-360-20th-jan-caf-berln-madrid-tickets"
+],
+"genre": "jazz"
+},
+"kyle-alessandro": {
+"name": "Kyle Alessandro",
+"mles": 0.0,
+"links": [
+"https://www.laganzua.net/conciertos/kyle-alessandro-madrid-1017375"
+],
+"genre": "pop"
+},
+"bullet-for-my-valentine-social-apocalypse-tour-2027": {
+"name": "Bullet For My Valentine: Social Apocalypse Tour 2027",
+"mles": 0.0,
+"links": [
+"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fartist%2Fbullet-for-my-valentine-entradas%2F28188&subId1=madrid"
+],
+"genre": "rock"
+},
+"marcelo-criminal": {
+"name": "Marcelo Criminal",
+"mles": 0.0,
+"links": [
+"https://dice.fm/event/q2pvdy-marcelo-criminal-en-mazo-22nd-jan-wurlitzer-ballroom-madrid-tickets"
+],
+"genre": "rock"
+},
+"barry-b-the-barry-b-show": {
+"name": "Barry B: The Barry B Show",
+"mles": 0.0,
+"links": [
+"https://inverfest.com/conciertos/barry-b-2027-01-23/"
+],
+"genre": "urban"
+},
+"los-enemigos": {
+"name": "Los Enemigos",
+"mles": 0.0,
+"links": [
+"https://www.bandsintown.com/e/108245594"
+],
+"genre": "rock"
+},
+"150-x-ar-gang-at-fabrik": {
+"name": "150 x AR GANG at FABRIK",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=664037&u=https%3A%2F%2Ffeverup.com%2Fm%2F664037%2Fen&subId1=madrid&intsrc=CATF_15532"
+],
+"genre": "electronic"
+},
+"tini-futttura-world-tour": {
+"name": "TINI: Futttura World Tour",
+"mles": 0.0,
+"links": [
+"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fartist%2Ftini-entradas%2F1149343&subId1=madrid"
+],
+"genre": "pop"
+},
+"jersey": {
+"name": "Jersey",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=695475&u=https%3A%2F%2Ffeverup.com%2Fm%2F695475%2Fen&subId1=madrid&intsrc=CATF_15532"
+],
+"genre": "rock"
+},
+"elio-toffana-gravitas-album": {
+"name": "Elio Toffana: \"Gravitas\" album",
+"mles": 0.0,
+"links": [
+"https://dice.fm/event/nvd953-elio-toffana-en-madrid-28th-jan-sala-but-madrid-tickets"
+],
+"genre": "rock"
+},
+"acto-reflejo": {
+"name": "Acto Reflejo",
+"mles": 0.0,
+"links": [
+"https://dice.fm/event/pgykxw-acto-reflejo-clover-28th-jan-el-stano-madrid-tickets"
+],
+"genre": "rock"
+},
+"editors": {
+"name": "Editors",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=601756&u=https%3A%2F%2Ffeverup.com%2Fm%2F601756%2Fen&subId1=madrid&intsrc=CATF_15532"
+],
+"genre": "rock"
+},
+"panda-bear-sonic-boom": {
+"name": "Panda Bear & Sonic Boom",
+"mles": 0.0,
+"links": [
+"https://www.bandsintown.com/es/e/109056032-panda-bear-at-copernico-the-club"
+],
+"genre": "rock"
+},
+"declive": {
+"name": "Declive",
+"mles": 0.0,
+"links": [
+"https://dice.fm/event/5w3qvw-declive-jl-chavalada-sound-30th-jan-wurlitzer-ballroom-madrid-tickets"
+],
+"genre": "electronic"
+},
+"remember-paradise-presents-el-legado": {
+"name": "Remember Paradise presents El Legado",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=745901&u=https%3A%2F%2Ffeverup.com%2Fm%2F745901%2Fen&subId1=madrid&intsrc=CATF_15532"
+],
+"genre": "electronic"
+},
+"xoel-lopez-oniria-popular": {
+"name": "Xoel López: Oniria Popular",
+"mles": 0.0,
+"links": [
+"https://inverfest.com/conciertos/xoel-lopez-2027-02-05/"
+],
+"genre": "rock"
+},
+"slift": {
+"name": "SLIFT",
+"mles": 0.0,
+"links": [
+"https://www.bandsintown.com/e/108265905-slift-at-copernico"
+],
+"genre": "rock"
+},
+"techno-flamenco-xxl-at-fabrik": {
+"name": "Techno Flamenco XXL at FABRIK",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=745903&u=https%3A%2F%2Ffeverup.com%2Fm%2F745903%2Fen&subId1=madrid&intsrc=CATF_15532"
+],
+"genre": "electronic"
+},
+"carmina-burana": {
+"name": "Carmina Burana",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&clickref=madrid&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-carmina-burana-madrid-2027-02-09%2F"
+],
+"genre": "classical"
+},
+"the-king-michael-jackson-live-tribute": {
+"name": "The King: Michael Jackson Live Tribute",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&clickref=madrid&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-the-king-madrid-579085790839%2F"
+],
+"genre": "tribute"
+},
+"homenaje-a-morricone-y-ludovico-einaudi": {
+"name": "Homenaje a Morricone y Ludovico Einaudi",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&clickref=madrid&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-homenaje-a-morricone-y-ludovico-einaudi-madrid%2F"
+],
+"genre": "classical"
+},
+"elyella": {
+"name": "ELYELLA",
+"mles": 0.0,
+"links": [
+"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fartist%2Felyella-entradas%2F999404&subId1=madrid"
+],
+"genre": "electronic"
+},
+"code-182-at-fabrik": {
+"name": "CODE 182 at FABRIK",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=866667&u=https%3A%2F%2Ffeverup.com%2Fm%2F866667%2Fen&subId1=madrid&intsrc=CATF_15532"
+],
+"genre": "electronic"
+},
+"obk-vertigo-tour-35-aniversario": {
+"name": "OBK: Vértigo Tour 35 Aniversario",
+"mles": 0.0,
+"links": [
+"https://www.enterticket.es/eventos/concierto-obk-madrid-movistar-arena-jueves-18-de-febrero-2027-218896"
+],
+"genre": "pop"
+},
+"malmo-040": {
+"name": "Malmö 040",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=573237&u=https%3A%2F%2Ffeverup.com%2Fm%2F573237%2Fen&subId1=madrid&intsrc=CATF_15532"
+],
+"genre": "urban"
+},
+"las-petunias": {
+"name": "Las Petunias",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid/conciertos/128935-las-petunias-petunias"
+],
+"genre": "rock"
+},
+"inmortal-bach": {
+"name": "Inmortal Bach",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&clickref=madrid&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-inmortal-bach-madrid%2F"
+],
+"genre": "classical"
+},
+"alcala-norte-segundo-album": {
+"name": "Alcalá Norte: segundo álbum",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=531094&u=https%3A%2F%2Ffeverup.com%2Fm%2F531094%2Fen&subId1=madrid&intsrc=CATF_15532"
+],
+"genre": "rock"
+},
+"dj-michael-andreas-piano-electronics-cinema": {
+"name": "DJ Michael Andreas: Piano, Electronics, Cinema",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&clickref=madrid&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-michael-andreas-history-s-greatest-hits-tour-madrid-21921219211033%2F"
+],
+"genre": "electronic"
+},
+"extasis": {
+"name": "Éxtasis",
+"mles": 0.0,
+"links": [
+"https://www.extasisband.com/event/la-riviera-extasis/"
+],
+"genre": "tribute"
+},
+"sergio-dalma-ritorno-a-via-dalma-tour": {
+"name": "Sergio Dalma: Ritorno a Via Dalma Tour",
+"mles": 0.0,
+"links": [
+"https://tickets.oneboxtds.com/girasergiodalma/events"
+],
+"genre": "pop"
+},
+"kaze": {
+"name": "Kaze",
+"mles": 0.0,
+"links": [
+"https://www.movistararena.es/en/programacion/evento/kaze/23-2-2027/20:00"
+],
+"genre": "urban"
 }
 }

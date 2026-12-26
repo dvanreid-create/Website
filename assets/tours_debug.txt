@@ -1,9 +1,9 @@
-=== tours_debug Sat Dec 26 08:43:23 AM UTC 2026 ===
-srchash=c284223458ae46811559fe98d53ae7a1
+=== tours_debug Sat Dec 26 12:20:31 PM UTC 2026 ===
+srchash=1ffaf0e38233eb08cce971f61da6b6ee
 --- rebuild procs ---
 none
 --- tours_rebuild.log (tail 80) ---
-HEAD is now at 68830fda24 Tours rebuild 2026-12-26T03:22:18Z [vps]
+HEAD is now at 1c4b7eb950 Tours rebuild 2026-12-26T06:38:03Z [vps]
 [tours] HOME_ONLY=1 -> rebuild home pages + Top 10 only (no scrape, no copy/i18n, no per-offering pages)
 [tours] area override: 'Off-Road Guided Quad Tour in Costa del Sol from Mijas' 'Marbella' -> 'Mijas'
 [tours] hotel_scores.json overlaid 100 live Booking.com scores (/app/runtime/Website/hotel_scores.json, generated 2026-09-04T05:38:47)
@@ -18,8 +18,8 @@ HEAD is now at 68830fda24 Tours rebuild 2026-12-26T03:22:18Z [vps]
 [guides] resized butibamba-lomo-la-cala-de-mijas.jpg 4624x2084 -> 1120x720
 [bygo] gallery self-hosted images: 44 of 62
 [viator] wrote reviews for 794 products -> /_vdata/ (robots-blocked)
-Built 8 languages · 200 landing pages · 1410 tour pages · 28 guide pages · 2136 URLs in sitemap → /app/runtime/tours_repo
-Experiences: 1410 (featured: 10) · landings: ronda, marbella, benalmadena, fuengirola, torremolinos, malaga-tours, day-trips-from-malaga, walking-tours-malaga, city-tours-malaga, malaga-museums, boat-trips-costa-del-sol, experiences-malaga, family-attractions-malaga, immersive-shows-malaga, food-drink-malaga, games-mystery-malaga, cinema-malaga, sports-adventure-malaga, wellness-spa-malaga, workshops-malaga, water-sports-malaga, transportation-malaga, musicals-theatre-malaga, nerja-tours, flamenco-shows-malaga
+Built 8 languages · 200 landing pages · 1409 tour pages · 28 guide pages · 2144 URLs in sitemap → /app/runtime/tours_repo
+Experiences: 1409 (featured: 10) · landings: ronda, marbella, benalmadena, fuengirola, torremolinos, malaga-tours, day-trips-from-malaga, walking-tours-malaga, city-tours-malaga, malaga-museums, boat-trips-costa-del-sol, experiences-malaga, family-attractions-malaga, immersive-shows-malaga, food-drink-malaga, games-mystery-malaga, cinema-malaga, sports-adventure-malaga, wellness-spa-malaga, workshops-malaga, water-sports-malaga, transportation-malaga, musicals-theatre-malaga, nerja-tours, flamenco-shows-malaga
 To github.com:dvanreid-create/malagatoursandmore.git
-   68830fda24..4756a7e78f  main -> main
+   1c4b7eb950..ba02109c4f  main -> main
 [tours] push complete -> Netlify deploys any new commit (~1-2 min)

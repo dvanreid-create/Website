@@ -320,7 +320,7 @@
 },
 "W|en|Antonio Orozco": {
 "q": "Q2857384",
-"_t": 1792587062.898113
+"_t": 1798285310.2775085
 },
 "L|Q43845": [
 "empresario",
@@ -357,7 +357,7 @@
 "pop music"
 ],
 "image": "Malaga Film Festival 2025 - Antonio Orozco 02 (cropped) (cropped).jpg",
-"_t": 1792587063.781097
+"_t": 1798285310.5727806
 },
 "W|en|Antonio Sánchez (drummer)": {
 "q": "Q605011",
@@ -412,11 +412,11 @@
 "flamenco"
 ],
 "image": "Antonio Sánchez & Migration, LantarenVenster Rotterdam 11 januari 2019 - Antonio Sánchez (51437432070).jpg",
-"_t": 1792587068.3072057
+"_t": 1798285324.7808404
 },
 "W|en|Arcadi Volodos": {
 "q": "Q631344",
-"_t": 1792587968.4474602
+"_t": 1798285331.3216953
 },
 "L|Q486748": [
 "pianist",
@@ -436,18 +436,20 @@
 ],
 "occupation": [
 "pianist",
-"pianista"
+"pianista",
+"music arranger",
+"arreglista musical"
 ],
 "genre": [
 "classical music",
 "música clásica"
 ],
 "image": "Arcadi Arcadievich Volodos Fotoman.jpg",
-"_t": 1792587969.424891
+"_t": 1798285331.8015027
 },
 "W|en|Arde Bogotá": {
 "q": "Q117440368",
-"_t": 1792587970.6643887
+"_t": 1798285336.586538
 },
 "L|Q183504": [
 "indie rock",
@@ -469,7 +471,7 @@
 "rock alternativo"
 ],
 "image": "Arde Bogotá Toro1.jpg",
-"_t": 1792587971.269073
+"_t": 1798285336.9391842
 },
 "W|en|OBK": {
 "q": "Q1516585",
@@ -676,7 +678,7 @@
 },
 "W|es|Ausiàs Parejo": {
 "q": "Q140738698",
-"_t": 1792595240.7593632
+"_t": 1798286688.24843
 },
 "L|Q24067349": [
 "classical guitarist",
@@ -699,7 +701,7 @@
 "música clásica"
 ],
 "image": "",
-"_t": 1792595241.2447662
+"_t": 1798286688.4852955
 },
 "W|en|Binomio de Oro de América": {
 "q": "Q4914497",
@@ -1832,5 +1834,550 @@
 "L|Q947873": [
 "presentador de televisión",
 "television presenter"
-]
+],
+"W|en|ABBA": {
+"q": "Q18233",
+"_t": 1798279523.1994646
+},
+"L|Q1135557": [
+"cuarteto (música)",
+"quartet"
+],
+"L|Q29881657": [
+"vocal-musical ensemble",
+"conjunto vocal-musical"
+],
+"L|Q43229": [
+"organización",
+"organization"
+],
+"L|Q484641": [
+"pop rock",
+"pop rock"
+],
+"L|Q517415": [
+"europop",
+"europop"
+],
+"L|Q1374731": [
+"eurodisco",
+"eurodisco"
+],
+"L|Q76092": [
+"glam rock",
+"glam rock"
+],
+"L|Q846784": [
+"música de suecia",
+"music of sweden"
+],
+"L|Q109833526": [
+"scandinavian pop"
+],
+"L|Q58339": [
+"música disco",
+"disco"
+],
+"E|Q18233": {
+"qid": "Q18233",
+"label": "ABBA",
+"desc": "Swedish pop quartet",
+"instance": [
+"grupo musical",
+"musical group",
+"cuarteto (música)",
+"quartet",
+"vocal-musical ensemble",
+"conjunto vocal-musical",
+"organización",
+"organization"
+],
+"occupation": [],
+"genre": [
+"pop",
+"pop music",
+"pop rock",
+"pop rock",
+"europop",
+"europop",
+"eurodisco",
+"eurodisco",
+"música de baile",
+"dance music",
+"glam rock",
+"glam rock",
+"música de suecia",
+"music of sweden",
+"scandinavian pop",
+"música disco",
+"disco"
+],
+"image": "ABBA - TopPop 1974 5.png",
+"_t": 1798279524.5362072
+},
+"_seen|abba": [
+"Q18233"
+],
+"E|Q286672": {
+"qid": "Q286672",
+"label": "ABBA",
+"desc": "1975 self-titled studio album by ABBA",
+"instance": [
+"álbum",
+"album"
+],
+"occupation": [],
+"genre": [
+"pop",
+"pop music",
+"pop rock",
+"pop rock",
+"glam rock",
+"glam rock"
+],
+"image": "",
+"_t": 1798279525.2342844
+},
+"E|Q13626005": {
+"qid": "Q13626005",
+"label": "Abba",
+"desc": "family name",
+"instance": [
+"apellido",
+"family name"
+],
+"occupation": [],
+"genre": [],
+"image": "",
+"_t": 1798279525.4786935
+},
+"L|Q3409032": [
+"unisex given name",
+"nombre ambiguo"
+],
+"E|Q65089281": {
+"qid": "Q65089281",
+"label": "Abba",
+"desc": "unisex given name",
+"instance": [
+"unisex given name",
+"nombre ambiguo"
+],
+"occupation": [],
+"genre": [],
+"image": "",
+"_t": 1798279525.9253554
+},
+"E|Q116236434": {
+"qid": "Q116236434",
+"label": "Abba",
+"desc": "genus of orb-weaver spiders (Araneidae)",
+"instance": [
+"taxon",
+"taxón"
+],
+"occupation": [],
+"genre": [],
+"image": "Abba transversa 470480545.jpg",
+"_t": 1798279526.1677592
+},
+"L|Q12308941": [
+"nombre masculino",
+"male given name"
+],
+"E|Q4663625": {
+"qid": "Q4663625",
+"label": "Abba",
+"desc": "male given name",
+"instance": [
+"nombre masculino",
+"male given name"
+],
+"occupation": [],
+"genre": [],
+"image": "",
+"_t": 1798279526.6107583
+},
+"L|Q17343829": [
+"unincorporated community",
+"comunidad no incorporada en los estados unidos"
+],
+"E|Q12886991": {
+"qid": "Q12886991",
+"label": "Abba",
+"desc": "human settlement in United States of America",
+"instance": [
+"unincorporated community",
+"comunidad no incorporada en los estados unidos"
+],
+"occupation": [],
+"genre": [],
+"image": "",
+"_t": 1798279527.4480655
+},
+"E|Q429924": {
+"qid": "Q429924",
+"label": "Abba",
+"desc": "count of Frisia",
+"instance": [
+"human",
+"ser humano"
+],
+"occupation": [],
+"genre": [],
+"image": "",
+"_t": 1798279527.6808782
+},
+"S|abba": {
+"n": 1,
+"_t": 1798279527.6811535
+},
+"W|es|Ambkor": {
+"q": "Q20013076",
+"_t": 1798279564.707215
+},
+"L|Q6010": [
+"rapping",
+"rapear"
+],
+"E|Q20013076": {
+"qid": "Q20013076",
+"label": "Ambkor",
+"desc": "rapero español",
+"instance": [
+"human",
+"ser humano"
+],
+"occupation": [
+"rapper",
+"rapero"
+],
+"genre": [
+"rapping",
+"rapear",
+"hiphop",
+"hip-hop"
+],
+"image": "",
+"_t": 1798279565.2184622
+},
+"_seen|ambkor": [
+"Q20013076"
+],
+"S|ambkor": {
+"n": 1,
+"_t": 1798279565.7482631
+},
+"W|en|André Rieu": {
+"q": "Q159832",
+"_t": 1798285286.6563282
+},
+"L|Q158852": [
+"director de orquesta",
+"conductor"
+],
+"L|Q1259917": [
+"violinist",
+"violinista"
+],
+"L|Q1643514": [
+"music arranger",
+"arreglista musical"
+],
+"L|Q806349": [
+"bandleader",
+"líder de banda"
+],
+"L|Q8701407": [
+"waltz",
+"vals"
+],
+"E|Q159832": {
+"qid": "Q159832",
+"label": "André Rieu",
+"desc": "Dutch violinist and conductor",
+"instance": [
+"human",
+"ser humano"
+],
+"occupation": [
+"director de orquesta",
+"conductor",
+"violinist",
+"violinista",
+"productor discográfico",
+"record producer",
+"music arranger",
+"arreglista musical",
+"actor",
+"actor",
+"bandleader",
+"líder de banda"
+],
+"genre": [
+"classical music",
+"música clásica",
+"waltz",
+"vals"
+],
+"image": "Andre Rieu 2009.jpg",
+"_t": 1798285287.8536046
+},
+"W|en|Antonio Rey": {
+"q": "Q24963360",
+"_t": 1798285314.4540584
+},
+"E|Q24963360": {
+"qid": "Q24963360",
+"label": "Antonio Rey",
+"desc": "Spanish flamenco guitarist, composer",
+"instance": [
+"human",
+"ser humano"
+],
+"occupation": [
+"compositor",
+"composer",
+"guitarist",
+"guitarrista"
+],
+"genre": [
+"flamenco",
+"flamenco"
+],
+"image": "Antonio Rey Navas - flamenco guitarist.jpg",
+"_t": 1798285314.8559103
+},
+"W|es|Antonio Sánchez (baterista)": {
+"q": "Q605011",
+"_t": 1798285324.2865047
+},
+"W|es|Antoñito Molina": {
+"q": "Q130359180",
+"_t": 1798285329.565385
+},
+"E|Q130359180": {
+"qid": "Q130359180",
+"label": "Antoñito Molina",
+"desc": "singer from Spain",
+"instance": [
+"human",
+"ser humano"
+],
+"occupation": [
+"cantautor",
+"singer-songwriter"
+],
+"genre": [],
+"image": "",
+"_t": 1798285329.7999346
+},
+"W|en|Arcángel": {
+"q": "Q638331",
+"_t": 1798285332.4084365
+},
+"L|Q822146": [
+"letrista",
+"lyricist"
+],
+"L|Q54329757": [
+"trap latino",
+"latin trap"
+],
+"L|Q202930": [
+"reguetón",
+"reggaeton"
+],
+"L|Q85775929": [
+"latin r&b",
+"rhythm and blues latino"
+],
+"E|Q638331": {
+"qid": "Q638331",
+"label": "Arcángel",
+"desc": "American rapper and singer",
+"instance": [
+"human",
+"ser humano"
+],
+"occupation": [
+"rapper",
+"rapero",
+"cantante",
+"singer",
+"compositor de canciones",
+"songwriter",
+"compositor",
+"composer",
+"letrista",
+"lyricist"
+],
+"genre": [
+"trap latino",
+"latin trap",
+"reguetón",
+"reggaeton",
+"latin r&b",
+"rhythm and blues latino"
+],
+"image": "Arcángel 2023 Interview - Tony Dandrades.png",
+"_t": 1798285333.3404086
+},
+"_seen|arcángel": [
+"Q638331"
+],
+"E|Q98593007": {
+"qid": "Q98593007",
+"label": "Arcángel",
+"desc": "family name",
+"instance": [
+"apellido",
+"family name"
+],
+"occupation": [],
+"genre": [],
+"image": "",
+"_t": 1798285334.2852838
+},
+"S|arcángel": {
+"n": 1,
+"_t": 1798285334.2864788
+},
+"W|es|Alcalá Norte": {
+"q": "Q126198296",
+"_t": 1798286656.9382918
+},
+"E|Q126198296": {
+"qid": "Q126198296",
+"label": "Alcalá Norte",
+"desc": "Spanish musical group",
+"instance": [
+"grupo musical",
+"musical group"
+],
+"occupation": [],
+"genre": [
+"alternative rock",
+"rock alternativo"
+],
+"image": "",
+"_t": 1798286657.187319
+},
+"W|en|Amaral (band)": {
+"q": "Q454830",
+"_t": 1798286674.8842564
+},
+"L|Q186472": [
+"folk rock",
+"folk rock"
+],
+"E|Q454830": {
+"qid": "Q454830",
+"label": "Amaral",
+"desc": "Spanish rock band",
+"instance": [
+"grupo musical",
+"musical group"
+],
+"occupation": [],
+"genre": [
+"folk rock",
+"folk rock"
+],
+"image": "Amaral101SunFestival2014.jpg",
+"_t": 1798286675.61733
+},
+"_seen|amaral": [
+"Q454830"
+],
+"L|Q11399": [
+"rock music",
+"rock"
+],
+"E|Q1604907": {
+"qid": "Q1604907",
+"label": "Amaral",
+"desc": "album by Amaral",
+"instance": [
+"álbum",
+"album"
+],
+"occupation": [],
+"genre": [
+"rock music",
+"rock"
+],
+"image": "",
+"_t": 1798286676.3632872
+},
+"E|Q30102520": {
+"qid": "Q30102520",
+"label": "Amaral",
+"desc": "family name",
+"instance": [
+"apellido",
+"family name"
+],
+"occupation": [],
+"genre": [],
+"image": "",
+"_t": 1798286676.590095
+},
+"L|Q937857": [
+"association football player",
+"futbolista"
+],
+"E|Q2563823": {
+"qid": "Q2563823",
+"label": "Amaral",
+"desc": "Brazilian association football player (1954–2024)",
+"instance": [
+"human",
+"ser humano"
+],
+"occupation": [
+"association football player",
+"futbolista"
+],
+"genre": [],
+"image": "",
+"_t": 1798286677.2039464
+},
+"E|Q3810719": {
+"qid": "Q3810719",
+"label": "Amaral",
+"desc": "Brazilian association football player, born 1981",
+"instance": [
+"human",
+"ser humano"
+],
+"occupation": [
+"association football player",
+"futbolista"
+],
+"genre": [],
+"image": "",
+"_t": 1798286677.5894585
+},
+"L|Q55818": [
+"impact crater",
+"cráter de impacto"
+],
+"E|Q2782102": {
+"qid": "Q2782102",
+"label": "Amaral",
+"desc": "crater on Mercury",
+"instance": [
+"impact crater",
+"cráter de impacto"
+],
+"occupation": [],
+"genre": [],
+"image": "Amaral crater.png",
+"_t": 1798286678.3498943
+},
+"S|amaral": {
+"n": 1,
+"_t": 1798286678.3502822
+}
 }
