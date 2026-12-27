@@ -25,7 +25,11 @@
 },
 "alvaro-de-luna": {
 "name": "Álvaro de Luna",
-"mles": 0.0
+"mles": 0.0,
+"links": [
+"https://www.enterticket.es/eventos/alvaro-de-luna-malaga-280994"
+],
+"genre": "pop"
 },
 "k-pop-fever": {
 "name": "K-POP FEVER",
@@ -6406,6 +6410,46 @@
 "mles": 0.0,
 "links": [
 "https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&clickref=madrid&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-la-noche-de-cadena-100-madrid-2027-03-20%2F"
+],
+"genre": "pop"
+},
+"los-planetas": {
+"name": "Los Planetas",
+"mles": 0.0,
+"links": [
+"https://venta.enterticket.es/buy/?id=62264"
+],
+"genre": "rock"
+},
+"omega": {
+"name": "Omega",
+"mles": 0.0,
+"links": [
+"https://venta.enterticket.es/buy/?id=62061"
+],
+"genre": "rock"
+},
+"el-kanka": {
+"name": "El Kanka",
+"mles": 0.0,
+"links": [
+"https://venta.enterticket.es/buy/?id=61661"
+],
+"genre": "pop"
+},
+"vinila-von-bismark": {
+"name": "Vinila Von Bismark",
+"mles": 0.0,
+"links": [
+"https://lacocheraentradas.com/shows/details/2665/vinila-von-bismark"
+],
+"genre": "pop"
+},
+"mannarino": {
+"name": "Mannarino",
+"mles": 0.0,
+"links": [
+"https://www.malagaentradas.com/?entradas=mannarino&provincia=m%C3%A1laga&cpro=29&eid=3825"
 ],
 "genre": "pop"
 }
