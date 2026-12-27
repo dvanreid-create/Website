@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26",
+  "generated": "2026-12-27",
   "count": 1413,
   "indexed": 63,
   "items": [
@@ -54,7 +54,7 @@
       "feat": 0,
       "src": "viator",
       "rating": 4.91,
-      "nrev": 2758,
+      "nrev": 2759,
       "idx": 1
     },
     {
@@ -198,7 +198,7 @@
       "feat": 0,
       "src": "viator",
       "rating": 4.27,
-      "nrev": 708,
+      "nrev": 709,
       "idx": 0
     },
     {
@@ -2070,7 +2070,7 @@
       "feat": 0,
       "src": "viator",
       "rating": 4.95,
-      "nrev": 87,
+      "nrev": 88,
       "idx": 0
     },
     {
@@ -2663,8 +2663,8 @@
       "d": "With this tour you will be able to discover the secrets of Malaga Cathedral, the Renaissance jewel of the city. \n\nDesigned by Yolanda, Official City Guide, this tour will accompany you as you discover the histories and curiosities of Malaga’s most important religious construction. \n\nWith audio narrated by herself and images, you’ll live as complete an experience as if you were accompanied in person, but with the freedom to have all the information and a map on your mobile. \n\nINSTRUCTIONS for activating the tour and RECEIVING ENTRY to the Cathedral will arrive after purchase both by message and at the entrance of Viator.\n\nThe chosen timetable is subject to the final availability of Malaga Cathedral.\n\nTICKETS ARE NOT THE VIATOR PURCHASE TICKET. YOU WILL RECEIVE THEM THE DAY BEFORE THE VISIT BY EMAIL.",
       "feat": 0,
       "src": "viator",
-      "rating": 3.88,
-      "nrev": 8,
+      "rating": 4.0,
+      "nrev": 9,
       "idx": 0
     },
     {
@@ -3515,7 +3515,7 @@
     },
     {
       "sku": "viator:5651819P14",
-      "n": "Luxury All-Inclusive Private Tangier Day Trip from Malaga",
+      "n": "Luxury Private Tangier Day Trip from Malaga – All-Inclusive",
       "c": "tours",
       "cat": "Tours",
       "v": "",
@@ -4072,24 +4072,6 @@
       "idx": 0
     },
     {
-      "sku": "viator:412164P171",
-      "n": "Private Town and Beach Photoshoot in Torremolinos",
-      "c": "tours",
-      "cat": "Tours",
-      "v": "",
-      "area": "Torremolinos",
-      "p": "From €53",
-      "img": "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/r/35/08/96/a3/caption.jpg",
-      "url": "https://www.viator.com/tours/Malaga/Torremolinos-Private-Town-and-Beach-Photoshoot/d956-412164P171?mcid=42383&pid=P00315932&medium=api&api_version=2.0&campaign=malaga-tours-and-more",
-      "ticket": "https://www.viator.com/tours/Malaga/Torremolinos-Private-Town-and-Beach-Photoshoot/d956-412164P171?mcid=42383&pid=P00315932&medium=api&api_version=2.0&campaign=malaga-tours-and-more",
-      "d": "Create lasting memories with a private photoshoot in Torremolinos, Málaga. \n\nExplore the vibrant Costa del Sol as a professional photographer captures candid moments among charming streets, lively squares, and stunning beaches. Enjoy a relaxed photo walk, where you'll receive natural posing tips while visiting scenic locations like Plaza Costa del Sol and El Bajondillo Beach. \n\nChoose from 30, 60, or 90minute sessions tailored for couples, families, or special occasions such as proposals. This unique experience combines sightseeing with professional photography, ensuring you take home beautifully edited images that reflect your holiday spirit.",
-      "feat": 0,
-      "src": "viator",
-      "rating": 5.0,
-      "nrev": 1,
-      "idx": 0
-    },
-    {
       "sku": "viator:63610P6",
       "n": "Malaga Taste of Spain Walking Food Tour",
       "c": "food",
@@ -4101,6 +4083,24 @@
       "url": "https://www.viator.com/tours/Malaga/Malaga-Taste-of-Spain-Walking-Food-Tour/d956-63610P6?mcid=42383&pid=P00315932&medium=api&api_version=2.0&campaign=malaga-tours-and-more",
       "ticket": "https://www.viator.com/tours/Malaga/Malaga-Taste-of-Spain-Walking-Food-Tour/d956-63610P6?mcid=42383&pid=P00315932&medium=api&api_version=2.0&campaign=malaga-tours-and-more",
       "d": "Discover Malaga like never before on this 3-hour walking food tour, where history and gastronomy collide. Explore iconic landmarks like Calle Larios, the Gothic Cathedral, and Alcazaba Fortress while indulging in the heart of Spain’s culinary traditions—tapas! Wander through the vibrant Atarazanas Market and visit passionate local artisans, chefs, and grocers who bring the flavors of Malaga to life.\n\nOur expert guide will share captivating stories about the city’s history and culture, making each stop unforgettable. Perfect for food lovers and history enthusiasts alike, this tour offers a unique blend of sightseeing and authentic Spanish cuisine, creating memories that last a lifetime.\n\nBook now and let the sights, stories, and tastes of Malaga enchant you!",
+      "feat": 0,
+      "src": "viator",
+      "rating": 5.0,
+      "nrev": 1,
+      "idx": 0
+    },
+    {
+      "sku": "viator:412164P171",
+      "n": "Private Town and Beach Photoshoot in Torremolinos",
+      "c": "tours",
+      "cat": "Tours",
+      "v": "",
+      "area": "Torremolinos",
+      "p": "From €53",
+      "img": "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/r/35/08/96/a3/caption.jpg",
+      "url": "https://www.viator.com/tours/Malaga/Torremolinos-Private-Town-and-Beach-Photoshoot/d956-412164P171?mcid=42383&pid=P00315932&medium=api&api_version=2.0&campaign=malaga-tours-and-more",
+      "ticket": "https://www.viator.com/tours/Malaga/Torremolinos-Private-Town-and-Beach-Photoshoot/d956-412164P171?mcid=42383&pid=P00315932&medium=api&api_version=2.0&campaign=malaga-tours-and-more",
+      "d": "Create lasting memories with a private photoshoot in Torremolinos, Málaga. \n\nExplore the vibrant Costa del Sol as a professional photographer captures candid moments among charming streets, lively squares, and stunning beaches. Enjoy a relaxed photo walk, where you'll receive natural posing tips while visiting scenic locations like Plaza Costa del Sol and El Bajondillo Beach. \n\nChoose from 30, 60, or 90minute sessions tailored for couples, families, or special occasions such as proposals. This unique experience combines sightseeing with professional photography, ensuring you take home beautifully edited images that reflect your holiday spirit.",
       "feat": 0,
       "src": "viator",
       "rating": 5.0,
@@ -4162,24 +4162,6 @@
       "idx": 0
     },
     {
-      "sku": "viator:307099P30",
-      "n": "From Malaga: Caminito del Rey tour with Private Transportation",
-      "c": "immersive",
-      "cat": "Shows & Wellness",
-      "v": "",
-      "area": "Málaga",
-      "p": "From €305",
-      "img": "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/12/3e/59/db.jpg",
-      "url": "https://www.viator.com/tours/Malaga/Full-Day-Private-Tour-in-Caminito-Del-Rey-from-Malaga/d956-307099P30?mcid=42383&pid=P00315932&medium=api&api_version=2.0&campaign=malaga-tours-and-more",
-      "ticket": "https://www.viator.com/tours/Malaga/Full-Day-Private-Tour-in-Caminito-Del-Rey-from-Malaga/d956-307099P30?mcid=42383&pid=P00315932&medium=api&api_version=2.0&campaign=malaga-tours-and-more",
-      "d": "We are truly blessed with a natural wonder sculpted over millions of years: the mesmerizing Gaitanes Gorge.\n\nThe inception of this \"trail\" dates back to the 20th century What they ingeniously crafted is a pathway that's a mere 1 meter wide and extends for 3 kilometers, soaring an incredible 100 meters above the ground!\n\nA few years later, during the inauguration of the Dam by the esteemed King Alfonso XIII, he traversed this extraordinary route and bestowed upon it the name it carries proudly to this day: \"El Caminito del Rey.\"\n\nOnly 1 hour separate Malaga from El Chorro, the town where our adventure begins. The route itself is short and free of difficulties, spanning 3 kilometers of entirely flat terrain. However, the true allure lies in its extraordinary location, with sections suspended more than 100 meters above the river.\nPrepare to meander along dizzying walkways, traverse the reservoir on towering bridges, and savor breathtaking views from precipitous lookout points.",
-      "feat": 0,
-      "src": "viator",
-      "rating": 5.0,
-      "nrev": 8,
-      "idx": 0
-    },
-    {
       "sku": "viator:7812P291",
       "n": "Private Walking Food Tour in Malaga",
       "c": "food",
@@ -4191,6 +4173,24 @@
       "url": "https://www.viator.com/tours/Malaga/Private-Walking-Food-Tour-in-Malaga/d956-7812P291?mcid=42383&pid=P00315932&medium=api&api_version=2.0&campaign=malaga-tours-and-more",
       "ticket": "https://www.viator.com/tours/Malaga/Private-Walking-Food-Tour-in-Malaga/d956-7812P291?mcid=42383&pid=P00315932&medium=api&api_version=2.0&campaign=malaga-tours-and-more",
       "d": "Discover the culinary paradise of Málaga, nestled in the heart of Andalusia, Spain. Our vibrant city boasts a rich tapestry of flavors, steeped in history and set against the stunning backdrop of the Mediterranean. Indulge in hearty dishes like berenjenas con miel (fried eggplant drizzled with honey) and sip on sweet Málaga wine as you immerse yourself in the city's gastronomic delights. Whether you're exploring bustling markets like Atarazanas or savoring authentic tapas in charming taverns, Málaga promises an unforgettable culinary journey. Join us on a food tour and let us guide you through the diverse flavors and traditions of our sun-soaked region firsthand. From traditional gazpacho to churros dipped in thick hot chocolate, Málaga’s cuisine is a celebration of Andalusian culture and Mediterranean charm.\n\nAs a private tour, everything works around you! It's a much more intimate and cozy experience.",
+      "feat": 0,
+      "src": "viator",
+      "rating": 5.0,
+      "nrev": 8,
+      "idx": 0
+    },
+    {
+      "sku": "viator:307099P30",
+      "n": "From Malaga: Caminito del Rey tour with Private Transportation",
+      "c": "immersive",
+      "cat": "Shows & Wellness",
+      "v": "",
+      "area": "Málaga",
+      "p": "From €305",
+      "img": "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/12/3e/59/db.jpg",
+      "url": "https://www.viator.com/tours/Malaga/Full-Day-Private-Tour-in-Caminito-Del-Rey-from-Malaga/d956-307099P30?mcid=42383&pid=P00315932&medium=api&api_version=2.0&campaign=malaga-tours-and-more",
+      "ticket": "https://www.viator.com/tours/Malaga/Full-Day-Private-Tour-in-Caminito-Del-Rey-from-Malaga/d956-307099P30?mcid=42383&pid=P00315932&medium=api&api_version=2.0&campaign=malaga-tours-and-more",
+      "d": "We are truly blessed with a natural wonder sculpted over millions of years: the mesmerizing Gaitanes Gorge.\n\nThe inception of this \"trail\" dates back to the 20th century What they ingeniously crafted is a pathway that's a mere 1 meter wide and extends for 3 kilometers, soaring an incredible 100 meters above the ground!\n\nA few years later, during the inauguration of the Dam by the esteemed King Alfonso XIII, he traversed this extraordinary route and bestowed upon it the name it carries proudly to this day: \"El Caminito del Rey.\"\n\nOnly 1 hour separate Malaga from El Chorro, the town where our adventure begins. The route itself is short and free of difficulties, spanning 3 kilometers of entirely flat terrain. However, the true allure lies in its extraordinary location, with sections suspended more than 100 meters above the river.\nPrepare to meander along dizzying walkways, traverse the reservoir on towering bridges, and savor breathtaking views from precipitous lookout points.",
       "feat": 0,
       "src": "viator",
       "rating": 5.0,
@@ -17290,7 +17290,7 @@
       "cat": "Food & Drink",
       "v": "",
       "area": "Málaga",
-      "p": "From €4",
+      "p": "From €6",
       "img": "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/r/34/ef/b8/8b/caption.jpg",
       "url": "https://www.viator.com/tours/Malaga/Podcast-Tour-Smoke-Salt-and-Jasmine-The-Sensory-Soul-of-Malaga/d956-5686150P589?mcid=42383&pid=P00315932&medium=api&api_version=2.0&campaign=malaga-tours-and-more",
       "ticket": "https://www.viator.com/tours/Malaga/Podcast-Tour-Smoke-Salt-and-Jasmine-The-Sensory-Soul-of-Malaga/d956-5686150P589?mcid=42383&pid=P00315932&medium=api&api_version=2.0&campaign=malaga-tours-and-more",
@@ -17596,7 +17596,7 @@
       "cat": "Museums",
       "v": "",
       "area": "Málaga",
-      "p": "From €4",
+      "p": "From €6",
       "img": "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/r/35/1f/46/3d/caption.jpg",
       "url": "https://www.viator.com/tours/Malaga/Self-Guided-Podcast-Tour-Malaga-The-Canvas-of-Centuries/d956-5686150P238?mcid=42383&pid=P00315932&medium=api&api_version=2.0&campaign=malaga-tours-and-more",
       "ticket": "https://www.viator.com/tours/Malaga/Self-Guided-Podcast-Tour-Malaga-The-Canvas-of-Centuries/d956-5686150P238?mcid=42383&pid=P00315932&medium=api&api_version=2.0&campaign=malaga-tours-and-more",
@@ -22636,7 +22636,7 @@
       "cat": "Family",
       "v": "",
       "area": "Fuengirola",
-      "p": "From €240",
+      "p": "From €199",
       "img": "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/17/03/0f/85.jpg",
       "url": "https://www.viator.com/tours/Marbella/Fuengirola-Private-Photoshoot-with-Professional-Photographer/d22304-102339P43?mcid=42383&pid=P00315932&medium=api&api_version=2.0&campaign=malaga-tours-and-more",
       "ticket": "https://www.viator.com/tours/Marbella/Fuengirola-Private-Photoshoot-with-Professional-Photographer/d22304-102339P43?mcid=42383&pid=P00315932&medium=api&api_version=2.0&campaign=malaga-tours-and-more",
@@ -23999,7 +23999,7 @@
     },
     {
       "sku": "viator:5651819P18",
-      "n": "Luxury All-Inclusive Private Tangier Day Trip from Marbella",
+      "n": "Luxury Private Tangier Day Trip from Marbella – All-Inclusive",
       "c": "immersive",
       "cat": "Shows & Wellness",
       "v": "",
@@ -24521,7 +24521,7 @@
     },
     {
       "sku": "viator:5651819P16",
-      "n": "Luxury All-Inclusive Private Tangier Day Trip from Estepona",
+      "n": "Luxury Private Tangier Day Trip from Estepona – All-Inclusive",
       "c": "tours",
       "cat": "Tours",
       "v": "",

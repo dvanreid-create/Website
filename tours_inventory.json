@@ -1,7 +1,7 @@
 {
   "_comment": "Auto-written by tours_scrape.py each sweep; read by build_site.py for Málaga Tours & More. Tours first (biggest Fever commission).",
-  "generated": "2026-12-26",
-  "count": 116,
+  "generated": "2026-12-27",
+  "count": 117,
   "items": [
     {
       "sku": "194665",
@@ -528,7 +528,7 @@
       "cat": "Experience",
       "v": "Málaga",
       "area": "Málaga",
-      "p": "From €38",
+      "p": "From €42",
       "img": "55b4bbf4-195c-11f1-8bbb-e6d239827f8b.jpg",
       "url": "https://feverup.com/m/720957/en",
       "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=720957&u=https%3A%2F%2Ffeverup.com%2Fm%2F720957&intsrc=CATF_15532",
@@ -828,6 +828,20 @@
       "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=141797&u=https%3A%2F%2Ffeverup.com%2Fm%2F141797&intsrc=CATF_15532",
       "feat": 0,
       "d": "Guided tour of the Museo Picasso Málaga and Casa Museo Picasso. Discover Picasso"
+    },
+    {
+      "sku": "578707",
+      "n": "Picasso Museum Malaga: Guided Tour",
+      "c": "tours",
+      "cat": "Walking Tour",
+      "v": "Málaga",
+      "area": "Málaga",
+      "p": "From €25",
+      "img": "91cd03c2-0bf5-11f1-abdb-e672bb262a6d.jpg",
+      "url": "https://feverup.com/m/578707/en",
+      "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=578707&u=https%3A%2F%2Ffeverup.com%2Fm%2F578707&intsrc=CATF_15532",
+      "feat": 0,
+      "d": "Museo Picasso Málaga: Tour guiado in Málaga. Get your tickets on Fever now!"
     },
     {
       "sku": "826869",
@@ -1228,7 +1242,7 @@
       "cat": "Food & Drink",
       "v": "Málaga",
       "area": "Málaga",
-      "p": "From €27",
+      "p": "From €29",
       "img": "ae7b34c0-794c-11f1-9162-f6ecba384b1c.jpg",
       "url": "https://feverup.com/m/765350/en",
       "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=765350&u=https%3A%2F%2Ffeverup.com%2Fm%2F765350&intsrc=CATF_15532",

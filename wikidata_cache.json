@@ -2930,5 +2930,77 @@
 ],
 "image": "Dante Spinetta.jpg",
 "_t": 1798341301.8849456
+},
+"W|en|Dirty Honey": {
+"q": "Q64518397",
+"_t": 1798345916.5387764
+},
+"L|Q193355": [
+"rock blues",
+"blues rock"
+],
+"E|Q64518397": {
+"qid": "Q64518397",
+"label": "Dirty Honey",
+"desc": "American rock band",
+"instance": [
+"grupo musical",
+"musical group"
+],
+"occupation": [],
+"genre": [
+"hard rock",
+"hard rock",
+"rock blues",
+"blues rock"
+],
+"image": "",
+"_t": 1798345917.381216
+},
+"W|en|Don Procopio": {
+"q": "Q370473",
+"_t": 1798345953.0931077
+},
+"L|Q208080": [
+"ópera bufa",
+"opera buffa"
+],
+"E|Q370473": {
+"qid": "Q370473",
+"label": "Don Procopio",
+"desc": "opera by Georges Bizet",
+"instance": [
+"dramatico-musical work",
+"obra dramático-musical"
+],
+"occupation": [],
+"genre": [
+"ópera bufa",
+"opera buffa"
+],
+"image": "Афиша оперы Дон Прокопио 1906 год.png",
+"_t": 1798345953.5559444
+},
+"W|en|Dread Mar I": {
+"q": "Q16301483",
+"_t": 1798345954.1695092
+},
+"E|Q16301483": {
+"qid": "Q16301483",
+"label": "Dread Mar-I",
+"desc": "Argentinian singer",
+"instance": [
+"human",
+"ser humano"
+],
+"occupation": [
+"cantante",
+"singer",
+"musician",
+"músico"
+],
+"genre": [],
+"image": "DreadMarLUNAPARK.jpg",
+"_t": 1798345954.5425296
 }
 }
