@@ -4068,13 +4068,13 @@
     "johann strauss gran concierto de ano nuevo": {
      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-gran-concierto-de-ano-nuevo-todos-389389KBN35/",
      "prefer": "eci",
-     "date": "10/01/2027",
+     "date": "23/01/2027",
      "time": "16:00",
-     "price": "Desde 61,28 EUR",
+     "price": "Desde 50,53 EUR",
      "venue": "Palacio de Ferias y Congresos de Málaga",
      "venue_name": "Johann Strauss: Gran Concierto de Año Nuevo - Strauss Philharmonic Orchestra & Ballet",
      "genre": "Classical",
-     "why": "ADDED 2026-11-04 (Sofia: add all six). ECI page opened 2026-11-04 (title 'Johann Strauss: Gran Concierto de Ano Nuevo - Strauss Philharmonic Orchestra & Ballet en Malaga'); Sun 10 Jan 2027 16:00 FYCMA, desde 61,28 EUR (read 2026-10-29)."
+     "why": "MOVED 2026-12-27 (look-ahead scan, re-verified in browser): ECI page now 23/01/2027 A las 16:00 horas FYCMA, Desde 50,53 EUR, Comprar live; was Sun 10 Jan 61,28. Checkout reportedly 20:00 (UNRESOLVED, page says 16:00). ADDED 2026-11-04 (Sofia: add all six). ECI page opened 2026-11-04 (title 'Johann Strauss: Gran Concierto de Ano Nuevo - Strauss Philharmonic Orchestra & Ballet en Malaga'); Sun 10 Jan 2027 16:00 FYCMA, desde 61,28 EUR (read 2026-10-29)."
     },
     "la mejor musica de cine": {
      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-la-mejor-musica-de-cine-todos-392392KBN35/",
