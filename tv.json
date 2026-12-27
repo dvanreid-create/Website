@@ -1,9 +1,34 @@
 {
   "clips": [
     {
-      "act": "Merino",
-      "yt": "2spR0ubljqE",
-      "where": "26 Dec · Sala Marte, Málaga"
+      "act": "Joseph Capriati",
+      "yt": "9U473EH61vo",
+      "where": "1 Jan · Silencio Beach, Torremolinos"
+    },
+    {
+      "act": "Filarmónica de Málaga",
+      "yt": "X5y5hBWjVdw",
+      "where": "3 Jan · Teatro Cervantes, Málaga"
+    },
+    {
+      "act": "Rancapino Chico",
+      "yt": "Mvnpmhgt5ag",
+      "where": "8 Jan · Teatro del Soho CaixaBank, Málaga"
+    },
+    {
+      "act": "Rufus T. Firefly",
+      "yt": "C20Lg8FKh_s",
+      "where": "8 Jan · Sala París 15, Málaga"
+    },
+    {
+      "act": "Guadalupe Plata",
+      "yt": "l_TaPGLr-rg",
+      "where": "8 Jan · La Cochera Cabaret, Málaga"
+    },
+    {
+      "act": "Javi Crespo",
+      "yt": "f-WIfHKci_o",
+      "where": "8 Jan · Sala Trinchera, Málaga"
     },
     {
       "act": "André Rieu",
@@ -17,27 +42,19 @@
     }
   ],
   "thumbs": {
-    "Candlelight: Queen vs. ABBA": "5fJnbpt_0e4",
-    "The Jazz Room: Tribute to Frank Sinatra and Louis Armstrong": "JYuyWrkwpok",
-    "Candlelight: Tribute to Michael Jackson": "Zi_XLOBDo_Y",
-    "Candlelight: The Lord of the Rings": "CL_3mlOPnGI",
-    "Candlelight: The Best of Hans Zimmer": "c56t7upa8Bk",
-    "Candlelight Premium: Tribute to Hans Zimmer": "ek3ez7rS5BQ",
-    "Candlelight: Coldplay e Imagine Dragons": "blo_DU3Uo7c",
-    "Candlelight: Coldplay vs. Imagine Dragons": "4Sf32M0wQgA",
-    "Funzo": "TO_Yc_NM17c",
-    "Candlelight: Tribute to Ludovico Einaudi": "CQ8zglIXZi8",
-    "Candlelight: Coldplay & Imagine Dragons": "9eTdU9Iu9EM",
-    "Candlelight: Tribute to Linkin Park": "kXYiU_JCYtU",
-    "Candlelight: Tribute to Joan Manuel Serrat": "CsKf13TllIk",
-    "Candlelight: Tribute to Bad Bunny": "WIMWwK7zp3I",
-    "Candlelight: Tribute to Queen & The Beatles": "A_MjCqQoLLA",
-    "Candlelight: Peaky Blinders": "RrxePKps87k",
-    "The Jazz Room: Journey to the Heart of Cuba": "tGbRZ73NvlY",
-    "The Jazz Room: Un viaje al corazón de Cuba": "T__NeGPix14",
-    "Candlelight: Tribute to La Oreja de Van Gogh": "nYnLVWXmRm8",
-    "Rodrigo Cuevas — La Belleza": "cnDekV79Few",
     "Kelipé Flamenco Show": "RboUKcciZT4",
+    "Candlelight: The Lord of the Rings": "CL_3mlOPnGI",
+    "Candlelight Premium: Tribute to Hans Zimmer": "ek3ez7rS5BQ",
+    "Candlelight: Tribute to Michael Jackson": "Zi_XLOBDo_Y",
+    "Candlelight: Coldplay vs. Imagine Dragons": "4Sf32M0wQgA",
+    "Candlelight: Queen vs. ABBA": "5fJnbpt_0e4",
+    "Funzo": "TO_Yc_NM17c",
+    "Candlelight: Disney Journeys": "ilrk5UpIFtc",
+    "Candlelight: Tribute to Joan Manuel Serrat": "CsKf13TllIk",
+    "The Jazz Room — Un Viaje al Corazón de Nueva Orleans": "rBrd_3VMC3c",
+    "The Jazz Room: Un viaje al corazón de Cuba": "T__NeGPix14",
+    "Candlelight — Disney Love Songs": "KQRSqtAhmtA",
+    "C. Marí": "oylT_bzWE40",
     "Candlelight Open Air: The Best of Hans Zimmer in Marbella": "c56t7upa8Bk",
     "Candlelight Open Air: The Best of Hans Zimmer": "c56t7upa8Bk",
     "Candlelight: Tribute to Hans Zimmer": "c56t7upa8Bk",

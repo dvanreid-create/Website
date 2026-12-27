@@ -1,7 +1,11 @@
 {
 "sergio-dalma": {
 "name": "Sergio Dalma",
-"mles": 62.0
+"mles": 62.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&clickref=madrid&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fbio%2Fsergio-dalma%2Fentradas%2F"
+],
+"genre": "pop"
 },
 "gente-de-zona": {
 "name": "Gente de Zona",
@@ -799,13 +803,17 @@
 "name": "Espectáculo Flamenco",
 "mles": 0.0,
 "links": [
-"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&clickref=madrid&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-espectaculo-flamenco-las-tablas-madrid%2F"
+"https://show.flamencomalaga.com/es/837/4723"
 ],
 "genre": "flamenco"
 },
 "mocedades": {
 "name": "Mocedades",
-"mles": 0.0
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&clickref=madrid&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-mocedades-sinfonico-eres-tu-madrid-21904219043324%2F"
+],
+"genre": "pop"
 },
 "alis": {
 "name": "Alis",
@@ -983,7 +991,6 @@
 "name": "Queen Of Magic",
 "mles": 53.9,
 "links": [
-"https://conciertos.club/malaga/conciertos/126795-queen-of-magic-tributo-a-queen",
 "https://conciertos.club/malaga/conciertos/126794-queen-of-magic-tributo-a-queen"
 ],
 "genre": "tribute"
@@ -2885,7 +2892,7 @@
 "name": "Concierto de Navidad en el Soho",
 "mles": 0.0,
 "links": [
-"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&clickref=madrid&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-concierto-de-navidad-en-el-soho-malaga-60316603163087%2F"
+"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-concierto-de-navidad-en-el-soho-malaga-60316603163087%2F"
 ],
 "genre": "classical"
 },
@@ -4208,8 +4215,7 @@
 "name": "Cervatana",
 "mles": 0.0,
 "links": [
-"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=677140&u=https%3A%2F%2Ffeverup.com%2Fm%2F677140%2Fen&subId1=madrid&intsrc=CATF_15532",
-"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=677139&u=https%3A%2F%2Ffeverup.com%2Fm%2F677139&subId1=madrid&intsrc=CATF_15532"
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=677140&u=https%3A%2F%2Ffeverup.com%2Fm%2F677140%2Fen&subId1=madrid&intsrc=CATF_15532"
 ],
 "genre": "rock"
 },
@@ -4920,7 +4926,7 @@
 "genre": "folk"
 },
 "tricustico": {
-"name": "Tricústico",
+"name": "Tricustico",
 "mles": 0.0,
 "links": [
 "https://conciertos.club/malaga"
@@ -4941,7 +4947,7 @@
 "links": [
 "https://lacocheracabaret.com/evento/el-alboroque-de-wosky/"
 ],
-"genre": "flamenco"
+"genre": "mixed"
 },
 "flamenco-en-el-soho": {
 "name": "Flamenco en el Soho",
@@ -5037,12 +5043,12 @@
 "name": "Assault",
 "mles": 0.0,
 "links": [
-"https://paris15.es/event/assault/"
+"https://xceed.me/es/malaga/checkout/all/assault-chapter-i/7ea78472-5000-4236-a958-d25dcce0e051"
 ],
-"genre": "rock"
+"genre": "electronic"
 },
 "fiera": {
-"name": "FIERA",
+"name": "Fiera",
 "mles": 0.0,
 "links": [
 "https://entradas.conciertos.club/es/events/suena-presenta-fiera-sprgrs"
@@ -5053,7 +5059,7 @@
 "name": "André Rieu",
 "mles": 0.0,
 "links": [
-"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fticketmaster-es.tm7508.net%2Fc%2F3875474%2F427744%2F7508%3Fu%3Dhttps%253A%252F%252Fwww.ticketmaster.es%252Fevent%252Fandre-rieu-entradas%252F811553694"
+"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Fandre-rieu-entradas%2F811553694"
 ],
 "genre": "classical"
 },
@@ -5069,7 +5075,7 @@
 "name": "Cora Yako",
 "mles": 0.0,
 "links": [
-"https://lacocheraentradas.com/shows/details/2600"
+"https://lacocheraentradas.com/shows/details/2600/cora-yako"
 ],
 "genre": "rock"
 },
@@ -5095,13 +5101,13 @@
 "links": [
 "https://conciertos.club/malaga"
 ],
-"genre": "classical"
+"genre": "flamenco"
 },
 "harry-sinfonico": {
 "name": "Harry Sinfónico",
 "mles": 0.0,
 "links": [
-"https://entradas.ticketlop.es/events/harry-potter-sinfonico-la-magia-continua-malaga-fycma-palacio-de-ferias-y-congresos-de-malaga"
+"https://fycma.com/evento/harry-sinfonico-2027/"
 ],
 "genre": "classical"
 },
@@ -5125,15 +5131,15 @@
 "name": "Piano y Candelas",
 "mles": 0.0,
 "links": [
-"https://lacocheraentradas.com/shows/details/2536"
+"https://lacocheraentradas.com/shows/details/2536/piano-y-candelas"
 ],
-"genre": "tribute"
+"genre": "classical"
 },
 "orion-pro-dj-pepo": {
 "name": "Orion Pro: DJ Pepo",
 "mles": 0.0,
 "links": [
-"https://paris15.es/event/orion-pro-oscar-mulero/"
+"https://www.monsterticket.com/evento/Orion-Pro-Dj-Pepo"
 ],
 "genre": "electronic"
 },
@@ -5151,7 +5157,7 @@
 "links": [
 "https://lacocheraentradas.com/shows/details/2780"
 ],
-"genre": "rock"
+"genre": "jazz"
 },
 "oesis": {
 "name": "Oesis",
@@ -5167,15 +5173,15 @@
 "links": [
 "https://lacocheraentradas.com/shows/details/2731"
 ],
-"genre": "rock"
+"genre": "mixed"
 },
 "ferran-exceso": {
-"name": "Ferrán Exceso",
+"name": "Ferran Exceso",
 "mles": 0.0,
 "links": [
 "https://conciertos.club/malaga"
 ],
-"genre": "rock"
+"genre": "mixed"
 },
 "freeplay-recital": {
 "name": "Freeplay Recital",
@@ -5183,7 +5189,7 @@
 "links": [
 "https://lacocheraentradas.com/shows/details/2770"
 ],
-"genre": "rock"
+"genre": "flamenco"
 },
 "pim-pau": {
 "name": "Pim Pau",
@@ -5255,7 +5261,7 @@
 "links": [
 "https://lacocheraentradas.com/shows/details/2768"
 ],
-"genre": "rock"
+"genre": "jazz"
 },
 "bliss": {
 "name": "Bliss",
@@ -5277,7 +5283,7 @@
 "name": "Rancapino Chico",
 "mles": 0.0,
 "links": [
-"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=728913&clickref=rancapinoc27mal&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-rancapino-recital-flamenco-malaga-62095620953087%2F"
+"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-rancapino-recital-flamenco-malaga-62095620953087%2F"
 ],
 "genre": "flamenco"
 },
@@ -5333,7 +5339,7 @@
 "name": "Doble Esfera",
 "mles": 0.0,
 "links": [
-"https://lacocheraentradas.com/shows/details/2776"
+"https://lacocheraentradas.com/shows/details/2776/doble-esfera"
 ],
 "genre": "rock"
 },
@@ -5453,7 +5459,8 @@
 "name": "Concierto de Año Nuevo de Viena",
 "mles": 0.0,
 "links": [
-"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&clickref=madrid&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-concierto-de-ano-nuevo-de-viena-matinee-madrid%2F"
+"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&clickref=madrid&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-concierto-de-ano-nuevo-de-viena-matinee-madrid%2F",
+"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&clickref=madrid&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Ffestivales%2Fentradas-concierto-de-ano-nuevo-de-viena-madrid-2027-01-03%2F"
 ],
 "genre": "classical"
 },
@@ -5888,5 +5895,304 @@
 "https://www.movistararena.es/en/programacion/evento/kaze/23-2-2027/20:00"
 ],
 "genre": "urban"
+},
+"la-bella-y-la-bestia": {
+"name": "La Bella y la Bestia",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fen-familia%2Fentradas-la-bella-y-la-bestia-tributo-musical-malaga%2F"
+],
+"genre": "tribute"
+},
+"el-rey-leon": {
+"name": "El Rey León",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fen-familia%2Fentradas-el-rey-leon-tributo-musical-malaga-32580325801796%2F"
+],
+"genre": "tribute"
+},
+"cenicienta": {
+"name": "Cenicienta",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fteatro%2Fentradas-cenicienta-tributo-musical-malaga-35426354261796%2F"
+],
+"genre": "tribute"
+},
+"javi-crespo": {
+"name": "Javi Crespo",
+"mles": 0.0,
+"links": [],
+"genre": "mixed"
+},
+"farru-con-la-colaboracion-especial-de-duquende": {
+"name": "Farru con la colaboración especial de Duquende",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-farru-fiesta-flamenca-malaga-62058620583087%2F"
+],
+"genre": "flamenco"
+},
+"reflection-concert": {
+"name": "Reflection Concert",
+"mles": 0.0,
+"links": [],
+"genre": "mixed"
+},
+"el-nino-lord-cah": {
+"name": "El Niño Lord.Cah",
+"mles": 0.0,
+"links": [],
+"genre": "urban"
+},
+"aurum": {
+"name": "AURUM",
+"mles": 0.0,
+"links": [
+"https://occsonora.com/aurum-bso-malaga/"
+],
+"genre": "classical"
+},
+"the-best-film-music": {
+"name": "The Best Film Music",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-la-mejor-musica-de-cine-todos-392392KBN35%2F"
+],
+"genre": "classical"
+},
+"ele-a-el-dominio": {
+"name": "Ele A El Dominio",
+"mles": 0.0,
+"links": [
+"https://www.vivaticket.com/es/ticket/ele-a-el-dominio/18455"
+],
+"genre": "urban"
+},
+"retroessence": {
+"name": "RetroEssence",
+"mles": 0.0,
+"links": [
+"https://www.monsterticket.com/evento/retro-essence-2027"
+],
+"genre": "electronic"
+},
+"raizlatina": {
+"name": "#RaízLatina",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=24761&awinaffid=2958081&ued=https%3A%2F%2Fwww.entradas.com%2Fevent%2Fmescalina-raizlatina-sala-la-trinchera-21952065%2F"
+],
+"genre": "mixed"
+},
+"tina": {
+"name": "Tina",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&clickref=madrid&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-tina-the-rock-show-experience-madrid-449449KBN9%2F"
+],
+"genre": "tribute"
+},
+"gran-fiesta-nochevieja": {
+"name": "Gran Fiesta Nochevieja",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=828566&u=https%3A%2F%2Ffeverup.com%2Fm%2F828566&subId1=madrid&intsrc=CATF_15532"
+],
+"genre": "electronic"
+},
+"cyberian": {
+"name": "Cyberian",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=851910&u=https%3A%2F%2Ffeverup.com%2Fm%2F851910&subId1=madrid&intsrc=CATF_15532"
+],
+"genre": "electronic"
+},
+"gala-de-ano-nuevo-lo-mejor-de-los-3-tenores": {
+"name": "Gala de Año Nuevo: Lo Mejor de los 3 Tenores",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&clickref=madrid&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-gala-de-ano-nuevo-madrid%2F"
+],
+"genre": "classical"
+},
+"estrella-morente-el-amor-brujo": {
+"name": "Estrella Morente & El Amor Brujo",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&clickref=madrid&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-estrella-morente-el-amor-brujo-madrid-21354213545543%2F"
+],
+"genre": "flamenco"
+},
+"metalcore-and-numetal-history": {
+"name": "Metalcore and Numetal History",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=828652&u=https%3A%2F%2Ffeverup.com%2Fm%2F828652&subId1=madrid&intsrc=CATF_15532"
+],
+"genre": "tribute"
+},
+"warcry": {
+"name": "Warcry",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&clickref=madrid&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-warcry-xxv-anivrsario-madrid%2F"
+],
+"genre": "rock"
+},
+"tribute-to-extremoduro-platero-y-tu-marea": {
+"name": "Tribute to Extremoduro, Platero y Tú & Marea",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=843494&u=https%3A%2F%2Ffeverup.com%2Fm%2F843494&subId1=madrid&intsrc=CATF_15532"
+],
+"genre": "tribute"
+},
+"morricone-y-100-anos-de-cine": {
+"name": "Morricone y 100 Años de Cine",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&clickref=madrid&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-morricone-y-100-anos-de-cine-madrid-2027-01-10%2F"
+],
+"genre": "classical"
+},
+"lorenzo-santamaria": {
+"name": "Lorenzo Santamaría",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&clickref=madrid&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-lorenzo-santamaria-80-aniversario-madrid-TR982TR982SOMRI%2F"
+],
+"genre": "pop"
+},
+"el-cigala": {
+"name": "El Cigala",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&clickref=madrid&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-el-cigala-aurora-madrid-21827218273324%2F"
+],
+"genre": "flamenco"
+},
+"mon-laferte": {
+"name": "Mon Laferte",
+"mles": 0.0,
+"links": [
+"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Fmon-laferte-tickets%2F1776378129%3Flanguage%3Den-us&subId1=madrid"
+],
+"genre": "pop"
+},
+"fatima-hajji-all-night-long": {
+"name": "Fatima Hajji: All Night Long",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=704923&u=https%3A%2F%2Ffeverup.com%2Fm%2F704923%2Fen&subId1=madrid&intsrc=CATF_15532"
+],
+"genre": "electronic"
+},
+"fiesta-de-regreso-a-los-80s": {
+"name": "Fiesta de Regreso a los 80s",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=828503&u=https%3A%2F%2Ffeverup.com%2Fm%2F828503&subId1=madrid&intsrc=CATF_15532"
+],
+"genre": "tribute"
+},
+"una-noche-de-amor-desesperada": {
+"name": "Una Noche de Amor Desesperada",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&clickref=madrid&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-una-noche-de-amor-desesperada-eternos-triana-madrid-SNA405SNA405SP01%2F"
+],
+"genre": "tribute"
+},
+"muse": {
+"name": "Muse",
+"mles": 0.0,
+"links": [
+"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Fmuse-the-wow-signal-europa-tour-entradas%2F1731131423&subId1=madrid",
+"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&clickref=madrid&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-muse-the-wow-signal-europa-tour-madrid%2F"
+],
+"genre": "rock"
+},
+"los-3-tenores-una-historia-cantada": {
+"name": "Los 3 Tenores, una historia cantada",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&clickref=madrid&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-los-3-tenores-una-historia-cantada-madrid%2F"
+],
+"genre": "tribute"
+},
+"flamenco-a-bocajarro": {
+"name": "Flamenco a Bocajarro",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=173385&u=https%3A%2F%2Ffeverup.com%2Fm%2F173385%2Fen&subId1=madrid&intsrc=CATF_15532"
+],
+"genre": "flamenco"
+},
+"tini": {
+"name": "TINI",
+"mles": 0.0,
+"links": [
+"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fartist%2Ftini-entradas%2F1149343&subId1=madrid"
+],
+"genre": "pop"
+},
+"elio-toffana": {
+"name": "Elio Toffana",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=662609&u=https%3A%2F%2Ffeverup.com%2Fm%2F662609%2Fen&subId1=madrid&intsrc=CATF_15532"
+],
+"genre": "pop"
+},
+"ktulu": {
+"name": "KTULU",
+"mles": 0.0,
+"links": [
+"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Fktulu-entradas%2F1960241368&subId1=madrid"
+],
+"genre": "tribute"
+},
+"jose-manuel-soto": {
+"name": "José Manuel Soto",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&clickref=madrid&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-jose-manuel-soto-40-aniversario-madrid-TR978TR978SOMRI%2F"
+],
+"genre": "pop"
+},
+"jacob-banks": {
+"name": "Jacob Banks",
+"mles": 0.0,
+"links": [
+"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fartist%2Fjacob-banks-entradas%2F919003&subId1=madrid"
+],
+"genre": "jazz"
+},
+"54-ultra": {
+"name": "54 ULTRA",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=620317&u=https%3A%2F%2Ffeverup.com%2Fm%2F620317%2Fen&subId1=madrid&intsrc=CATF_15532"
+],
+"genre": "electronic"
+},
+"alcala-norte": {
+"name": "Alcalá Norte",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=531094&u=https%3A%2F%2Ffeverup.com%2Fm%2F531094%2Fen&subId1=madrid&intsrc=CATF_15532"
+],
+"genre": "urban"
+},
+"el-sonido-de-motown": {
+"name": "El Sonido de Motown",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&clickref=madrid&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-motown-madrid-SNA576SNA576SP01%2F"
+],
+"genre": "tribute"
 }
 }

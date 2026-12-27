@@ -361,7 +361,7 @@
 },
 "W|en|Antonio Sánchez (drummer)": {
 "q": "Q605011",
-"_t": 1792587067.3015165
+"_t": 1798315332.3273036
 },
 "L|Q61946839": [
 "jazz drummer",
@@ -705,7 +705,7 @@
 },
 "W|en|Binomio de Oro de América": {
 "q": "Q4914497",
-"_t": 1792637047.3631148
+"_t": 1798318506.9525013
 },
 "L|Q1574985": [
 "vallenato",
@@ -725,11 +725,11 @@
 "vallenato"
 ],
 "image": "",
-"_t": 1792637047.9634106
+"_t": 1798318507.3221781
 },
 "W|en|Black Coffee (DJ)": {
 "q": "Q16215736",
-"_t": 1792637051.29196
+"_t": 1798318510.8207498
 },
 "L|Q183945": [
 "productor discográfico",
@@ -762,11 +762,11 @@
 "música house"
 ],
 "image": "Black Coffee perfoming at Hï Ibiza in June 2018.jpg",
-"_t": 1792637052.2459838
+"_t": 1798318511.2197962
 },
 "W|es|Blue Angel (banda)": {
 "q": "Q2497276",
-"_t": 1792637065.2420547
+"_t": 1798319869.309619
 },
 "L|Q203720": [
 "rockabilly",
@@ -786,11 +786,11 @@
 "rockabilly"
 ],
 "image": "",
-"_t": 1792637065.7314267
+"_t": 1798319869.5732305
 },
 "W|en|Bresh": {
 "q": "Q111200133",
-"_t": 1792637075.365326
+"_t": 1798319885.7234256
 },
 "L|Q2252262": [
 "rapper",
@@ -825,7 +825,7 @@
 "hip-hop"
 ],
 "image": "Bresh a Sanremo 2026 (headshot).tif",
-"_t": 1792637076.1610765
+"_t": 1798319886.0234172
 },
 "_seen|bresh": [
 "Q111200133"
@@ -845,15 +845,15 @@
 "occupation": [],
 "genre": [],
 "image": "",
-"_t": 1792637077.0216777
+"_t": 1798319886.6110172
 },
 "S|bresh": {
 "n": 1,
-"_t": 1792637077.2893436
+"_t": 1798319886.9190714
 },
 "W|en|Brujeria (band)": {
 "q": "Q795030",
-"_t": 1792637078.6074204
+"_t": 1798319888.241804
 },
 "L|Q483251": [
 "death metal",
@@ -885,18 +885,18 @@
 "groove metal"
 ],
 "image": "Sziget festival 2009 - Brujeria.jpg",
-"_t": 1792637079.3564785
+"_t": 1798319888.8343716
 },
 "_seen|brujeria": [
 "Q795030"
 ],
 "S|brujeria": {
 "n": 1,
-"_t": 1792637079.9649649
+"_t": 1798319889.4678001
 },
 "W|en|Camela": {
 "q": "Q2934725",
-"_t": 1792637093.2521522
+"_t": 1798319913.5040817
 },
 "L|Q30902501": [
 "tecno-rumba",
@@ -916,7 +916,7 @@
 "tecnorumba"
 ],
 "image": "Camelaenelpalau.jpg",
-"_t": 1792637093.716029
+"_t": 1798319913.8825037
 },
 "_seen|camela": [
 "Q2934725"
@@ -936,7 +936,7 @@
 "occupation": [],
 "genre": [],
 "image": "",
-"_t": 1792637094.4924448
+"_t": 1798319914.455751
 },
 "L|Q11879590": [
 "nombre femenino",
@@ -953,7 +953,7 @@
 "occupation": [],
 "genre": [],
 "image": "",
-"_t": 1792637094.956929
+"_t": 1798319914.7260182
 },
 "L|Q8502": [
 "mountain",
@@ -970,15 +970,15 @@
 "occupation": [],
 "genre": [],
 "image": "",
-"_t": 1792637095.7819626
+"_t": 1798319915.3055992
 },
 "S|camela": {
 "n": 1,
-"_t": 1792637095.7837389
+"_t": 1798319915.3057737
 },
 "W|es|Capullo de Jerez": {
 "q": "Q5748713",
-"_t": 1792637102.8734512
+"_t": 1798319926.7075784
 },
 "L|Q51374880": [
 "cantaor",
@@ -998,11 +998,11 @@
 ],
 "genre": [],
 "image": "Navidad 2021 JerezFra -IMG 20211228 190127.jpg",
-"_t": 1792637103.3711114
+"_t": 1798319926.9558735
 },
 "W|en|Carlos Sadness": {
 "q": "Q6127106",
-"_t": 1792639402.6729796
+"_t": 1798321797.5386245
 },
 "E|Q6127106": {
 "qid": "Q6127106",
@@ -1020,11 +1020,11 @@
 ],
 "genre": [],
 "image": "Carlos Sadness in concert at Monopol Music Festival 03 (cropped).jpg",
-"_t": 1792639403.0654912
+"_t": 1798321797.9123497
 },
 "W|en|Carmen Linares": {
 "q": "Q447989",
-"_t": 1792639405.6723516
+"_t": 1798321803.6984973
 },
 "E|Q447989": {
 "qid": "Q447989",
@@ -1049,11 +1049,11 @@
 "flamenco"
 ],
 "image": "Carmen Linares Retrato.jpg",
-"_t": 1792639406.1396015
+"_t": 1798321804.2525578
 },
 "W|en|Catupecu Machu": {
 "q": "Q5054209",
-"_t": 1792639406.783692
+"_t": 1798321826.2193272
 },
 "L|Q20378": [
 "alternative metal",
@@ -1073,11 +1073,11 @@
 "metal alternativo"
 ],
 "image": "Catupecu Machu.jpg",
-"_t": 1792639407.4019032
+"_t": 1798321826.6044307
 },
 "W|en|Chambao": {
 "q": "Q1060648",
-"_t": 1792639409.4426622
+"_t": 1798321840.1288204
 },
 "E|Q1060648": {
 "qid": "Q1060648",
@@ -1093,7 +1093,7 @@
 "flamenco"
 ],
 "image": "Chambao.jpg",
-"_t": 1792639409.8407648
+"_t": 1798321840.5123997
 },
 "_seen|chambao": [
 "Q1060648"
@@ -1109,15 +1109,15 @@
 "occupation": [],
 "genre": [],
 "image": "",
-"_t": 1792639410.3090594
+"_t": 1798321841.018391
 },
 "S|chambao": {
 "n": 1,
-"_t": 1792639410.5961874
+"_t": 1798321841.3012388
 },
 "W|en|Clarent (singer)": {
 "q": "Q137999766",
-"_t": 1792639421.3808312
+"_t": 1798327047.9565625
 },
 "E|Q137999766": {
 "qid": "Q137999766",
@@ -1135,7 +1135,7 @@
 ],
 "genre": [],
 "image": "",
-"_t": 1792639421.6028707
+"_t": 1798327048.2032387
 },
 "_seen|clarent": [
 "Q137999766",
@@ -1156,7 +1156,7 @@
 "occupation": [],
 "genre": [],
 "image": "",
-"_t": 1792639422.3911622
+"_t": 1798327048.805128
 },
 "E|Q136431155": {
 "qid": "Q136431155",
@@ -1176,11 +1176,11 @@
 },
 "S|clarent": {
 "n": 2,
-"_t": 1792639422.9267497
+"_t": 1798327049.1057222
 },
 "W|en|Daniel Casares": {
 "q": "Q61754403",
-"_t": 1792647967.5128546
+"_t": 1798341298.2001286
 },
 "L|Q855091": [
 "guitarist",
@@ -1200,11 +1200,11 @@
 ],
 "genre": [],
 "image": "",
-"_t": 1792647968.0477397
+"_t": 1798341298.4672172
 },
 "W|en|David Bustamante": {
 "q": "Q953172",
-"_t": 1792647971.5429552
+"_t": 1798341312.630736
 },
 "L|Q547137": [
 "pop latino",
@@ -1227,11 +1227,11 @@
 "latin pop"
 ],
 "image": "David Bustamante 2006.jpg",
-"_t": 1792647972.216053
+"_t": 1798341312.911046
 },
 "W|es|Delaossa": {
 "q": "Q109302210",
-"_t": 1792647983.3239396
+"_t": 1798341327.8254285
 },
 "L|Q100493654": [
 "hip-hop musician",
@@ -1255,7 +1255,7 @@
 ],
 "genre": [],
 "image": "",
-"_t": 1792647983.8352475
+"_t": 1798341328.0496242
 },
 "_seen|delaossa": [
 "Q109302210"
@@ -1275,15 +1275,15 @@
 "occupation": [],
 "genre": [],
 "image": "",
-"_t": 1792647984.5994751
+"_t": 1798341328.568568
 },
 "S|delaossa": {
 "n": 1,
-"_t": 1792647984.9024591
+"_t": 1798341328.909441
 },
 "W|en|Descemer Bueno": {
 "q": "Q3024274",
-"_t": 1792647989.59576
+"_t": 1798341334.310321
 },
 "E|Q3024274": {
 "qid": "Q3024274",
@@ -1310,11 +1310,11 @@
 "jazz"
 ],
 "image": "",
-"_t": 1792647989.8883843
+"_t": 1798341334.813079
 },
 "W|es|Diego Amador": {
 "q": "Q19998273",
-"_t": 1792647998.7268233
+"_t": 1798341345.1957119
 },
 "L|Q1327329": [
 "multiinstrumentista",
@@ -1338,7 +1338,7 @@
 ],
 "genre": [],
 "image": "Diego-amador.jpg",
-"_t": 1792647999.3291566
+"_t": 1798341345.5864227
 },
 "W|en|El Chojin": {
 "q": "Q3820716",
@@ -2379,5 +2379,556 @@
 "S|amaral": {
 "n": 1,
 "_t": 1798286678.3502822
+},
+"W|en|54 Ultra": {
+"q": "Q140749932",
+"_t": 1798315273.7490854
+},
+"E|Q140749932": {
+"qid": "Q140749932",
+"label": "54 Ultra",
+"desc": "American musician (born 2000)",
+"instance": [
+"grupo musical",
+"musical group"
+],
+"occupation": [],
+"genre": [],
+"image": "",
+"_t": 1798315273.9995522
+},
+"_seen|54 ultra": [
+"Q140749932"
+],
+"S|54 ultra": {
+"n": 1,
+"_t": 1798315274.5976455
+},
+"W|en|Bullet for My Valentine": {
+"q": "Q485385",
+"_t": 1798319901.858832
+},
+"L|Q4490718": [
+"melodic metalcore",
+"metalcore melódico"
+],
+"L|Q38848": [
+"heavy metal",
+"heavy metal music"
+],
+"L|Q10926": [
+"emo",
+"emo"
+],
+"L|Q377910": [
+"post-hardcore",
+"post-hardcore"
+],
+"L|Q11363": [
+"screamo",
+"screamo"
+],
+"E|Q485385": {
+"qid": "Q485385",
+"label": "Bullet for My Valentine",
+"desc": "Welsh heavy metal band",
+"instance": [
+"grupo musical",
+"musical group"
+],
+"occupation": [],
+"genre": [
+"melodic metalcore",
+"metalcore melódico",
+"heavy metal",
+"heavy metal music",
+"hard rock",
+"hard rock",
+"emo",
+"emo",
+"post-hardcore",
+"post-hardcore",
+"screamo",
+"screamo"
+],
+"image": "Bullet for my valentine.jpg",
+"_t": 1798319902.6881282
+},
+"W|es|Cariñito": {
+"q": "Q21029081",
+"_t": 1798321788.7034473
+},
+"L|Q7171184": [
+"peruvian cumbia",
+"cumbia peruana"
+],
+"E|Q21029081": {
+"qid": "Q21029081",
+"label": "Cariñito",
+"desc": "1979 single by Los Hijos del Sol",
+"instance": [
+"álbum",
+"album",
+"sencillo",
+"single"
+],
+"occupation": [],
+"genre": [
+"peruvian cumbia",
+"cumbia peruana"
+],
+"image": "",
+"_t": 1798321789.1941726
+},
+"_seen|cariñito": [],
+"S|cariñito": {
+"n": 0,
+"_t": 1798321789.708209
+},
+"W|en|Carolina Durante": {
+"q": "Q56318379",
+"_t": 1798321816.6379466
+},
+"L|Q3071": [
+"punk"
+],
+"E|Q56318379": {
+"qid": "Q56318379",
+"label": "Carolina Durante",
+"desc": "Spanish band",
+"instance": [
+"grupo musical",
+"musical group"
+],
+"occupation": [],
+"genre": [
+"punk",
+"indie rock",
+"indie rock",
+"pop rock",
+"pop rock"
+],
+"image": "Carolina Durante Banda de IndiePop IndiRock Madrileña. 12.jpg",
+"_t": 1798321817.3698306
+},
+"W|en|La Cenicienta": {
+"q": "Q3820715",
+"_t": 1798321830.0899177
+},
+"L|Q58483083": [
+"dramatico-musical work",
+"obra dramático-musical"
+],
+"E|Q3820715": {
+"qid": "Q3820715",
+"label": "La Cenicienta",
+"desc": "opera",
+"instance": [
+"dramatico-musical work",
+"obra dramático-musical"
+],
+"occupation": [],
+"genre": [],
+"image": "",
+"_t": 1798321830.5952055
+},
+"_seen|la cenicienta": [],
+"L|Q5398426": [
+"television series",
+"serie de televisión"
+],
+"L|Q182415": [
+"telerrealidad",
+"reality television"
+],
+"E|Q6461628": {
+"qid": "Q6461628",
+"label": "La Cenicienta",
+"desc": "television series",
+"instance": [
+"television series",
+"serie de televisión"
+],
+"occupation": [],
+"genre": [
+"telerrealidad",
+"reality television"
+],
+"image": "",
+"_t": 1798321831.733519
+},
+"L|Q47461344": [
+"written work",
+"obra escrita"
+],
+"E|Q129845809": {
+"qid": "Q129845809",
+"label": "La Cenicienta",
+"desc": "written work by Concha López Narváez",
+"instance": [
+"written work",
+"obra escrita"
+],
+"occupation": [],
+"genre": [],
+"image": "",
+"_t": 1798321832.2584693
+},
+"L|Q3331189": [
+"version, edition or translation",
+"edición, traducción o versión"
+],
+"L|Q699": [
+"fairy tale",
+"cuento de hadas"
+],
+"E|Q50371888": {
+"qid": "Q50371888",
+"label": "La Cenicienta",
+"desc": "",
+"instance": [
+"version, edition or translation",
+"edición, traducción o versión"
+],
+"occupation": [],
+"genre": [
+"fairy tale",
+"cuento de hadas"
+],
+"image": "",
+"_t": 1798321833.386302
+},
+"S|la cenicienta": {
+"n": 0,
+"_t": 1798321833.3874943
+},
+"W|es|Cientocero (EP)": {
+"q": "Q134862117",
+"_t": 1798327037.7895563
+},
+"L|Q169930": [
+"extended play",
+"extended play"
+],
+"E|Q134862117": {
+"qid": "Q134862117",
+"label": "Cientocero",
+"desc": "2008 debut EP by Supersubmarina",
+"instance": [
+"extended play",
+"extended play"
+],
+"occupation": [],
+"genre": [],
+"image": "",
+"_t": 1798327038.341329
+},
+"_seen|cientocero": [],
+"S|cientocero": {
+"n": 0,
+"_t": 1798327038.9137807
+},
+"W|es|Concierto de Año Nuevo de Viena": {
+"q": "Q339152",
+"_t": 1798327067.3877618
+},
+"L|Q11483816": [
+"annual event",
+"evento anual"
+],
+"E|Q339152": {
+"qid": "Q339152",
+"label": "Vienna New Year's Concert",
+"desc": "Concierto que tiene lugar cada año en la mañana del 1 de enero en la Sala Grande",
+"instance": [
+"annual event",
+"evento anual"
+],
+"occupation": [],
+"genre": [
+"classical music",
+"música clásica"
+],
+"image": "The New Years Eve Concert 2013 at The Wiener Musikverein (8336464777).jpg",
+"_t": 1798327067.9318576
+},
+"W|en|Credo (Penderecki)": {
+"q": "Q3002425",
+"_t": 1798335407.0334084
+},
+"E|Q3002425": {
+"qid": "Q3002425",
+"label": "Credo",
+"desc": "large-scale sacred composition for soloists, children's choir, mixed choir and orchestra by Krzysztof Penderecki, completed in 1998",
+"instance": [
+"obra de composición musical",
+"musical work/composition"
+],
+"occupation": [],
+"genre": [],
+"image": "",
+"_t": 1798335407.2607834
+},
+"_seen|credo": [
+"Q16353916",
+"Q15144470"
+],
+"L|Q180268": [
+"góspel",
+"gospel music"
+],
+"E|Q1758041": {
+"qid": "Q1758041",
+"label": "Credo",
+"desc": "2004 studio album by Carola Häggkvist",
+"instance": [
+"álbum",
+"album"
+],
+"occupation": [],
+"genre": [
+"góspel",
+"gospel music"
+],
+"image": "",
+"_t": 1798335408.1134393
+},
+"E|Q104703988": {
+"qid": "Q104703988",
+"label": "Credo",
+"desc": "2019 song by Zivert",
+"instance": [
+"obra de composición musical",
+"musical work/composition"
+],
+"occupation": [],
+"genre": [
+"pop",
+"pop music"
+],
+"image": "",
+"_t": 1798335408.3775847
+},
+"L|Q15095148": [
+"graffiti artist",
+"artista de grafiti"
+],
+"E|Q118848340": {
+"qid": "Q118848340",
+"label": "Credo",
+"desc": "Brasilian graffiti artist",
+"instance": [
+"human",
+"ser humano"
+],
+"occupation": [
+"graffiti artist",
+"artista de grafiti"
+],
+"genre": [],
+"image": "",
+"_t": 1798335408.85292
+},
+"L|Q1065742": [
+"música sacra",
+"religious music"
+],
+"E|Q124291727": {
+"qid": "Q124291727",
+"label": "Credo",
+"desc": "composition by Antonio Carlos Gomes",
+"instance": [
+"obra de composición musical",
+"musical work/composition"
+],
+"occupation": [],
+"genre": [
+"música sacra",
+"religious music"
+],
+"image": "",
+"_t": 1798335409.5674896
+},
+"E|Q1139456": {
+"qid": "Q1139456",
+"label": "Credo",
+"desc": "The Creed as used in the Christian Mass",
+"instance": [],
+"occupation": [],
+"genre": [],
+"image": "Liber choralis S.Leonardi (MCM), CLXX Credo.JPG",
+"_t": 1798335409.8576102
+},
+"E|Q16353916": {
+"qid": "Q16353916",
+"label": "Credo",
+"desc": "Latvian musical group",
+"instance": [
+"grupo musical",
+"musical group"
+],
+"occupation": [],
+"genre": [],
+"image": "",
+"_t": 1798335410.1382325
+},
+"L|Q10429667": [
+"car brand",
+"marca de automóviles"
+],
+"E|Q869612": {
+"qid": "Q869612",
+"label": "Credo",
+"desc": "Hungarian bus and coach brand",
+"instance": [
+"car brand",
+"marca de automóviles"
+],
+"occupation": [],
+"genre": [],
+"image": "Busexpo 2016, Zsámbék, 58.jpg",
+"_t": 1798335410.635227
+},
+"E|Q15144470": {
+"qid": "Q15144470",
+"label": "Credo",
+"desc": "Hungarian musical group",
+"instance": [
+"grupo musical",
+"musical group"
+],
+"occupation": [],
+"genre": [],
+"image": "",
+"_t": 1798335411.200823
+},
+"L|Q142714": [
+"card game",
+"juego de naipes"
+],
+"E|Q3696907": {
+"qid": "Q3696907",
+"label": "Credo",
+"desc": "strategy card game for 2–5 players designed by Chris V. Gidlow; first published by Chaosium in 1993",
+"instance": [
+"card game",
+"juego de naipes"
+],
+"occupation": [],
+"genre": [],
+"image": "",
+"_t": 1798335411.7213676
+},
+"L|Q1685451": [
+"student society",
+"organización estudiantil"
+],
+"E|Q10461254": {
+"qid": "Q10461254",
+"label": "Credo",
+"desc": "Swedish Christian student society",
+"instance": [
+"student society",
+"organización estudiantil"
+],
+"occupation": [],
+"genre": [],
+"image": "",
+"_t": 1798335412.1892986
+},
+"L|Q8361": [
+"baroque music",
+"música del barroco"
+],
+"E|Q5183805": {
+"qid": "Q5183805",
+"label": "Credo",
+"desc": "Composition by Antonio Vivaldi",
+"instance": [
+"obra de composición musical",
+"musical work/composition"
+],
+"occupation": [],
+"genre": [
+"baroque music",
+"música del barroco",
+"música sacra",
+"religious music"
+],
+"image": "Antonio Vivaldi, Credo, RV 591.png",
+"_t": 1798335412.758571
+},
+"E|Q5183807": {
+"qid": "Q5183807",
+"label": "Credo",
+"desc": "album by The Human League",
+"instance": [
+"álbum",
+"album"
+],
+"occupation": [],
+"genre": [
+"synth-pop",
+"synth pop"
+],
+"image": "",
+"_t": 1798335413.0139468
+},
+"S|credo": {
+"n": 2,
+"_t": 1798335413.0142295
+},
+"W|en|Dante Spinetta": {
+"q": "Q8353804",
+"_t": 1798341301.1846638
+},
+"L|Q877693": [
+"rap rock",
+"rap rock"
+],
+"L|Q255406": [
+"jazz rap",
+"jazz rap"
+],
+"L|Q164444": [
+"funk",
+"funk"
+],
+"L|Q45981": [
+"rhythm and blues",
+"rhythm and blues"
+],
+"E|Q8353804": {
+"qid": "Q8353804",
+"label": "Dante Spinetta",
+"desc": "Argentine musician",
+"instance": [
+"human",
+"ser humano"
+],
+"occupation": [
+"cantante",
+"singer",
+"compositor",
+"composer",
+"guitarist",
+"guitarrista",
+"rapper",
+"rapero"
+],
+"genre": [
+"hiphop",
+"hip-hop",
+"rap rock",
+"rap rock",
+"jazz rap",
+"jazz rap",
+"funk",
+"funk",
+"rhythm and blues",
+"rhythm and blues"
+],
+"image": "Dante Spinetta.jpg",
+"_t": 1798341301.8849456
 }
 }
