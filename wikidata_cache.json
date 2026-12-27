@@ -3002,5 +3002,106 @@
 "genre": [],
 "image": "DreadMarLUNAPARK.jpg",
 "_t": 1798345954.5425296
+},
+"W|en|Amble (band)": {
+"q": "Q133883573",
+"_t": 1798353665.2307634
+},
+"L|Q7482056": [
+"irish folk music",
+"música tradicional irlandesa"
+],
+"L|Q1378776": [
+"música de irlanda",
+"music of ireland"
+],
+"E|Q133883573": {
+"qid": "Q133883573",
+"label": "Amble",
+"desc": "Irish band",
+"instance": [
+"grupo musical",
+"musical group"
+],
+"occupation": [],
+"genre": [
+"irish folk music",
+"música tradicional irlandesa",
+"música de irlanda",
+"music of ireland"
+],
+"image": "",
+"_t": 1798353665.746516
+},
+"_seen|amble": [
+"Q133883573"
+],
+"E|Q37029145": {
+"qid": "Q37029145",
+"label": "Amble",
+"desc": "family name",
+"instance": [
+"apellido",
+"family name"
+],
+"occupation": [],
+"genre": [],
+"image": "",
+"_t": 1798353666.2878072
+},
+"L|Q7433680": [
+"science fiction fanzine",
+"fanzine de ciencia ficción"
+],
+"E|Q115866778": {
+"qid": "Q115866778",
+"label": "Amble",
+"desc": "science fiction fanzine",
+"instance": [
+"science fiction fanzine",
+"fanzine de ciencia ficción"
+],
+"occupation": [],
+"genre": [],
+"image": "",
+"_t": 1798353666.7465856
+},
+"L|Q3957": [
+"town",
+"villa"
+],
+"E|Q1940839": {
+"qid": "Q1940839",
+"label": "Amble",
+"desc": "town and seaport in the civil parish of Amble by the Sea, on the North Sea coast of Northumberland, England",
+"instance": [
+"town",
+"villa"
+],
+"occupation": [],
+"genre": [],
+"image": "Amble Harbour, Northumberland.jpg",
+"_t": 1798353667.3616936
+},
+"L|Q754659": [
+"aire",
+"horse gait"
+],
+"E|Q6434853": {
+"qid": "Q6434853",
+"label": "amble",
+"desc": "horse gait",
+"instance": [
+"aire",
+"horse gait"
+],
+"occupation": [],
+"genre": [],
+"image": "Lima Peruvian Paso 0083.jpg",
+"_t": 1798353667.8526955
+},
+"S|amble": {
+"n": 1,
+"_t": 1798353668.15877
 }
 }

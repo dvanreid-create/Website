@@ -373,7 +373,11 @@
 },
 "wisin": {
 "name": "Wisin",
-"mles": 0.0
+"mles": 0.0,
+"links": [
+"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Fwisin-entradas%2F1939180676&subId1=madrid"
+],
+"genre": "urban"
 },
 "sara-hebe": {
 "name": "Sara Hebe",
@@ -5003,7 +5007,7 @@
 "name": "Concierto de Año Nuevo",
 "mles": 0.0,
 "links": [
-"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&clickref=madrid&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-concierto-de-ano-nuevo-madrid-SNA462SNA462SP01%2F"
+"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&clickref=madrid&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fteatro%2Fentradas-concierto-de-ano-nuevo-madrid-19122191221293%2F"
 ],
 "genre": "classical"
 },
@@ -6038,7 +6042,7 @@
 "name": "Warcry",
 "mles": 0.0,
 "links": [
-"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&clickref=madrid&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-warcry-xxv-anivrsario-madrid%2F"
+"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Fwarcry-xxv-aniversario-entradas%2F1814603154&subId1=madrid"
 ],
 "genre": "rock"
 },
@@ -6078,7 +6082,7 @@
 "name": "Mon Laferte",
 "mles": 0.0,
 "links": [
-"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Fmon-laferte-tickets%2F1776378129%3Flanguage%3Den-us&subId1=madrid"
+"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Fmon-laferte-entradas%2F1776378129&subId1=madrid"
 ],
 "genre": "pop"
 },
@@ -6111,7 +6115,7 @@
 "mles": 0.0,
 "links": [
 "https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Fmuse-the-wow-signal-europa-tour-entradas%2F1731131423&subId1=madrid",
-"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&clickref=madrid&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-muse-the-wow-signal-europa-tour-madrid%2F"
+"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Fmuse-the-wow-signal-europa-tour-entradas%2F398294606&subId1=madrid"
 ],
 "genre": "rock"
 },
@@ -6135,7 +6139,9 @@
 "name": "TINI",
 "mles": 0.0,
 "links": [
-"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fartist%2Ftini-entradas%2F1149343&subId1=madrid"
+"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Ftini-entradas%2F1010239455&subId1=madrid",
+"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Ftini-entradas%2F324277370&subId1=madrid",
+"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Ftini-entradas%2F616927441&subId1=madrid"
 ],
 "genre": "pop"
 },
@@ -6167,7 +6173,7 @@
 "name": "Jacob Banks",
 "mles": 0.0,
 "links": [
-"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fartist%2Fjacob-banks-entradas%2F919003&subId1=madrid"
+"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Fjacob-banks-entradas%2F10773827&subId1=madrid"
 ],
 "genre": "jazz"
 },
@@ -6235,5 +6241,173 @@
 "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=873736&u=https%3A%2F%2Ffeverup.com%2Fm%2F873736&intsrc=CATF_15532"
 ],
 "genre": "mixed"
+},
+"paulo-londra": {
+"name": "Paulo Londra",
+"mles": 0.0,
+"links": [
+"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Fpaulo-londra-entradas%2F506702545&subId1=madrid"
+],
+"genre": "urban"
+},
+"lagos": {
+"name": "LAGOS",
+"mles": 0.0,
+"links": [
+"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Flagos-entradas%2F1827842498&subId1=madrid"
+],
+"genre": "pop"
+},
+"michael-schenker-msg": {
+"name": "Michael Schenker MSG",
+"mles": 0.0,
+"links": [
+"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Fmichael-schenker-msg-entradas%2F904852931&subId1=madrid"
+],
+"genre": "rock"
+},
+"squeeze": {
+"name": "Squeeze",
+"mles": 0.0,
+"links": [
+"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Fsqueeze-entradas%2F1904161414&subId1=madrid"
+],
+"genre": "rock"
+},
+"mono": {
+"name": "MONO",
+"mles": 0.0,
+"links": [
+"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Fmono-entradas%2F1647042315&subId1=madrid"
+],
+"genre": "rock"
+},
+"amble": {
+"name": "AMBLE",
+"mles": 0.0,
+"links": [
+"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Famble-europe-2027-entradas%2F440505152&subId1=madrid"
+],
+"genre": "rock"
+},
+"reality": {
+"name": "Reality",
+"mles": 0.0,
+"links": [
+"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Freality-entradas%2F2032938187&subId1=madrid"
+],
+"genre": "rock"
+},
+"bullet-for-my-valentine": {
+"name": "Bullet For My Valentine",
+"mles": 0.0,
+"links": [
+"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Fbullet-for-my-valentine-entradas%2F1124423229&subId1=madrid"
+],
+"genre": "rock"
+},
+"que-arda-madrid": {
+"name": "¡Que Arda Madrid!",
+"mles": 0.0,
+"links": [
+"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Fque-arda-madrid-entradas%2F737786198&subId1=madrid"
+],
+"genre": "rock"
+},
+"the-warning": {
+"name": "The Warning",
+"mles": 0.0,
+"links": [
+"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Fthe-warning-everythings-falling-world-tour-entradas%2F664115608&subId1=madrid"
+],
+"genre": "rock"
+},
+"manowar": {
+"name": "Manowar",
+"mles": 0.0,
+"links": [
+"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Fmanowar-entradas%2F279261456&subId1=madrid"
+],
+"genre": "rock"
+},
+"maceo-plex": {
+"name": "Maceo Plex",
+"mles": 0.0,
+"links": [
+"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Fhivernacle-pop-up-club-madrid--maceo-plex-3001-entradas%2F1376098113&subId1=madrid"
+],
+"genre": "electronic"
+},
+"premier": {
+"name": "Premier",
+"mles": 0.0,
+"links": [
+"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Fpremier-entradas%2F396409940&subId1=madrid"
+],
+"genre": "mixed"
+},
+"hivernacle-pop-up-club-x-unreleased": {
+"name": "Hivernacle Pop Up Club x UNRELEASED",
+"mles": 0.0,
+"links": [
+"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Fhivernacle-pop-up-club-madrid-x-unreleased-entradas%2F15576487&subId1=madrid"
+],
+"genre": "electronic"
+},
+"la-zowi": {
+"name": "La Zowi",
+"mles": 0.0,
+"links": [
+"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Fla-zowi-entradas%2F1101192042&subId1=madrid"
+],
+"genre": "urban"
+},
+"aniversario-fulanita-de-tal": {
+"name": "Aniversario Fulanita de Tal",
+"mles": 0.0,
+"links": [
+"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Faniversario-fulanita-de-tal-entradas%2F63338120&subId1=madrid"
+],
+"genre": "electronic"
+},
+"de-la-ghetto": {
+"name": "De la Ghetto",
+"mles": 0.0,
+"links": [
+"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Fde-la-ghetto-entradas%2F996446580&subId1=madrid"
+],
+"genre": "urban"
+},
+"kaleo": {
+"name": "KALEO",
+"mles": 0.0,
+"links": [
+"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Fkaleo-way-down-we-go-tour-entradas%2F341955781&subId1=madrid"
+],
+"genre": "rock"
+},
+"ii-concierto-universitario-de-ano-nuevo": {
+"name": "II Concierto Universitario de Año Nuevo",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&clickref=madrid&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-ii-concierto-universitario-de-ano-nuevo-madrid-62578625782054%2F"
+],
+"genre": "classical"
+},
+"xxvi-gran-gala-solidaria-zarzuela-de-ano-nuevo": {
+"name": "XXVI Gran Gala Solidaria Zarzuela de Año Nuevo",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&clickref=madrid&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-xxvi-gran-gala-solidaria-zarzuela-de-ano-nuevo-madrid-62329623291868%2F"
+],
+"genre": "classical"
+},
+"la-noche-de-cadena-100": {
+"name": "La Noche de Cadena 100",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&clickref=madrid&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-la-noche-de-cadena-100-madrid-2027-03-20%2F"
+],
+"genre": "pop"
 }
 }
