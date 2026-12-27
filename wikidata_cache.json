@@ -3103,5 +3103,164 @@
 "S|amble": {
 "n": 1,
 "_t": 1798353668.15877
+},
+"W|en|Aespa": {
+"q": "Q100877982",
+"_t": 1798385863.1323082
+},
+"L|Q213665": [
+"k-pop",
+"k-pop"
+],
+"E|Q100877982": {
+"qid": "Q100877982",
+"label": "",
+"desc": "South Korean musical group",
+"instance": [
+"grupo musical",
+"musical group"
+],
+"occupation": [],
+"genre": [
+"k-pop",
+"k-pop"
+],
+"image": "Aespa 01.jpg",
+"_t": 1798385863.882332
+},
+"_seen|aespa": [
+"Q100877982"
+],
+"L|Q3744870": [
+"township"
+],
+"L|Q51049922": [
+"village",
+"küla"
+],
+"E|Q2010706": {
+"qid": "Q2010706",
+"label": "Aespa",
+"desc": "township in Kohila Rural Municipality, Rapla County, Estonia",
+"instance": [
+"township",
+"village",
+"küla"
+],
+"occupation": [],
+"genre": [],
+"image": "Aespa.JPG",
+"_t": 1798385864.9023995
+},
+"L|Q4167410": [
+"wikimedia disambiguation page",
+"página de desambiguación de wikimedia"
+],
+"E|Q101252125": {
+"qid": "Q101252125",
+"label": "Aespa",
+"desc": "Wikimedia disambiguation page",
+"instance": [
+"wikimedia disambiguation page",
+"página de desambiguación de wikimedia"
+],
+"occupation": [],
+"genre": [],
+"image": "",
+"_t": 1798385865.412468
+},
+"S|aespa": {
+"n": 1,
+"_t": 1798385865.7325702
+},
+"W|en|Amorphis": {
+"q": "Q474169",
+"_t": 1798387738.20517
+},
+"L|Q484344": [
+"metal progresivo",
+"progressive metal"
+],
+"L|Q484179": [
+"folk metal",
+"folk metal"
+],
+"L|Q253918": [
+"melodic death metal",
+"death metal melódico"
+],
+"L|Q2089511": [
+"death-doom",
+"death/doom"
+],
+"E|Q474169": {
+"qid": "Q474169",
+"label": "Amorphis",
+"desc": "Finnish progressive metal band",
+"instance": [
+"grupo musical",
+"musical group"
+],
+"occupation": [],
+"genre": [
+"metal progresivo",
+"progressive metal",
+"folk metal",
+"folk metal",
+"melodic death metal",
+"death metal melódico",
+"death-doom",
+"death/doom"
+],
+"image": "Amorphis 032008 024.jpg",
+"_t": 1798387738.9098134
+},
+"_seen|amorphis": [
+"Q474169"
+],
+"L|Q7725634": [
+"obra literaria",
+"literary work"
+],
+"L|Q27801": [
+"non-fiction literature",
+"literatura de no ficción"
+],
+"L|Q56313250": [
+"music literature"
+],
+"E|Q97202211": {
+"qid": "Q97202211",
+"label": "Amorphis",
+"desc": "non-fiction work by Markus Laakso",
+"instance": [
+"obra literaria",
+"literary work"
+],
+"occupation": [],
+"genre": [
+"non-fiction literature",
+"literatura de no ficción",
+"music literature"
+],
+"image": "",
+"_t": 1798387740.0372534
+},
+"E|Q31088837": {
+"qid": "Q31088837",
+"label": "Amorphis",
+"desc": "single by Amorphis",
+"instance": [
+"sencillo",
+"single"
+],
+"occupation": [],
+"genre": [],
+"image": "",
+"_t": 1798387740.3092203
+},
+"S|amorphis": {
+"n": 1,
+"_t": 1798387740.5525055
 }
 }

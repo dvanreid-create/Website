@@ -3,7 +3,7 @@
 "name": "Sergio Dalma",
 "mles": 62.0,
 "links": [
-"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&clickref=madrid&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fbio%2Fsergio-dalma%2Fentradas%2F"
+"https://www.taquilla.com/entradas/sergio-dalma?t10id=1000800&t10d=2027-01-30"
 ],
 "genre": "pop"
 },
@@ -13,7 +13,11 @@
 },
 "carlos-sadness": {
 "name": "Carlos Sadness",
-"mles": 0.0
+"mles": 0.0,
+"links": [
+"https://www.theproject.es/es/carlos-sadness-31216"
+],
+"genre": "rock"
 },
 "delaossa": {
 "name": "Delaossa",
@@ -857,7 +861,11 @@
 },
 "macaco": {
 "name": "Macaco",
-"mles": 0.0
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=652054&u=https%3A%2F%2Ffeverup.com%2Fm%2F652054&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "mixed"
 },
 "hybrid-park": {
 "name": "Hybrid Park",
@@ -881,7 +889,11 @@
 },
 "obk": {
 "name": "OBK",
-"mles": 79.8
+"mles": 79.8,
+"links": [
+"https://entradas.crashmusic.es/event/concierto-obk-barcelona-sant-jordi-club-miercoles-30-de-diciembre-2026"
+],
+"genre": "pop"
 },
 "rafa-pons": {
 "name": "Rafa Pons",
@@ -1738,9 +1750,9 @@
 "name": "Carlos Ares",
 "mles": 49.4,
 "links": [
-"https://paris15.es/event/carlos-ares/"
+"https://www.awin1.com/cread.php?awinmid=24761&awinaffid=2958081&clickref=barcelona&ued=https%3A%2F%2Fwww.entradas.com%2Fevent%2Fcarlos-ares-sant-jordi-club-21229231%2F"
 ],
-"genre": "pop"
+"genre": "rock"
 },
 "kinky-bwoy": {
 "name": "Kinky Bwoy",
@@ -5010,7 +5022,7 @@
 "name": "Concierto de Año Nuevo",
 "mles": 0.0,
 "links": [
-"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&clickref=madrid&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fteatro%2Fentradas-concierto-de-ano-nuevo-madrid-19122191221293%2F"
+"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&clickref=barcelona&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-concierto-de-ano-nuevo-del-gran-teatre-del-liceu-todos-575575KBN42%2F"
 ],
 "genre": "classical"
 },
@@ -5691,7 +5703,7 @@
 "name": "Los Enemigos",
 "mles": 0.0,
 "links": [
-"https://www.bandsintown.com/e/108245594"
+"https://dice.fm/event/53lvo8-los-enemigos-8th-jan-sala-apolo-barcelona-tickets"
 ],
 "genre": "rock"
 },
@@ -5739,7 +5751,7 @@
 "name": "Editors",
 "mles": 0.0,
 "links": [
-"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=601756&u=https%3A%2F%2Ffeverup.com%2Fm%2F601756%2Fen&subId1=madrid&intsrc=CATF_15532"
+"https://entrees.es/evento/ext/editors-en-razzmatazz-barcelona-2027-entradas"
 ],
 "genre": "rock"
 },
@@ -6142,9 +6154,7 @@
 "name": "TINI",
 "mles": 0.0,
 "links": [
-"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Ftini-entradas%2F1010239455&subId1=madrid",
-"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Ftini-entradas%2F324277370&subId1=madrid",
-"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Ftini-entradas%2F616927441&subId1=madrid"
+"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fartist%2Ftini-entradas%2F1149343&subId1=barcelona"
 ],
 "genre": "pop"
 },
@@ -6281,7 +6291,7 @@
 "name": "MONO",
 "mles": 0.0,
 "links": [
-"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Fmono-entradas%2F1647042315&subId1=madrid"
+"https://www.rebeltickets.es/artist/mono"
 ],
 "genre": "rock"
 },
@@ -6305,7 +6315,7 @@
 "name": "Bullet For My Valentine",
 "mles": 0.0,
 "links": [
-"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Fbullet-for-my-valentine-entradas%2F1124423229&subId1=madrid"
+"https://route.resurrectionfest.es"
 ],
 "genre": "rock"
 },
@@ -6452,5 +6462,399 @@
 "https://www.malagaentradas.com/?entradas=mannarino&provincia=m%C3%A1laga&cpro=29&eid=3825"
 ],
 "genre": "pop"
+},
+"villancicos-navidenos": {
+"name": "Villancicos Navideños",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=651698&u=https%3A%2F%2Ffeverup.com%2Fm%2F651698&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "classical"
+},
+"concierto-de-musica-clasica": {
+"name": "Concierto de música clásica",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=317373&u=https%3A%2F%2Ffeverup.com%2Fm%2F317373&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "classical"
+},
+"afro-latin-jam-all-stars": {
+"name": "Afro Latin Jam All Stars",
+"mles": 0.0,
+"links": [
+"https://entradas.conciertos.club/es/events/afro-latin-jam-all-stars-en-marula-cafe"
+],
+"genre": "mixed"
+},
+"the-velvet-trio-blanca-funes": {
+"name": "The Velvet Trio & Blanca Funes",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=615262&u=https%3A%2F%2Ffeverup.com%2Fm%2F615262&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "jazz"
+},
+"solo-chopin": {
+"name": "Solo Chopin",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=384883&u=https%3A%2F%2Ffeverup.com%2Fm%2F384883&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "classical"
+},
+"concierto-de-navidad-y-ano-nuevo": {
+"name": "Concierto de Navidad y Año Nuevo",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=818969&u=https%3A%2F%2Ffeverup.com%2Fm%2F818969&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "classical"
+},
+"katia-valente-giovanni-ghizzani": {
+"name": "Katia Valente & Giovanni Ghizzani",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=596314&u=https%3A%2F%2Ffeverup.com%2Fm%2F596314&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "tribute"
+},
+"dalvis-band": {
+"name": "Dalvis Band",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=779270&u=https%3A%2F%2Ffeverup.com%2Fm%2F779270&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "tribute"
+},
+"lo-mejor-de-ennio-morricone": {
+"name": "Lo Mejor de Ennio Morricone",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=471658&u=https%3A%2F%2Ffeverup.com%2Fm%2F471658&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "classical"
+},
+"tributo-a-ariana-grande": {
+"name": "Tributo a Ariana Grande",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=784738&u=https%3A%2F%2Ffeverup.com%2Fm%2F784738&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "tribute"
+},
+"solo-piano": {
+"name": "Solo Piano",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=384885&u=https%3A%2F%2Ffeverup.com%2Fm%2F384885&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "classical"
+},
+"tributo-a-taylor-swift": {
+"name": "Tributo a Taylor Swift",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=139021&u=https%3A%2F%2Ffeverup.com%2Fm%2F139021&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "tribute"
+},
+"el-senor-de-los-anillos": {
+"name": "El Señor de los Anillos",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=524095&u=https%3A%2F%2Ffeverup.com%2Fm%2F524095&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "classical"
+},
+"coldplay-vs-imagine-dragons": {
+"name": "Coldplay vs. Imagine Dragons",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=394591&u=https%3A%2F%2Ffeverup.com%2Fm%2F394591&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "tribute"
+},
+"las-cuatro-estaciones-de-vivaldi": {
+"name": "Las Cuatro Estaciones de Vivaldi",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=459120&u=https%3A%2F%2Ffeverup.com%2Fm%2F459120&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "classical"
+},
+"cultum-mortis": {
+"name": "Cultum Mortis",
+"mles": 0.0,
+"links": [
+"https://entradas.conciertos.club/en/events/cultum-mortis-liturgia-sala-dosrombos"
+],
+"genre": "rock"
+},
+"tributo-a-hans-zimmer": {
+"name": "Tributo a Hans Zimmer",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=405688&u=https%3A%2F%2Ffeverup.com%2Fm%2F405688&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "tribute"
+},
+"tributo-a-metallica": {
+"name": "Tributo a Metallica",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=250017&u=https%3A%2F%2Ffeverup.com%2Fm%2F250017&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "tribute"
+},
+"tributo-a-marvin-gaye": {
+"name": "Tributo a Marvin Gaye",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=647491&u=https%3A%2F%2Ffeverup.com%2Fm%2F647491&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "jazz"
+},
+"queen-vs-abba": {
+"name": "Queen vs. ABBA",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=641347&u=https%3A%2F%2Ffeverup.com%2Fm%2F641347&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "tribute"
+},
+"tributo-a-joe-hisaishi": {
+"name": "Tributo a Joe Hisaishi",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=322602&u=https%3A%2F%2Ffeverup.com%2Fm%2F322602&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "tribute"
+},
+"tributo-a-joan-manuel-serrat": {
+"name": "Tributo a Joan Manuel Serrat",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=254810&u=https%3A%2F%2Ffeverup.com%2Fm%2F254810&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "tribute"
+},
+"la-ley-innata": {
+"name": "La Ley Innata",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=652201&u=https%3A%2F%2Ffeverup.com%2Fm%2F652201&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "tribute"
+},
+"lo-mejor-de-los-80": {
+"name": "Lo Mejor de los 80",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=126750&u=https%3A%2F%2Ffeverup.com%2Fm%2F126750&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "tribute"
+},
+"coldplay-imagine-dragons": {
+"name": "Coldplay & Imagine Dragons",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=272010&u=https%3A%2F%2Ffeverup.com%2Fm%2F272010&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "tribute"
+},
+"martin-kohlstedt": {
+"name": "Martin Kohlstedt",
+"mles": 0.0,
+"links": [
+"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Fmartin-kohlstedt-entradas%2F1915729380&subId1=barcelona"
+],
+"genre": "mixed"
+},
+"tributo-a-the-beatles": {
+"name": "Tributo a The Beatles",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=641357&u=https%3A%2F%2Ffeverup.com%2Fm%2F641357&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "tribute"
+},
+"tributo-a-elton-john": {
+"name": "Tributo a Elton John",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=818959&u=https%3A%2F%2Ffeverup.com%2Fm%2F818959&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "tribute"
+},
+"tributo-a-queen": {
+"name": "Tributo a Queen",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=394589&u=https%3A%2F%2Ffeverup.com%2Fm%2F394589&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "tribute"
+},
+"momentos-musicales-de-mozart": {
+"name": "Momentos Musicales de Mozart",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=127977&u=https%3A%2F%2Ffeverup.com%2Fm%2F127977&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "classical"
+},
+"tributo-a-mecano": {
+"name": "Tributo a Mecano",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=257954&u=https%3A%2F%2Ffeverup.com%2Fm%2F257954&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "tribute"
+},
+"lo-mejor-de-hans-zimmer": {
+"name": "Lo Mejor de Hans Zimmer",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=784475&u=https%3A%2F%2Ffeverup.com%2Fm%2F784475&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "tribute"
+},
+"trobar-de-morte": {
+"name": "Trobar de Morte",
+"mles": 0.0,
+"links": [
+"https://entradas.conciertos.club/es/events/trobar-de-morte-en-concierto-upload-barcelona-afterparty-en-undead"
+],
+"genre": "rock"
+},
+"historia-del-pop": {
+"name": "Historia del Pop",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=394483&u=https%3A%2F%2Ffeverup.com%2Fm%2F394483&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "tribute"
+},
+"lo-mejor-de-ludovico-einaudi": {
+"name": "Lo Mejor de Ludovico Einaudi",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=551008&u=https%3A%2F%2Ffeverup.com%2Fm%2F551008&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "tribute"
+},
+"viva-suecia": {
+"name": "Viva Suecia",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=531128&u=https%3A%2F%2Ffeverup.com%2Fm%2F531128&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "rock"
+},
+"inigo-quintero": {
+"name": "Íñigo Quintero",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=636034&u=https%3A%2F%2Ffeverup.com%2Fm%2F636034&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "pop"
+},
+"lluna-plena": {
+"name": "Lluna Plena",
+"mles": 0.0,
+"links": [
+"https://entradas.conciertos.club/events/lluna-plena-concert-presentacio-per-si-no-ho-sabies"
+],
+"genre": "rock"
+},
+"queen-vs-the-beatles": {
+"name": "Queen vs. The Beatles",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=656826&u=https%3A%2F%2Ffeverup.com%2Fm%2F656826&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "tribute"
+},
+"ed-sheeran-vs-coldplay": {
+"name": "Ed Sheeran vs. Coldplay",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=592334&u=https%3A%2F%2Ffeverup.com%2Fm%2F592334&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "tribute"
+},
+"queen-abba": {
+"name": "Queen & ABBA",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=144439&u=https%3A%2F%2Ffeverup.com%2Fm%2F144439&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "tribute"
+},
+"hard-gz": {
+"name": "Hard GZ",
+"mles": 0.0,
+"links": [
+"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Fhard-gz-entradas%2F445631577&subId1=barcelona"
+],
+"genre": "urban"
+},
+"orden-ogan": {
+"name": "Orden Ogan",
+"mles": 0.0,
+"links": [
+"https://getrock.es/ordenogan2027/"
+],
+"genre": "rock"
+},
+"kase-o": {
+"name": "Kase.O",
+"mles": 0.0,
+"links": [
+"https://www.enterticket.es/eventos/kase-o-camisa-de-fuerza-barcelona-571709",
+"https://www.enterticket.es/eventos/kase-o-camisa-de-fuerza-barcelona-2a-fecha-406924"
+],
+"genre": "urban"
+},
+"aespa": {
+"name": "aespa",
+"mles": 0.0,
+"links": [
+"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Faespa-live-tour--synk--complaexity--in-barcelona-entradas%2F1901386458&subId1=barcelona"
+],
+"genre": "pop"
+},
+"whitechapel": {
+"name": "Whitechapel",
+"mles": 0.0,
+"links": [
+"https://seatpick.com/es/entradas-whitechapel-barcelona-razzmatazz-2/evento/471911"
+],
+"genre": "rock"
+},
+"amorphis": {
+"name": "Amorphis",
+"mles": 0.0,
+"links": [
+"https://www.madnesslive.es/es/conciertos-en-barcelona/1998-comprar-entrada-amorphis-insomnium-unto-others-barcelona.html"
+],
+"genre": "rock"
+},
+"siloe": {
+"name": "Siloé",
+"mles": 0.0,
+"links": [
+"https://www.stubhub.ie/siloe-tickets-barcelona-sant-jordi-club-12-2-2027/event/107690316/",
+"https://www.jacksonlive.es/concierto/concierto-de-siloe-en-barcelona-13-de-febrero"
+],
+"genre": "rock"
+},
+"tributo-a-phil-collins": {
+"name": "Tributo a Phil Collins",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=126750&u=https%3A%2F%2Ffeverup.com%2Fm%2F126750&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "tribute"
 }
 }
