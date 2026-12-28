@@ -739,7 +739,7 @@
 "name": "La Juan Román",
 "mles": 59.3,
 "links": [
-"https://conciertos.club/malaga/locales/sala-marte"
+"https://entradas.conciertos.club/es/events/la-juan-roman-cumbia-en-malaga-malaga"
 ],
 "genre": "rock"
 },
@@ -1766,7 +1766,7 @@
 "name": "Kinky Bwoy",
 "mles": 61.7,
 "links": [
-"https://conciertos.club/malaga/conciertos/127861-kinky-bwoy"
+"https://conciertos.club/malaga/locales/sala-marte"
 ],
 "genre": "urban"
 },
@@ -2744,7 +2744,7 @@
 "name": "PuroIndie",
 "mles": 49.6,
 "links": [
-"https://lacocheracabaret.com/evento/puro-indie/"
+"https://entradas.conciertos.club/es/events/puroindie-en-sala-roka-malaga-malaga"
 ],
 "genre": "tribute"
 },
@@ -4049,7 +4049,7 @@
 },
 "los-zigarros": {
 "name": "LOS ZIGARROS",
-"mles": 58.7,
+"mles": 48.3,
 "links": [
 "https://paris15.es/event/los-zigarros/"
 ],
@@ -4177,7 +4177,7 @@
 },
 "javi-medina": {
 "name": "JAVI MEDINA",
-"mles": 73.3,
+"mles": 48.3,
 "links": [
 "https://paris15.es/event/javi-medina/"
 ],
@@ -4217,7 +4217,7 @@
 },
 "rodrigo-cuevas": {
 "name": "Rodrigo Cuevas",
-"mles": 64.8,
+"mles": 51.8,
 "links": [
 "https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-rodrigo-cuevas-moonlight-malaga-2027-malaga%2F"
 ],
@@ -4233,7 +4233,7 @@
 },
 "funambulista": {
 "name": "Funambulista",
-"mles": 70.4,
+"mles": 54.5,
 "links": [
 "https://www.awin1.com/cread.php?awinmid=24761&awinaffid=2958081&ued=https%3A%2F%2Fwww.entradas.com%2Fevent%2Ffunambulista-sala-paris-15-21877780%2F"
 ],
@@ -5007,7 +5007,7 @@
 "name": "Sr. Chinarro",
 "mles": 0.0,
 "links": [
-"https://lacocheraentradas.com/shows/details/2479"
+"https://lacocheraentradas.com/shows/seats/2479/2760/sr-chinarro"
 ],
 "genre": "rock"
 },
@@ -5335,9 +5335,9 @@
 "name": "Los Gandules",
 "mles": 0.0,
 "links": [
-"https://lacocheraentradas.com/shows/details/2774"
+"https://lacocheraentradas.com/shows/details/2774/los-gandules"
 ],
-"genre": "rock"
+"genre": "mixed"
 },
 "el-rollo-de-siempre": {
 "name": "El Rollo de Siempre",
@@ -5351,7 +5351,7 @@
 "name": "The Buzz Lovers",
 "mles": 0.0,
 "links": [
-"https://lacocheraentradas.com/shows/details/2772"
+"https://lacocheraentradas.com/shows/details/2772/the-buzz-lovers"
 ],
 "genre": "rock"
 },
@@ -5972,7 +5972,7 @@
 "name": "El Niño Lord.Cah",
 "mles": 0.0,
 "links": [
-"https://conciertos.club/barcelona/conciertos/133261-el-nino-lord-cah"
+"https://conciertos.club/malaga/locales/sala-marte"
 ],
 "genre": "urban"
 },
@@ -7845,5 +7845,37 @@
 "https://www.fuengirola.es/evento/concierto-guitarra-origenes/"
 ],
 "genre": "classical"
+},
+"los-domingos-al-swing": {
+"name": "Los Domingos al Swing",
+"mles": 0.0,
+"links": [
+"https://lacocheraentradas.com/shows/details/2753/los-domingos-al-swing"
+],
+"genre": "jazz"
+},
+"nacho-loring": {
+"name": "Nacho Loring",
+"mles": 0.0,
+"links": [
+"https://www.unientradas.es/es/espectaculo/nacho-loring-noneto/loring"
+],
+"genre": "jazz"
+},
+"lepoka": {
+"name": "Lépoka",
+"mles": 0.0,
+"links": [
+"https://entradas.conciertos.club/events/lepoka-en-malaga-malaga"
+],
+"genre": "rock"
+},
+"marky-ramone": {
+"name": "Marky Ramone",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/malaga"
+],
+"genre": "rock"
 }
 }

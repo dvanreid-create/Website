@@ -1216,17 +1216,17 @@
 },
 "george-cher-tribute": {
 "url": "",
-"t": 1797231303.6863103,
+"t": 1798443190.0628762,
 "src": ""
 },
 "robbie-williams-tribute": {
 "url": "",
-"t": 1797231318.7626219,
+"t": 1798443208.530725,
 "src": ""
 },
 "soul-brothers-duo": {
 "url": "",
-"t": 1797231333.8458476,
+"t": 1798443223.6032944,
 "src": ""
 },
 "concierto-extraordinario-de-ano-nuevo": {
@@ -3958,5 +3958,25 @@
 "url": "https://www.fuengirola.es/wp-content/uploads/2026/12/CARTEL-Duo-Ciancio-Pino.jpg",
 "t": 1798436853.9641902,
 "src": "https://www.fuengirola.es/evento/concierto-trompeta-y-guitarra-de-sur-a-sur/"
+},
+"lepoka": {
+"url": "",
+"t": 1798443190.6932905,
+"src": ""
+},
+"los-domingos-al-swing": {
+"url": "",
+"t": 1798443191.4606295,
+"src": ""
+},
+"marky-ramone": {
+"url": "https://conciertos.club/img/CenG_Flyer2.png",
+"t": 1798443192.758001,
+"src": "https://conciertos.club/malaga"
+},
+"nacho-loring": {
+"url": "",
+"t": 1798443193.5133657,
+"src": ""
 }
 }
