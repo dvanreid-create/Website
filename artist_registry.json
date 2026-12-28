@@ -4749,7 +4749,8 @@
 "name": "Cantores de Híspalis",
 "mles": 0.0,
 "links": [
-"https://www.unientradas.es/es/espectaculo/cantores-de-hispalis/26-27HispalisCre"
+"https://www.unientradas.es/es/espectaculo/cantores-de-hispalis/26-27HispalisCre",
+"https://www.malagaentradas.com/?entradas=cantores-de-hispalis-credo&provincia=m%C3%A1laga&cpro=29&eid=3968"
 ],
 "genre": "classical"
 },
@@ -4991,7 +4992,7 @@
 "name": "Rufus T. Firefly",
 "mles": 0.0,
 "links": [
-"https://ohsalvaje.janto.es/evento/rufus-t-firefly-malaga/Rufusmalaga"
+"https://conciertosmalaga.com/agenda/rufus-t-firefly-paris15-malaga-2027"
 ],
 "genre": "rock"
 },
@@ -7770,9 +7771,9 @@
 "name": "Zaider",
 "mles": 0.0,
 "links": [
-"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=841456&u=https%3A%2F%2Ffeverup.com%2Fm%2F841456&subId1=barcelona&intsrc=CATF_15532"
+"https://www.enterticket.es/eventos/zaider-en-malaga-sala-trinchera-529824"
 ],
-"genre": "urban"
+"genre": "rock"
 },
 "tramhaus": {
 "name": "Tramhaus",
@@ -7877,5 +7878,53 @@
 "https://conciertos.club/malaga"
 ],
 "genre": "rock"
+},
+"preliminar-coac-carnaval-malaga-2027": {
+"name": "Preliminar COAC Carnaval Málaga 2027",
+"mles": 0.0,
+"links": [
+"https://www.malagaentradas.com/?entradas=preliminar-coac-carnaval-malaga-2027&provincia=m%C3%A1laga&cpro=29&eid=3958"
+],
+"genre": "mixed"
+},
+"navidad-en-el-jardin-de-oz": {
+"name": "Navidad en el Jardín de Oz",
+"mles": 0.0,
+"links": [
+"https://www.malagaentradas.com/?entradas=navidad-en-el-jardin-de-oz&provincia=m%C3%A1laga&cpro=29&eid=3888"
+],
+"genre": "mixed"
+},
+"organica-x-malaga-forum": {
+"name": "Orgánica x Málaga Forum",
+"mles": 0.0,
+"links": [
+"https://www.enterticket.es/eventos/organica-x-malaga-forum-665009"
+],
+"genre": "electronic"
+},
+"gara-duran": {
+"name": "Gara Durán",
+"mles": 0.0,
+"links": [
+"https://www.enterticket.es/eventos/gara-duran-en-malaga-gira-gara-2027-225444"
+],
+"genre": "pop"
+},
+"rupatrupa": {
+"name": "Rupatrupa",
+"mles": 0.0,
+"links": [
+"https://www.enterticket.es/eventos/rupatrupa-en-malaga-457351"
+],
+"genre": "rock"
+},
+"espectaculo-musical-farra": {
+"name": "Espectáculo musical: Farra",
+"mles": 0.0,
+"links": [
+"https://alhaurindelatorre.es/agenda/"
+],
+"genre": "mixed"
 }
 }
