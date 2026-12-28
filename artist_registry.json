@@ -3758,12 +3758,12 @@
 "genre": "classical"
 },
 "funzo": {
-"name": "Funzo",
-"mles": 53.7,
+"name": "FUNZO",
+"mles": 48.3,
 "links": [
-"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=632339&u=https%3A%2F%2Ffeverup.com%2Fm%2F632339&subId1=barcelona&intsrc=CATF_15532"
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=632234&u=https%3A%2F%2Ffeverup.com%2Fm%2F632234&intsrc=CATF_15532"
 ],
-"genre": "urban"
+"genre": "mixed"
 },
 "javi-crespo-en-malaga": {
 "name": "Javi Crespo en Málaga",
@@ -4169,7 +4169,7 @@
 },
 "juventude": {
 "name": "Juventude",
-"mles": 60.8,
+"mles": 57.6,
 "links": [
 "https://www.enterticket.es/eventos/concierto-juventude-malaga-sala-marte-sabado-23-de-enero-779598"
 ],
@@ -7816,10 +7816,34 @@
 },
 "la-la-love-you-tour": {
 "name": "La La Love You Tour",
-"mles": 0.0,
+"mles": 51.5,
 "links": [
 "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=653967&u=https%3A%2F%2Ffeverup.com%2Fm%2F653967&intsrc=CATF_15532"
 ],
 "genre": "mixed"
+},
+"concierto-trompeta-y-guitarra-de-sur-a-sur": {
+"name": "Concierto Trompeta y Guitarra: «De Sur a Sur»",
+"mles": 57.8,
+"links": [
+"https://www.fuengirola.es/evento/concierto-trompeta-y-guitarra-de-sur-a-sur/"
+],
+"genre": "classical"
+},
+"concierto-piano-y-candelas": {
+"name": "Concierto Piano y Candelas",
+"mles": 51.5,
+"links": [
+"https://www.fuengirola.es/evento/concierto-piano-y-candelas/"
+],
+"genre": "classical"
+},
+"concierto-guitarra-origenes": {
+"name": "Concierto Guitarra: «Orígenes»",
+"mles": 57.8,
+"links": [
+"https://www.fuengirola.es/evento/concierto-guitarra-origenes/"
+],
+"genre": "classical"
 }
 }

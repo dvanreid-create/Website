@@ -1,7 +1,7 @@
 {
   "_comment": "Auto-written by tours_scrape.py each sweep; read by build_site.py for Málaga Tours & More. Tours first (biggest Fever commission).",
-  "generated": "2026-12-27",
-  "count": 117,
+  "generated": "2026-12-28",
+  "count": 116,
   "items": [
     {
       "sku": "194665",
@@ -646,20 +646,6 @@
       "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=89659&u=https%3A%2F%2Ffeverup.com%2Fm%2F89659&intsrc=CATF_15532",
       "feat": 0,
       "d": "Individual tickets to visit the Alcazaba of Malaga with art historian guide. Duration: 1 hour approx. Get your tickets now!"
-    },
-    {
-      "sku": "824903",
-      "n": "Hammam Al-Andalus, Granada: Arabic Bath + Guided Tour of the Alhambra and the Nasrid Palaces",
-      "c": "tours",
-      "cat": "Day Trip",
-      "v": "Málaga",
-      "area": "Málaga",
-      "p": "From €156",
-      "img": "81152668-b2bc-4820-af8f-ac7ed33a068e.jpeg",
-      "url": "https://feverup.com/m/824903/en",
-      "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=824903&u=https%3A%2F%2Ffeverup.com%2Fm%2F824903&intsrc=CATF_15532",
-      "feat": 0,
-      "d": "Hammam Al-Andalus, Granada: Arabic Bath + Guided Tour of the Alhambra and the Nasrid Palaces in Málaga. Get your tickets on Fever now!"
     },
     {
       "sku": "502741",

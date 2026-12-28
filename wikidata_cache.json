@@ -3501,5 +3501,27 @@
 "S|bebe": {
 "n": 1,
 "_t": 1798427382.709925
+},
+"W|en|Blanco White": {
+"q": "Q89467849",
+"_t": 1798432930.701418
+},
+"E|Q89467849": {
+"qid": "Q89467849",
+"label": "Blanco White",
+"desc": "British musician",
+"instance": [
+"human",
+"ser humano"
+],
+"occupation": [
+"compositor",
+"composer",
+"musician",
+"músico"
+],
+"genre": [],
+"image": "Blanco White am Haldern Pop Festival 2019 - 04 - Foto Alexander Kellner.jpg",
+"_t": 1798432931.0736735
 }
 }
