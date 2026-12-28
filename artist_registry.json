@@ -741,7 +741,7 @@
 "links": [
 "https://entradas.conciertos.club/es/events/la-juan-roman-cumbia-en-malaga-malaga"
 ],
-"genre": "rock"
+"genre": "urban"
 },
 "robot-rock-alive": {
 "name": "ROBOT ROCK ALIVE",
@@ -4992,7 +4992,7 @@
 "name": "Rufus T. Firefly",
 "mles": 0.0,
 "links": [
-"https://conciertosmalaga.com/agenda/rufus-t-firefly-paris15-malaga-2027"
+"https://ohsalvaje.janto.es/evento/rufus-t-firefly-malaga/Rufusmalaga"
 ],
 "genre": "rock"
 },
@@ -5008,7 +5008,7 @@
 "name": "Sr. Chinarro",
 "mles": 0.0,
 "links": [
-"https://lacocheraentradas.com/shows/seats/2479/2760/sr-chinarro"
+"https://www.lacocheraentradas.com/shows/details/2479/sr-chinarro"
 ],
 "genre": "rock"
 },
@@ -5104,9 +5104,9 @@
 "name": "Cora Yako",
 "mles": 0.0,
 "links": [
-"https://lacocheraentradas.com/shows/details/2600/cora-yako"
+"https://www.lacocheraentradas.com/shows/details/2600/cora-yako"
 ],
-"genre": "rock"
+"genre": "pop"
 },
 "ambkor": {
 "name": "Ambkor",
@@ -5160,9 +5160,9 @@
 "name": "Piano y Candelas",
 "mles": 0.0,
 "links": [
-"https://lacocheraentradas.com/shows/details/2536/piano-y-candelas"
+"https://www.lacocheraentradas.com/shows/details/2536/piano-y-candelas"
 ],
-"genre": "classical"
+"genre": "mixed"
 },
 "orion-pro-dj-pepo": {
 "name": "Orion Pro: DJ Pepo",
@@ -5184,9 +5184,9 @@
 "name": "Tonia Rodríguez",
 "mles": 0.0,
 "links": [
-"https://lacocheraentradas.com/shows/details/2780"
+"https://www.lacocheraentradas.com/shows/details/2780/tonia-rodriguez"
 ],
-"genre": "jazz"
+"genre": "mixed"
 },
 "oesis": {
 "name": "Oesis",
@@ -5200,7 +5200,7 @@
 "name": "The Solfamigos",
 "mles": 0.0,
 "links": [
-"https://lacocheraentradas.com/shows/details/2731"
+"https://www.lacocheraentradas.com/shows/details/2731/the-solfamigos"
 ],
 "genre": "mixed"
 },
@@ -5216,9 +5216,9 @@
 "name": "Freeplay Recital",
 "mles": 0.0,
 "links": [
-"https://lacocheraentradas.com/shows/details/2770"
+"https://www.lacocheraentradas.com/shows/details/2770/freeplay-recital"
 ],
-"genre": "flamenco"
+"genre": "mixed"
 },
 "pim-pau": {
 "name": "Pim Pau",
@@ -5288,15 +5288,15 @@
 "name": "Gata Brand Bass",
 "mles": 0.0,
 "links": [
-"https://lacocheraentradas.com/shows/details/2768"
+"https://www.lacocheraentradas.com/shows/details/2768/gata-brand-bass"
 ],
-"genre": "jazz"
+"genre": "rock"
 },
 "bliss": {
 "name": "Bliss",
 "mles": 0.0,
 "links": [
-"https://lacocheraentradas.com/shows/details/2446"
+"https://www.lacocheraentradas.com/shows/details/2446/bliss-tributo-a-muse"
 ],
 "genre": "tribute"
 },
@@ -5336,7 +5336,7 @@
 "name": "Los Gandules",
 "mles": 0.0,
 "links": [
-"https://lacocheraentradas.com/shows/details/2774/los-gandules"
+"https://www.lacocheraentradas.com/shows/details/2774/los-gandules"
 ],
 "genre": "mixed"
 },
@@ -5352,7 +5352,7 @@
 "name": "The Buzz Lovers",
 "mles": 0.0,
 "links": [
-"https://lacocheraentradas.com/shows/details/2772/the-buzz-lovers"
+"https://www.lacocheraentradas.com/shows/details/2772/the-buzz-lovers"
 ],
 "genre": "rock"
 },
@@ -5368,9 +5368,9 @@
 "name": "Doble Esfera",
 "mles": 0.0,
 "links": [
-"https://lacocheraentradas.com/shows/details/2776/doble-esfera"
+"https://www.lacocheraentradas.com/shows/details/2776/doble-esfera"
 ],
-"genre": "rock"
+"genre": "mixed"
 },
 "michael-jackson": {
 "name": "Michael Jackson",
@@ -5966,7 +5966,9 @@
 "reflection-concert": {
 "name": "Reflection Concert",
 "mles": 0.0,
-"links": [],
+"links": [
+"https://www.lacocheraentradas.com/shows/details/2751/reflection-concert"
+],
 "genre": "mixed"
 },
 "el-nino-lord-cah": {
@@ -6462,12 +6464,12 @@
 "genre": "pop"
 },
 "vinila-von-bismark": {
-"name": "Vinila Von Bismark",
+"name": "Vinila von Bismark",
 "mles": 0.0,
 "links": [
-"https://lacocheraentradas.com/shows/details/2665/vinila-von-bismark"
+"https://www.lacocheraentradas.com/shows/details/2665/vinila-von-bismark"
 ],
-"genre": "pop"
+"genre": "rock"
 },
 "mannarino": {
 "name": "Mannarino",
@@ -7945,5 +7947,21 @@
 "https://www.unientradas.es/es/espectaculo/4-semifinal-carnaval-2027/26-27Semifinal4"
 ],
 "genre": "mixed"
+},
+"miguelichi-lopez": {
+"name": "Miguelichi López",
+"mles": 0.0,
+"links": [
+"https://www.lacocheraentradas.com/shows/details/2661/miguelichi-lopez"
+],
+"genre": "pop"
+},
+"potato": {
+"name": "Potato",
+"mles": 0.0,
+"links": [
+"https://www.lacocheraentradas.com/shows/details/2779/potato"
+],
+"genre": "urban"
 }
 }
