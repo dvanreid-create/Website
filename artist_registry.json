@@ -3,7 +3,7 @@
 "name": "Sergio Dalma",
 "mles": 62.0,
 "links": [
-"https://www.taquilla.com/entradas/sergio-dalma?t10id=1000800&t10d=2027-01-30"
+"https://www.ticketle.es/sergio-dalma-barcelona-tickets-30-01-2027/event/637223"
 ],
 "genre": "pop"
 },
@@ -15,9 +15,9 @@
 "name": "Carlos Sadness",
 "mles": 0.0,
 "links": [
-"https://www.theproject.es/es/carlos-sadness-31216"
+"https://www.awin1.com/cread.php?awinmid=24761&awinaffid=728913&clickref=carlossadn27barc&ued=https%3A%2F%2Fwww.entradas.com%2Fevent%2Ffestival-guitar-bcn-carlos-sadness-guitar-bcn-2027-sala-apolo-22522570%2F"
 ],
-"genre": "rock"
+"genre": "festival"
 },
 "delaossa": {
 "name": "Delaossa",
@@ -65,7 +65,11 @@
 },
 "ivan-ferreiro": {
 "name": "Iván Ferreiro",
-"mles": 55.0
+"mles": 55.0,
+"links": [
+"https://www.guitarbcn.com/es/concert/ivan-ferreiro/"
+],
+"genre": "festival"
 },
 "alejandro-astola": {
 "name": "Alejandro Astola",
@@ -155,7 +159,7 @@
 "name": "Miss Caffeina",
 "mles": 72.6,
 "links": [
-"https://www.baila.fm/es/evento/miss-caffeina-gira-aniversario-detroit-malaga-2026"
+"https://conciertos.club/barcelona/conciertos/130744-miss-caffeina-iglu"
 ],
 "genre": "rock"
 },
@@ -383,7 +387,7 @@
 "name": "Wisin",
 "mles": 0.0,
 "links": [
-"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Fwisin-entradas%2F1939180676&subId1=madrid"
+"https://www.laganzua.net/conciertos/wisin-barcelona-1018161"
 ],
 "genre": "urban"
 },
@@ -865,7 +869,7 @@
 "links": [
 "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=652054&u=https%3A%2F%2Ffeverup.com%2Fm%2F652054&subId1=barcelona&intsrc=CATF_15532"
 ],
-"genre": "mixed"
+"genre": "rock"
 },
 "hybrid-park": {
 "name": "Hybrid Park",
@@ -905,7 +909,11 @@
 },
 "pedra": {
 "name": "Pedrá!",
-"mles": 52.3
+"mles": 52.3,
+"links": [
+"https://entradas.conciertos.club/events/pedra-tributo-a-extremoduro-en-barcelona-razzmatazz-2-barcelona-razzmatazz-2"
+],
+"genre": "tribute"
 },
 "sike": {
 "name": "Sike",
@@ -1528,9 +1536,9 @@
 "name": "Cupido",
 "mles": 58.7,
 "links": [
-"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=645848&u=https%3A%2F%2Ffeverup.com%2Fm%2F645848&intsrc=CATF_15532"
+"https://conciertos.club/barcelona/conciertos/128737-cupido"
 ],
-"genre": "mixed"
+"genre": "rock"
 },
 "carmen-ferre": {
 "name": "Carmen Ferre",
@@ -1750,7 +1758,7 @@
 "name": "Carlos Ares",
 "mles": 49.4,
 "links": [
-"https://www.awin1.com/cread.php?awinmid=24761&awinaffid=2958081&clickref=barcelona&ued=https%3A%2F%2Fwww.entradas.com%2Fevent%2Fcarlos-ares-sant-jordi-club-21229231%2F"
+"https://oazis.app/en/event/carlos-ares-sant-jordi-club"
 ],
 "genre": "rock"
 },
@@ -2066,9 +2074,9 @@
 "name": "Blanca la Almendrita",
 "mles": 59.5,
 "links": [
-"https://entradas.conciertos.club/es/events/blanca-la-almendrita-21-de-noviembre-malaga-la-garrapata"
+"https://entradas.conciertos.club/es/events/blanca-la-almendrita-27-de-febrero-barcelona-marula-cafe"
 ],
-"genre": "flamenco"
+"genre": "mixed"
 },
 "delobos": {
 "name": "Delobos",
@@ -3750,12 +3758,12 @@
 "genre": "classical"
 },
 "funzo": {
-"name": "FUNZO",
+"name": "Funzo",
 "mles": 53.7,
 "links": [
-"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=632234&u=https%3A%2F%2Ffeverup.com%2Fm%2F632234&intsrc=CATF_15532"
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=632339&u=https%3A%2F%2Ffeverup.com%2Fm%2F632339&subId1=barcelona&intsrc=CATF_15532"
 ],
-"genre": "mixed"
+"genre": "urban"
 },
 "javi-crespo-en-malaga": {
 "name": "Javi Crespo en Málaga",
@@ -3790,9 +3798,10 @@
 "genre": "classical"
 },
 "johann-strauss-gran-concierto-de-ano-nuevo": {
-"name": "Johann Strauss Gran Concierto de Año Nuevo",
+"name": "Johann Strauss: Gran Concierto de Año Nuevo",
 "mles": 0.0,
 "links": [
+"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-gran-concierto-de-ano-nuevo-todos-389389KBN35%2F",
 "https://www.giglon.com/todos?idEvent=johann-strauss-gran-concierto-de-ano-nuevo-estepona"
 ],
 "genre": "classical"
@@ -5051,10 +5060,10 @@
 "genre": "jazz"
 },
 "estados-de-animo": {
-"name": "Estados de Ánimo",
+"name": "Estados de ánimo",
 "mles": 0.0,
 "links": [
-"https://entradium.com/events/tributo-a-el-canto-del-loco-en-malaga-malaga"
+"https://entradas.conciertos.club/events/tributo-a-el-canto-del-loco-en-barcelona-barcelona"
 ],
 "genre": "tribute"
 },
@@ -5078,7 +5087,7 @@
 "name": "André Rieu",
 "mles": 0.0,
 "links": [
-"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Fandre-rieu-entradas%2F811553694"
+"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Fandre-rieu-entradas%2F871356169&subId1=barcelona"
 ],
 "genre": "classical"
 },
@@ -5724,12 +5733,12 @@
 "genre": "pop"
 },
 "jersey": {
-"name": "JERSEY",
+"name": "Jersey",
 "mles": 0.0,
 "links": [
-"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=695475&u=https%3A%2F%2Ffeverup.com%2Fm%2F695475&intsrc=CATF_15532"
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=695474&u=https%3A%2F%2Ffeverup.com%2Fm%2F695474&subId1=barcelona&intsrc=CATF_15532"
 ],
-"genre": "mixed"
+"genre": "electronic"
 },
 "elio-toffana-gravitas-album": {
 "name": "Elio Toffana: \"Gravitas\" album",
@@ -5751,7 +5760,7 @@
 "name": "Editors",
 "mles": 0.0,
 "links": [
-"https://entrees.es/evento/ext/editors-en-razzmatazz-barcelona-2027-entradas"
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=601758&u=https%3A%2F%2Ffeverup.com%2Fm%2F601758&subId1=barcelona&intsrc=CATF_15532"
 ],
 "genre": "rock"
 },
@@ -5863,7 +5872,7 @@
 "name": "Las Petunias",
 "mles": 0.0,
 "links": [
-"https://conciertos.club/madrid/conciertos/128935-las-petunias-petunias"
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=695494&u=https%3A%2F%2Ffeverup.com%2Fm%2F695494&subId1=barcelona&intsrc=CATF_15532"
 ],
 "genre": "rock"
 },
@@ -5962,7 +5971,9 @@
 "el-nino-lord-cah": {
 "name": "El Niño Lord.Cah",
 "mles": 0.0,
-"links": [],
+"links": [
+"https://conciertos.club/barcelona/conciertos/133261-el-nino-lord-cah"
+],
 "genre": "urban"
 },
 "aurum": {
@@ -6151,10 +6162,12 @@
 "genre": "flamenco"
 },
 "tini": {
-"name": "TINI",
+"name": "Tini",
 "mles": 0.0,
 "links": [
-"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fartist%2Ftini-entradas%2F1149343&subId1=barcelona"
+"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Ftini-entradas%2F2085966463&subId1=barcelona",
+"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Ftini-entradas%2F1299380003&subId1=barcelona",
+"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Ftini-entradas%2F1834852993&subId1=barcelona"
 ],
 "genre": "pop"
 },
@@ -6186,25 +6199,25 @@
 "name": "Jacob Banks",
 "mles": 0.0,
 "links": [
-"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Fjacob-banks-entradas%2F10773827&subId1=madrid"
+"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fartist%2Fjacob-banks-entradas%2F919003&subId1=barcelona"
 ],
 "genre": "jazz"
 },
 "54-ultra": {
-"name": "54 ULTRA",
+"name": "54 Ultra",
 "mles": 0.0,
 "links": [
-"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=620317&u=https%3A%2F%2Ffeverup.com%2Fm%2F620317&intsrc=CATF_15532"
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=620316&u=https%3A%2F%2Ffeverup.com%2Fm%2F620316&subId1=barcelona&intsrc=CATF_15532"
 ],
-"genre": "mixed"
+"genre": "jazz"
 },
 "alcala-norte": {
 "name": "Alcalá Norte",
 "mles": 0.0,
 "links": [
-"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=531094&u=https%3A%2F%2Ffeverup.com%2Fm%2F531094&intsrc=CATF_15532"
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=695477&u=https%3A%2F%2Ffeverup.com%2Fm%2F695477&subId1=barcelona&intsrc=CATF_15532"
 ],
-"genre": "mixed"
+"genre": "rock"
 },
 "el-sonido-de-motown": {
 "name": "El Sonido de Motown",
@@ -6283,7 +6296,7 @@
 "name": "Squeeze",
 "mles": 0.0,
 "links": [
-"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Fsqueeze-entradas%2F1904161414&subId1=madrid"
+"https://www.jacksonlive.es/noticia/gira-de-squeeze-en-espana-2027"
 ],
 "genre": "rock"
 },
@@ -6307,15 +6320,15 @@
 "name": "Reality",
 "mles": 0.0,
 "links": [
-"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Freality-entradas%2F2032938187&subId1=madrid"
+"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Freality-entradas%2F140568485&subId1=barcelona"
 ],
-"genre": "rock"
+"genre": "urban"
 },
 "bullet-for-my-valentine": {
 "name": "Bullet For My Valentine",
 "mles": 0.0,
 "links": [
-"https://route.resurrectionfest.es"
+"https://www.laganzua.net/conciertos/bullet-for-my-valentine-pendulum-dark-divine-barcelona-1017382"
 ],
 "genre": "rock"
 },
@@ -6331,7 +6344,7 @@
 "name": "The Warning",
 "mles": 0.0,
 "links": [
-"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Fthe-warning-everythings-falling-world-tour-entradas%2F664115608&subId1=madrid"
+"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&clickref=barcelona&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-the-warning-barcelona-2026-barcelona%2F"
 ],
 "genre": "rock"
 },
@@ -6339,7 +6352,7 @@
 "name": "Manowar",
 "mles": 0.0,
 "links": [
-"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Fmanowar-entradas%2F279261456&subId1=madrid"
+"https://www.olimpicarena.com/en/agenda/manowar/"
 ],
 "genre": "rock"
 },
@@ -6392,10 +6405,10 @@
 "genre": "urban"
 },
 "kaleo": {
-"name": "KALEO",
+"name": "Kaleo",
 "mles": 0.0,
 "links": [
-"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Fkaleo-way-down-we-go-tour-entradas%2F341955781&subId1=madrid"
+"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Fkaleo-way-down-we-go-tour-entradas%2F449488343&subId1=barcelona"
 ],
 "genre": "rock"
 },
@@ -6485,7 +6498,7 @@
 "links": [
 "https://entradas.conciertos.club/es/events/afro-latin-jam-all-stars-en-marula-cafe"
 ],
-"genre": "mixed"
+"genre": "jazz"
 },
 "the-velvet-trio-blanca-funes": {
 "name": "The Velvet Trio & Blanca Funes",
@@ -6517,7 +6530,7 @@
 "links": [
 "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=596314&u=https%3A%2F%2Ffeverup.com%2Fm%2F596314&subId1=barcelona&intsrc=CATF_15532"
 ],
-"genre": "tribute"
+"genre": "jazz"
 },
 "dalvis-band": {
 "name": "Dalvis Band",
@@ -6525,7 +6538,7 @@
 "links": [
 "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=779270&u=https%3A%2F%2Ffeverup.com%2Fm%2F779270&subId1=barcelona&intsrc=CATF_15532"
 ],
-"genre": "tribute"
+"genre": "jazz"
 },
 "lo-mejor-de-ennio-morricone": {
 "name": "Lo Mejor de Ennio Morricone",
@@ -6757,7 +6770,7 @@
 "links": [
 "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=636034&u=https%3A%2F%2Ffeverup.com%2Fm%2F636034&subId1=barcelona&intsrc=CATF_15532"
 ],
-"genre": "pop"
+"genre": "rock"
 },
 "lluna-plena": {
 "name": "Lluna Plena",
@@ -6811,8 +6824,8 @@
 "name": "Kase.O",
 "mles": 0.0,
 "links": [
-"https://www.enterticket.es/eventos/kase-o-camisa-de-fuerza-barcelona-571709",
-"https://www.enterticket.es/eventos/kase-o-camisa-de-fuerza-barcelona-2a-fecha-406924"
+"https://www.enterticket.net/girakaseo2027/",
+"https://www.enterticket.es/eventos/kase-o-camisa-de-fuerza-barcelona-571709"
 ],
 "genre": "urban"
 },
@@ -6820,7 +6833,7 @@
 "name": "aespa",
 "mles": 0.0,
 "links": [
-"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Faespa-live-tour--synk--complaexity--in-barcelona-entradas%2F1901386458&subId1=barcelona"
+"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&clickref=barcelona&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-2026-27-aespa-live-tour-synk-complaexity-barcelona%2F"
 ],
 "genre": "pop"
 },
@@ -6856,5 +6869,957 @@
 "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=126750&u=https%3A%2F%2Ffeverup.com%2Fm%2F126750&subId1=barcelona&intsrc=CATF_15532"
 ],
 "genre": "tribute"
+},
+"the-velvet-trio-blanca-funes-ella-fitzgerald-tribute": {
+"name": "The Velvet Trio & Blanca Funes: Ella Fitzgerald Tribute",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=615262&u=https%3A%2F%2Ffeverup.com%2Fm%2F615262&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "jazz"
+},
+"concierto-de-navidad-y-ano-nuevo-candlelight": {
+"name": "Concierto de Navidad y Año Nuevo Candlelight",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=818969&u=https%3A%2F%2Ffeverup.com%2Fm%2F818969&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "classical"
+},
+"lo-mejor-de-ennio-morricone-candlelight": {
+"name": "Lo Mejor de Ennio Morricone Candlelight",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=471658&u=https%3A%2F%2Ffeverup.com%2Fm%2F471658&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "classical"
+},
+"tributo-a-ariana-grande-candlelight": {
+"name": "Tributo a Ariana Grande Candlelight",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=784738&u=https%3A%2F%2Ffeverup.com%2Fm%2F784738&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "classical"
+},
+"tributo-a-taylor-swift-candlelight": {
+"name": "Tributo a Taylor Swift Candlelight",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=139021&u=https%3A%2F%2Ffeverup.com%2Fm%2F139021&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "classical"
+},
+"el-senor-de-los-anillos-candlelight": {
+"name": "El Señor de los Anillos Candlelight",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=524095&u=https%3A%2F%2Ffeverup.com%2Fm%2F524095&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "classical"
+},
+"coldplay-vs-imagine-dragons-candlelight": {
+"name": "Coldplay vs. Imagine Dragons Candlelight",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=394591&u=https%3A%2F%2Ffeverup.com%2Fm%2F394591&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "classical"
+},
+"las-cuatro-estaciones-de-vivaldi-candlelight": {
+"name": "Las Cuatro Estaciones de Vivaldi Candlelight",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=459120&u=https%3A%2F%2Ffeverup.com%2Fm%2F459120&subId1=barcelona&intsrc=CATF_15532",
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=114664&u=https%3A%2F%2Ffeverup.com%2Fm%2F114664&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "classical"
+},
+"tributo-a-hans-zimmer-candlelight": {
+"name": "Tributo a Hans Zimmer Candlelight",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=405688&u=https%3A%2F%2Ffeverup.com%2Fm%2F405688&subId1=barcelona&intsrc=CATF_15532",
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=494555&u=https%3A%2F%2Ffeverup.com%2Fm%2F494555&subId1=barcelona&intsrc=CATF_15532",
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=112880&u=https%3A%2F%2Ffeverup.com%2Fm%2F112880&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "classical"
+},
+"tributo-a-metallica-candlelight": {
+"name": "Tributo a Metallica Candlelight",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=250017&u=https%3A%2F%2Ffeverup.com%2Fm%2F250017&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "classical"
+},
+"queen-vs-abba-candlelight": {
+"name": "Queen vs. ABBA Candlelight",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=641347&u=https%3A%2F%2Ffeverup.com%2Fm%2F641347&subId1=barcelona&intsrc=CATF_15532",
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=494522&u=https%3A%2F%2Ffeverup.com%2Fm%2F494522&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "classical"
+},
+"tributo-a-joe-hisaishi-candlelight": {
+"name": "Tributo a Joe Hisaishi Candlelight",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=322602&u=https%3A%2F%2Ffeverup.com%2Fm%2F322602&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "classical"
+},
+"la-ley-innata-candlelight": {
+"name": "La Ley Innata Candlelight",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=794336&u=https%3A%2F%2Ffeverup.com%2Fm%2F794336&subId1=barcelona&intsrc=CATF_15532",
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=652201&u=https%3A%2F%2Ffeverup.com%2Fm%2F652201&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "classical"
+},
+"tributo-a-joan-manuel-serrat-candlelight": {
+"name": "Tributo a Joan Manuel Serrat Candlelight",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=254810&u=https%3A%2F%2Ffeverup.com%2Fm%2F254810&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "classical"
+},
+"lo-mejor-de-los-80-candlelight": {
+"name": "Lo Mejor de los 80 Candlelight",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=126750&u=https%3A%2F%2Ffeverup.com%2Fm%2F126750&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "classical"
+},
+"coldplay-imagine-dragons-candlelight": {
+"name": "Coldplay & Imagine Dragons Candlelight",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=272010&u=https%3A%2F%2Ffeverup.com%2Fm%2F272010&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "classical"
+},
+"tributo-a-the-beatles-candlelight": {
+"name": "Tributo a The Beatles Candlelight",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=641357&u=https%3A%2F%2Ffeverup.com%2Fm%2F641357&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "classical"
+},
+"tributo-a-elton-john-candlelight": {
+"name": "Tributo a Elton John Candlelight",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=818959&u=https%3A%2F%2Ffeverup.com%2Fm%2F818959&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "classical"
+},
+"mikel-erentxun": {
+"name": "Mikel Erentxun",
+"mles": 0.0,
+"links": [
+"https://www.guitarbcn.com/es/concert/mikel-erentxun/"
+],
+"genre": "festival"
+},
+"tributo-a-queen-candlelight": {
+"name": "Tributo a Queen Candlelight",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=394589&u=https%3A%2F%2Ffeverup.com%2Fm%2F394589&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "classical"
+},
+"momentos-musicales-de-mozart-candlelight": {
+"name": "Momentos Musicales de Mozart Candlelight",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=127977&u=https%3A%2F%2Ffeverup.com%2Fm%2F127977&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "classical"
+},
+"tributo-a-mecano-candlelight": {
+"name": "Tributo a Mecano Candlelight",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=257954&u=https%3A%2F%2Ffeverup.com%2Fm%2F257954&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "classical"
+},
+"lo-mejor-de-hans-zimmer-candlelight": {
+"name": "Lo Mejor de Hans Zimmer Candlelight",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=784475&u=https%3A%2F%2Ffeverup.com%2Fm%2F784475&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "classical"
+},
+"historia-del-pop-candlelight": {
+"name": "Historia del Pop Candlelight",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=394483&u=https%3A%2F%2Ffeverup.com%2Fm%2F394483&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "classical"
+},
+"mico": {
+"name": "Mico",
+"mles": 0.0,
+"links": [
+"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Fmico-inbetween-tour-entradas%2F566939805&subId1=barcelona"
+],
+"genre": "urban"
+},
+"lo-mejor-de-ludovico-einaudi-candlelight": {
+"name": "Lo Mejor de Ludovico Einaudi Candlelight",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=551008&u=https%3A%2F%2Ffeverup.com%2Fm%2F551008&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "classical"
+},
+"queen-vs-the-beatles-candlelight": {
+"name": "Queen vs. The Beatles Candlelight",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=656826&u=https%3A%2F%2Ffeverup.com%2Fm%2F656826&subId1=barcelona&intsrc=CATF_15532",
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=641348&u=https%3A%2F%2Ffeverup.com%2Fm%2F641348&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "classical"
+},
+"ed-sheeran-coldplay-candlelight": {
+"name": "Ed Sheeran & Coldplay Candlelight",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=592334&u=https%3A%2F%2Ffeverup.com%2Fm%2F592334&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "classical"
+},
+"giant-rooks": {
+"name": "Giant Rooks",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=677135&u=https%3A%2F%2Ffeverup.com%2Fm%2F677135&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "rock"
+},
+"bebe": {
+"name": "Bebe",
+"mles": 0.0,
+"links": [
+"https://www.guitarbcn.com/es/concert/bebe/"
+],
+"genre": "festival"
+},
+"queen-abba-candlelight": {
+"name": "Queen & ABBA Candlelight",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=144439&u=https%3A%2F%2Ffeverup.com%2Fm%2F144439&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "classical"
+},
+"chinese-american-bear": {
+"name": "Chinese American Bear",
+"mles": 0.0,
+"links": [
+"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Ffesta-presentacio-vida-festival-2027-chinese-american-bear--fuji--entradas%2F182629626&subId1=barcelona"
+],
+"genre": "festival"
+},
+"kiko-veneno": {
+"name": "Kiko Veneno",
+"mles": 0.0,
+"links": [
+"https://www.guitarbcn.com/es/concert/kiko-veneno/"
+],
+"genre": "festival"
+},
+"tributo-a-ludovico-einaudi-candlelight": {
+"name": "Tributo a Ludovico Einaudi Candlelight",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=142332&u=https%3A%2F%2Ffeverup.com%2Fm%2F142332&subId1=barcelona&intsrc=CATF_15532",
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=118453&u=https%3A%2F%2Ffeverup.com%2Fm%2F118453&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "classical"
+},
+"tributo-a-abba-candlelight": {
+"name": "Tributo a ABBA Candlelight",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=404761&u=https%3A%2F%2Ffeverup.com%2Fm%2F404761&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "classical"
+},
+"tributo-a-coldplay-candlelight": {
+"name": "Tributo a Coldplay Candlelight",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=140984&u=https%3A%2F%2Ffeverup.com%2Fm%2F140984&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "classical"
+},
+"peaky-blinders-candlelight": {
+"name": "Peaky Blinders Candlelight",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=842601&u=https%3A%2F%2Ffeverup.com%2Fm%2F842601&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "classical"
+},
+"coldplay-e-imagine-dragons-candlelight": {
+"name": "Coldplay e Imagine Dragons Candlelight",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=494569&u=https%3A%2F%2Ffeverup.com%2Fm%2F494569&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "classical"
+},
+"tributo-a-michael-jackson-candlelight": {
+"name": "Tributo a Michael Jackson Candlelight",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=679626&u=https%3A%2F%2Ffeverup.com%2Fm%2F679626&subId1=barcelona&intsrc=CATF_15532",
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=800522&u=https%3A%2F%2Ffeverup.com%2Fm%2F800522&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "classical"
+},
+"gran-gala-de-zarzuela": {
+"name": "Gran Gala de Zarzuela",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=167105&u=https%3A%2F%2Ffeverup.com%2Fm%2F167105&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "classical"
+},
+"amor-liquido": {
+"name": "Amor Líquido",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=648910&u=https%3A%2F%2Ffeverup.com%2Fm%2F648910&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "rock"
+},
+"tributo-a-phil-collins-candlelight": {
+"name": "Tributo a Phil Collins Candlelight",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=533748&u=https%3A%2F%2Ffeverup.com%2Fm%2F533748&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "classical"
+},
+"dead-poet-society": {
+"name": "Dead Poet Society",
+"mles": 0.0,
+"links": [
+"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Fdead-poet-society-entradas%2F1896509063&subId1=barcelona"
+],
+"genre": "rock"
+},
+"tributo-a-camaron-morente-y-lola-flores-candlelight": {
+"name": "Tributo a Camarón, Morente y Lola Flores Candlelight",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=819078&u=https%3A%2F%2Ffeverup.com%2Fm%2F819078&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "classical"
+},
+"hostia-pedagogica": {
+"name": "Hostia pedagógica",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/barcelona/conciertos/130723-hostia-pedagogica-los-valientes"
+],
+"genre": "rock"
+},
+"ed-sheeran-y-coldplay-candlelight": {
+"name": "Ed Sheeran y Coldplay Candlelight",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=707980&u=https%3A%2F%2Ffeverup.com%2Fm%2F707980&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "classical"
+},
+"periferia": {
+"name": "Periferia",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/barcelona/conciertos/125302-periferia"
+],
+"genre": "rock"
+},
+"tributo-a-leiva-candlelight": {
+"name": "Tributo a Leiva Candlelight",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=794527&u=https%3A%2F%2Ffeverup.com%2Fm%2F794527&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "classical"
+},
+"tributo-a-u2-candlelight": {
+"name": "Tributo a U2 Candlelight",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=592380&u=https%3A%2F%2Ffeverup.com%2Fm%2F592380&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "classical"
+},
+"tributo-a-la-ley-innata-candlelight": {
+"name": "Tributo a La Ley Innata Candlelight",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=552615&u=https%3A%2F%2Ffeverup.com%2Fm%2F552615&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "classical"
+},
+"maria-arnal": {
+"name": "María Arnal",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/barcelona/conciertos/128726-maria-arnal"
+],
+"genre": "rock"
+},
+"diagnostico-binario": {
+"name": "Diagnóstico Binario",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/barcelona/conciertos/130666-diagnostico-binario"
+],
+"genre": "rock"
+},
+"master-peace": {
+"name": "Master Peace",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=695492&u=https%3A%2F%2Ffeverup.com%2Fm%2F695492&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "urban"
+},
+"perceval": {
+"name": "Perceval",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=677138&u=https%3A%2F%2Ffeverup.com%2Fm%2F677138&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "electronic"
+},
+"nimino": {
+"name": "Nimino",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=695489&u=https%3A%2F%2Ffeverup.com%2Fm%2F695489&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "electronic"
+},
+"ismael-gonzalez": {
+"name": "Ismael González",
+"mles": 0.0,
+"links": [
+"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Fismael-gonzalez-entradas%2F1236551502&subId1=barcelona"
+],
+"genre": "rock"
+},
+"un-viaje-al-corazon-de-nueva-orleans": {
+"name": "Un Viaje al Corazón de Nueva Orleans",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=304651&u=https%3A%2F%2Ffeverup.com%2Fm%2F304651&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "jazz"
+},
+"enslaved": {
+"name": "Enslaved",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/barcelona/locales/sala-razzmatazz-2"
+],
+"genre": "rock"
+},
+"sim": {
+"name": "SiM",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/barcelona/conciertos/130664-sim"
+],
+"genre": "rock"
+},
+"axolotes-mexicanos": {
+"name": "Axolotes Mexicanos",
+"mles": 0.0,
+"links": [
+"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Ffesta-presentacio-vida-festival-2027-axolotes-mexicanos--balma-entradas%2F395592494&subId1=barcelona"
+],
+"genre": "festival"
+},
+"almost-monday": {
+"name": "Almost Monday",
+"mles": 0.0,
+"links": [
+"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Falmost-monday-thank-god-its-almost-monday-tour-entradas%2F555895894&subId1=barcelona"
+],
+"genre": "rock"
+},
+"espiritu-system": {
+"name": "Espíritu System",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/barcelona/conciertos/130663-espiritu-system"
+],
+"genre": "electronic"
+},
+"hanz-ruiz": {
+"name": "Hanz Ruiz",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=843544&u=https%3A%2F%2Ffeverup.com%2Fm%2F843544&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "rock"
+},
+"carla-collado": {
+"name": "Carla Collado",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/barcelona/conciertos/128720-carla-collado"
+],
+"genre": "rock"
+},
+"tributo-a-los-tres-tenores": {
+"name": "Tributo a los Tres Tenores",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=155779&u=https%3A%2F%2Ffeverup.com%2Fm%2F155779&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "classical"
+},
+"linkoln-park": {
+"name": "Linkoln Park",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/barcelona/conciertos/128719-linkoln-park-tributo-a-linkin-park"
+],
+"genre": "tribute"
+},
+"she-past-away": {
+"name": "She Past Away",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/barcelona/conciertos/119890-she-past-away"
+],
+"genre": "rock"
+},
+"la-mare": {
+"name": "La Mare",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/barcelona/conciertos/129581-la-mare"
+],
+"genre": "mixed"
+},
+"lagwagon": {
+"name": "Lagwagon",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/barcelona/conciertos/127624-lagwagon"
+],
+"genre": "rock"
+},
+"henge": {
+"name": "Henge",
+"mles": 0.0,
+"links": [
+"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Fhenge-entradas%2F2622331&subId1=barcelona"
+],
+"genre": "rock"
+},
+"g-la-sosita": {
+"name": "G La Sosita",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/barcelona/conciertos/128718-g-la-sosita"
+],
+"genre": "urban"
+},
+"socunbohemio": {
+"name": "Socunbohemio",
+"mles": 0.0,
+"links": [
+"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fartist%2Fsocunbohemio-entradas%2F1154074&subId1=barcelona"
+],
+"genre": "electronic"
+},
+"concierto-de-blues": {
+"name": "Concierto de Blues",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=116322&u=https%3A%2F%2Ffeverup.com%2Fm%2F116322&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "jazz"
+},
+"tributo-a-marc-anthony-candlelight": {
+"name": "Tributo a Marc Anthony Candlelight",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=711681&u=https%3A%2F%2Ffeverup.com%2Fm%2F711681&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "classical"
+},
+"morgan": {
+"name": "Morgan",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&clickref=barcelona&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fbarcelona%2F"
+],
+"genre": "festival"
+},
+"tk-mami": {
+"name": "TK Mami",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/barcelona/conciertos/128736-tk-mami"
+],
+"genre": "urban"
+},
+"roller-derby": {
+"name": "Roller Derby",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=828653&u=https%3A%2F%2Ffeverup.com%2Fm%2F828653&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "rock"
+},
+"victorias": {
+"name": "Victorias",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/barcelona/conciertos/130743-victorias-volavent"
+],
+"genre": "rock"
+},
+"zea-mays": {
+"name": "Zea Mays",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/barcelona/conciertos/128735-zea-mays"
+],
+"genre": "rock"
+},
+"cult-of-luna": {
+"name": "Cult of Luna",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/barcelona/conciertos/128734-cult-of-luna"
+],
+"genre": "rock"
+},
+"julia-jacklin": {
+"name": "Julia Jacklin",
+"mles": 0.0,
+"links": [
+"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Fjulia-jacklin-entradas%2F232671296&subId1=barcelona"
+],
+"genre": "rock"
+},
+"the-halo-effect": {
+"name": "The Halo Effect",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/barcelona/conciertos/125297-the-halo-effect-lacuna-coil"
+],
+"genre": "rock"
+},
+"guillem-gisbert": {
+"name": "Guillem Gisbert",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=695476&u=https%3A%2F%2Ffeverup.com%2Fm%2F695476&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "rock"
+},
+"parquesvr": {
+"name": "Parquesvr",
+"mles": 0.0,
+"links": [
+"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Fvida-records--friends-2027-parquesvr-entradas%2F2023530977&subId1=barcelona"
+],
+"genre": "festival"
+},
+"melrose-avenue": {
+"name": "Melrose Avenue",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/barcelona/conciertos/130662-melrose-avenue"
+],
+"genre": "rock"
+},
+"la-pantera": {
+"name": "La Pantera",
+"mles": 0.0,
+"links": [
+"https://www.songkick.com/es/concerts/43521667-la-pantera-at-palau-sant-jordi"
+],
+"genre": "urban"
+},
+"tributo-a-fleetwood-mac-candlelight": {
+"name": "Tributo a Fleetwood Mac Candlelight",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=641359&u=https%3A%2F%2Ffeverup.com%2Fm%2F641359&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "classical"
+},
+"the-shadow-orchestra": {
+"name": "The Shadow Orchestra",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=859886&u=https%3A%2F%2Ffeverup.com%2Fm%2F859886&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "classical"
+},
+"metrika": {
+"name": "Metrika",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=620321&u=https%3A%2F%2Ffeverup.com%2Fm%2F620321&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "urban"
+},
+"la-paloma": {
+"name": "La Paloma",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/barcelona/conciertos/130742-la-paloma-paco-te-quiero"
+],
+"genre": "rock"
+},
+"lizzy-mcalpine": {
+"name": "Lizzy McAlpine",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=677130&u=https%3A%2F%2Ffeverup.com%2Fm%2F677130&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "pop"
+},
+"ill-pekeno-ergo-pro": {
+"name": "Ill Pekeño & Ergo Pro",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/barcelona/conciertos/127997-ill-pekeno-ergo-pro"
+],
+"genre": "urban"
+},
+"leyre-estruch": {
+"name": "Leyre Estruch",
+"mles": 0.0,
+"links": [
+"https://entradas.conciertos.club/es/events/leyre-estruch"
+],
+"genre": "jazz"
+},
+"this-is-lorelei": {
+"name": "This Is Lorelei",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=695465&u=https%3A%2F%2Ffeverup.com%2Fm%2F695465&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "rock"
+},
+"queralt-lahoz": {
+"name": "Queralt Lahoz",
+"mles": 0.0,
+"links": [
+"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Ffesta-presentacio-vida-2027-queralt-lahoz-acustic--mar-pujol-entradas%2F1769391358&subId1=barcelona"
+],
+"genre": "festival"
+},
+"bosco-herrero": {
+"name": "Bosco Herrero",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/barcelona/conciertos/128733-bosco-herrero"
+],
+"genre": "rock"
+},
+"hermanos-martinez": {
+"name": "Hermanos Martínez",
+"mles": 0.0,
+"links": [
+"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Fhermanos-martinez-entradas%2F700112050&subId1=barcelona"
+],
+"genre": "rock"
+},
+"un-viaje-al-corazon-de-cuba": {
+"name": "Un viaje al corazón de Cuba",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=754653&u=https%3A%2F%2Ffeverup.com%2Fm%2F754653&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "jazz"
+},
+"bardero": {
+"name": "Bardero$",
+"mles": 0.0,
+"links": [
+"https://dice.fm/event/dlgdgo-bardero-show-13th-mar-sala-bikini-barcelona-tickets"
+],
+"genre": "urban"
+},
+"opera-hits": {
+"name": "Ópera Hits",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=167101&u=https%3A%2F%2Ffeverup.com%2Fm%2F167101&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "classical"
+},
+"sean-frutos": {
+"name": "Sean Frutos",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=796814&u=https%3A%2F%2Ffeverup.com%2Fm%2F796814&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "rock"
+},
+"los-estanques": {
+"name": "Los Estanques",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=834394&u=https%3A%2F%2Ffeverup.com%2Fm%2F834394&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "rock"
+},
+"veintiuno": {
+"name": "Veintiuno",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/barcelona/conciertos/130741-veintiuno"
+],
+"genre": "rock"
+},
+"moonspell": {
+"name": "Moonspell",
+"mles": 0.0,
+"links": [
+"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Fmoonspell-iotunn-todomal-entradas%2F570143721&subId1=barcelona"
+],
+"genre": "rock"
+},
+"yonaka": {
+"name": "Yonaka",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=830235&u=https%3A%2F%2Ffeverup.com%2Fm%2F830235&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "rock"
+},
+"pau-vallve": {
+"name": "Pau Vallvé",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/barcelona/conciertos/125296-pau-vallve"
+],
+"genre": "rock"
+},
+"thatkid": {
+"name": "ThatKid",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/barcelona/conciertos/128730-thatkid"
+],
+"genre": "urban"
+},
+"la-casa-azul": {
+"name": "La Casa Azul",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=523702&u=https%3A%2F%2Ffeverup.com%2Fm%2F523702&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "pop"
+},
+"ruben-pozo": {
+"name": "Rubén Pozo",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/barcelona/conciertos/122342-ruben-pozo"
+],
+"genre": "rock"
+},
+"dani-martin": {
+"name": "Dani Martín",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&clickref=barcelona&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-dani-martin-gira-25-p-t-s-anos-barcelona%2F"
+],
+"genre": "pop"
+},
+"homenaje-a-chopin": {
+"name": "Homenaje a Chopin",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=189140&u=https%3A%2F%2Ffeverup.com%2Fm%2F189140&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "classical"
+},
+"zaider": {
+"name": "Zaider",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=841456&u=https%3A%2F%2Ffeverup.com%2Fm%2F841456&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "urban"
+},
+"tramhaus": {
+"name": "Tramhaus",
+"mles": 0.0,
+"links": [
+"https://www.laguiago.com/cataluna/barcelona/tramhaus-en-razz-3-barcelona-2027-31680758/"
+],
+"genre": "rock"
+},
+"blanco-white": {
+"name": "Blanco White",
+"mles": 0.0,
+"links": [
+"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fartist%2Fblanco-white-entradas%2F988380&subId1=barcelona"
+],
+"genre": "rock"
+},
+"december-10": {
+"name": "December 10",
+"mles": 0.0,
+"links": [
+"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Fdecember-10-uk--eu-tour-27-entradas%2F1328455233&subId1=barcelona"
+],
+"genre": "rock"
+},
+"anthrax": {
+"name": "Anthrax",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/barcelona/conciertos/132518-anthrax"
+],
+"genre": "rock"
+},
+"nahko-and-medicine-for-the-people": {
+"name": "Nahko and Medicine for the People",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=796819&u=https%3A%2F%2Ffeverup.com%2Fm%2F796819&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "rock"
+},
+"la-la-love-you-tour": {
+"name": "La La Love You Tour",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=653967&u=https%3A%2F%2Ffeverup.com%2Fm%2F653967&intsrc=CATF_15532"
+],
+"genre": "mixed"
 }
 }

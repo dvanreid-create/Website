@@ -3262,5 +3262,244 @@
 "S|amorphis": {
 "n": 1,
 "_t": 1798387740.5525055
+},
+"W|en|Almost Monday": {
+"q": "Q104865154",
+"_t": 1798423053.379892
+},
+"E|Q104865154": {
+"qid": "Q104865154",
+"label": "Almost Monday",
+"desc": "American indie pop trio",
+"instance": [
+"grupo musical",
+"musical group"
+],
+"occupation": [],
+"genre": [],
+"image": "Almost Monday, Patterns, Brighton.jpg",
+"_t": 1798423053.7233703
+},
+"W|en|Anthrax (American band)": {
+"q": "Q109871",
+"_t": 1798423100.3290622
+},
+"L|Q483352": [
+"thrash metal",
+"thrash metal"
+],
+"L|Q211723": [
+"speed metal",
+"speed metal"
+],
+"E|Q109871": {
+"qid": "Q109871",
+"label": "Anthrax",
+"desc": "American thrash metal band",
+"instance": [
+"grupo musical",
+"musical group"
+],
+"occupation": [],
+"genre": [
+"thrash metal",
+"thrash metal",
+"heavy metal",
+"heavy metal music",
+"groove metal",
+"groove metal",
+"speed metal",
+"speed metal",
+"alternative metal",
+"metal alternativo"
+],
+"image": "Anthrax Rockavaria 2016 (12 von 12).jpg",
+"_t": 1798423101.031564
+},
+"_seen|anthrax": [
+"Q109871",
+"Q750340"
+],
+"E|Q401663": {
+"qid": "Q401663",
+"label": "Anthrax",
+"desc": "genus of bombyliid flies",
+"instance": [
+"taxon",
+"taxón"
+],
+"occupation": [],
+"genre": [],
+"image": "Anthrax.anthrax.1.jpg",
+"_t": 1798423101.6918876
+},
+"L|Q112193867": [
+"type of disease",
+"tipo de enfermedad"
+],
+"E|Q129104": {
+"qid": "Q129104",
+"label": "anthrax",
+"desc": "infection caused by Bacillus anthracis bacteria",
+"instance": [
+"type of disease",
+"tipo de enfermedad"
+],
+"occupation": [],
+"genre": [],
+"image": "Anthrax PHIL 2033.png",
+"_t": 1798423102.4378905
+},
+"L|Q5741069": [
+"rock band",
+"grupo de rock"
+],
+"L|Q486365": [
+"anarcho-punk",
+"anarcopunk"
+],
+"E|Q750340": {
+"qid": "Q750340",
+"label": "Anthrax",
+"desc": "English anarcho-punk band",
+"instance": [
+"rock band",
+"grupo de rock"
+],
+"occupation": [],
+"genre": [
+"anarcho-punk",
+"anarcopunk"
+],
+"image": "",
+"_t": 1798423103.2458034
+},
+"S|anthrax": {
+"n": 2,
+"_t": 1798423103.542557
+},
+"W|es|Bardero$": {
+"q": "Q114633636",
+"_t": 1798427358.4260743
+},
+"L|Q2088357": [
+"agrupación musical",
+"musical ensemble"
+],
+"L|Q529742": [
+"boom bap",
+"boom bap"
+],
+"L|Q2913982": [
+"trap",
+"trap music"
+],
+"E|Q114633636": {
+"qid": "Q114633636",
+"label": "Bardero$",
+"desc": "Argentine duo",
+"instance": [
+"agrupación musical",
+"musical ensemble"
+],
+"occupation": [],
+"genre": [
+"rapping",
+"rapear",
+"hiphop",
+"hip-hop",
+"boom bap",
+"boom bap",
+"trap",
+"trap music"
+],
+"image": "",
+"_t": 1798427359.1975276
+},
+"_seen|bardero$": [
+"Q114633636"
+],
+"S|bardero$": {
+"n": 1,
+"_t": 1798427359.7555368
+},
+"W|es|Bebe": {
+"q": "Q234037",
+"_t": 1798427380.6181648
+},
+"L|Q55960555": [
+"recording artist",
+"artista discográfico"
+],
+"E|Q234037": {
+"qid": "Q234037",
+"label": "Bebe",
+"desc": "Spanish singer",
+"instance": [
+"human",
+"ser humano"
+],
+"occupation": [
+"actor",
+"actor",
+"cantante",
+"singer",
+"actor de cine",
+"film actor",
+"recording artist",
+"artista discográfico",
+"musician",
+"músico"
+],
+"genre": [
+"pop",
+"pop music"
+],
+"image": "Bebe - MN Gredos - 02.jpg",
+"_t": 1798427381.151373
+},
+"_seen|bebe": [
+"Q234037"
+],
+"L|Q202444": [
+"nombre de pila",
+"given name"
+],
+"E|Q16256123": {
+"qid": "Q16256123",
+"label": "Bebe",
+"desc": "given name",
+"instance": [
+"nombre de pila",
+"given name"
+],
+"occupation": [],
+"genre": [],
+"image": "",
+"_t": 1798427381.9484425
+},
+"L|Q474027": [
+"dancehall",
+"dancehall"
+],
+"E|Q60823629": {
+"qid": "Q60823629",
+"label": "Bebe",
+"desc": "2018 single by 6ix9ine featuring Anuel AA",
+"instance": [
+"obra de composición musical",
+"musical work/composition"
+],
+"occupation": [],
+"genre": [
+"dancehall",
+"dancehall"
+],
+"image": "",
+"_t": 1798427382.709633
+},
+"S|bebe": {
+"n": 1,
+"_t": 1798427382.709925
 }
 }
