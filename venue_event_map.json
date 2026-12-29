@@ -2940,6 +2940,19 @@
      "genre": "Tribute",
      "why": "ADDED 2026-10-05 from Conciertos.Club's Málaga agenda (Disorder + Bombtruck + Black Horsemen; venue not covered by the sweep). Seller page browser-checked 2026-10-05: entradas.conciertos.club festival-de-tributos-american-rock-stars-estepona, Sat 17 Oct 2026, Sala Louie Louie (Av. Luis Braille 1, Puerto Deportivo), doors 21:30, show 23:59, Entrada general 15,00 EUR (18 at door), COMPRAR live. Not a commissioned seller. Same Conciertos.Club ticketing as the Sara Hebe entry above."
     },
+    "queen of magic tributo a queen": {
+     "url": "https://woutick.com/es/entradas/queen-of-magic-tributo-en-louie-louie-live-estepona",
+     "prefer": "map",
+     "date": "02/01/2027",
+     "time": "23:30",
+     "price": "Desde 11 EUR",
+     "paid_free": "Paid",
+     "city": "Estepona",
+     "venue": "Louie Louie",
+     "venue_name": "Queen Of Magic - Tributo a Queen",
+     "genre": "Tribute",
+     "why": "ADDED 2026-12-29 (Sofia: check the Woutick link). woutick.com page read in Claude in Chrome 2026-12-29: Queen of Magic - Tributo en Louie Louie Live Estepona, El 02/01/2027 a las 23:30, Desde 11,00 EUR, Comprar ahora live. The calendar row had a 00:00 placeholder, no price and no link; conciertos.club 126794 has no buy button of its own. Not a commissioned seller."
+    },
     "k beat fest": {
      "url": "https://www.ticketmaster.es/event/-k-beat-fest-entradas/182940406",
      "prefer": "map",
@@ -4069,7 +4082,7 @@
      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-gran-concierto-de-ano-nuevo-todos-389389KBN35/",
      "prefer": "eci",
      "date": "23/01/2027",
-     "time": "16:00",
+     "time": "20:00",
      "price": "Desde 50,53 EUR",
      "venue": "Palacio de Ferias y Congresos de Málaga",
      "venue_name": "Johann Strauss: Gran Concierto de Año Nuevo - Strauss Philharmonic Orchestra & Ballet",

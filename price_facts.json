@@ -833,6 +833,13 @@
    "date": "2027-06-26",
    "price": "Desde 38,50 EUR",
    "source": "elcorteingles.es/entradas/conciertos/entradas-yerai-cortes-malaga read in the Claude built-in browser 2026-12-25: Desde 38,50 EUR (Plaza de Toros de La Malagueta, 26/06/2027). Weekly link check 24 Dec flagged the card as price-less."
+  },
+  {
+   "act": "Queen Of Magic",
+   "venue": "louie louie",
+   "date": "2027-01-02",
+   "price": "Desde 11 EUR",
+   "source": "woutick.com page read in Claude in Chrome 2026-12-29: Queen of Magic - Tributo en Louie Louie Live Estepona, El 02/01/2027 a las 23:30, Desde 11,00 EUR, Comprar ahora live"
   }
  ]
 }
