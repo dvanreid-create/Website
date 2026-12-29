@@ -1,6 +1,6 @@
 {
   "_comment": "Auto-written by fever_scrape.py each sweep; read by build_site.py's Featured rail. {sku: Fever plan og:image URL} — used when no manual FEATURED_PHOTO pin.",
-  "generated": "2026-12-28",
+  "generated": "2026-12-29",
   "images": {
     "155745": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720,c_fill,g_auto/fever2/plan/photo/2cdbbc5e-1396-11f0-ad7f-b60b2ede6686.jpg",
     "466621": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720,c_fill,g_auto/fever2/plan/photo/e9d5cc3e-5dc2-11f0-b8c3-f6f755ba7603.jpg",
@@ -91,6 +91,7 @@
     "858710": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720,c_fill,g_auto/fever2/plan/photo/4a86b9fc-058b-11f0-b891-ee87782dfdcc.jpg",
     "519651": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720,c_fill,g_auto/fever2/plan/photo/c860dcea-11df-11ef-979e-86abbbd878c7.jpg",
     "653967": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720,c_fill,g_auto/fever2/plan/photo/0ff84774-599f-11f1-b141-ee2a4135a7f2.png",
-    "809216": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720,c_fill,g_auto/fever2/plan/photo/01ff4670-145b-11f0-8212-f2dde2fbf63d.jpg"
+    "809216": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720,c_fill,g_auto/fever2/plan/photo/01ff4670-145b-11f0-8212-f2dde2fbf63d.jpg",
+    "466821": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720,c_fill,g_auto/fever2/plan/photo/c691a5b2-2128-11f0-ac95-e67227f9b810.jpg"
   }
 }
