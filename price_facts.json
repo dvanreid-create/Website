@@ -840,6 +840,13 @@
    "date": "2027-01-02",
    "price": "Desde 11 EUR",
    "source": "woutick.com page read in Claude in Chrome 2026-12-29: Queen of Magic - Tributo en Louie Louie Live Estepona, El 02/01/2027 a las 23:30, Desde 11,00 EUR, Comprar ahora live"
+  },
+  {
+   "act": "Sarria",
+   "venue": "trinchera",
+   "date": "2027-01-22",
+   "price": "Desde 20 EUR",
+   "source": "malagaentradas.com/?entradas=sarria&eid=3806 read in Claude in Chrome 2026-12-29: Sarria, 22 enero 21:30 h, MALAGA - Sala Trinchera, Precio de la entrada 20 EUR (gastos de gestion incluidos), Comprar present"
   }
  ]
 }
