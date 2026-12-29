@@ -3540,5 +3540,284 @@
 "genre": [],
 "image": "Axolotes Mexicanos 20250424.png",
 "_t": 1798442997.3273869
+},
+"W|en|Absolutely (musician)": {
+"q": "Q133639851",
+"_t": 1798521385.8462386
+},
+"L|Q850412": [
+"r&b contemporáneo",
+"contemporary r&b"
+],
+"L|Q851213": [
+"electronic dance music",
+"música de baile electrónica"
+],
+"E|Q133639851": {
+"qid": "Q133639851",
+"label": "Abby-Lynn Keen",
+"desc": "British singer, songwriter, producer",
+"instance": [
+"human",
+"ser humano"
+],
+"occupation": [
+"cantante",
+"singer",
+"compositor de canciones",
+"songwriter"
+],
+"genre": [
+"pop",
+"pop music",
+"r&b contemporáneo",
+"contemporary r&b",
+"electronic dance music",
+"música de baile electrónica"
+],
+"image": "Absolutely (Abby-Lynn Keen) performing as a support on This Tour May Contain New Music in Łódź (cropped).jpg",
+"_t": 1798521386.538158
+},
+"_seen|absolutely": [],
+"E|Q111082049": {
+"qid": "Q111082049",
+"label": "Absolutely",
+"desc": "2021 Dijon album",
+"instance": [
+"álbum",
+"album"
+],
+"occupation": [],
+"genre": [],
+"image": "",
+"_t": 1798521387.1195514
+},
+"L|Q54365": [
+"ska",
+"ska"
+],
+"L|Q209498": [
+"2 tone",
+"2 tone"
+],
+"E|Q2822045": {
+"qid": "Q2822045",
+"label": "Absolutely",
+"desc": "1980 studio album by Madness",
+"instance": [
+"álbum",
+"album"
+],
+"occupation": [],
+"genre": [
+"ska",
+"ska",
+"pop",
+"pop music",
+"2 tone",
+"2 tone"
+],
+"image": "",
+"_t": 1798521387.7391698
+},
+"L|Q842324": [
+"indie pop",
+"indie pop"
+],
+"E|Q4669845": {
+"qid": "Q4669845",
+"label": "Absolutely",
+"desc": "album by Eurogliders",
+"instance": [
+"álbum",
+"album"
+],
+"occupation": [],
+"genre": [
+"indie pop",
+"indie pop"
+],
+"image": "",
+"_t": 1798521388.2534935
+},
+"L|Q211756": [
+"dance pop",
+"dance-pop"
+],
+"L|Q9778": [
+"electronic music",
+"música electrónica"
+],
+"L|Q187760": [
+"new wave",
+"new wave"
+],
+"L|Q264289": [
+"sophisti-pop",
+"sophisti-pop"
+],
+"L|Q885561": [
+"blue-eyed soul",
+"blue-eyed soul"
+],
+"E|Q4669843": {
+"qid": "Q4669843",
+"label": "Absolutely",
+"desc": "compilation album by ABC",
+"instance": [
+"álbum",
+"album"
+],
+"occupation": [],
+"genre": [
+"dance pop",
+"dance-pop",
+"synth-pop",
+"synth pop",
+"electronic music",
+"música electrónica",
+"new wave",
+"new wave",
+"pop rock",
+"pop rock",
+"sophisti-pop",
+"sophisti-pop",
+"blue-eyed soul",
+"blue-eyed soul"
+],
+"image": "",
+"_t": 1798521388.772176
+},
+"E|Q4669844": {
+"qid": "Q4669844",
+"label": "Absolutely",
+"desc": "music album by Boxer band",
+"instance": [
+"álbum",
+"album"
+],
+"occupation": [],
+"genre": [
+"rock music",
+"rock"
+],
+"image": "",
+"_t": 1798521389.0271587
+},
+"E|Q27907673": {
+"qid": "Q27907673",
+"label": "absolutely",
+"desc": "adverb and interjection",
+"instance": [],
+"occupation": [],
+"genre": [],
+"image": "",
+"_t": 1798521389.288676
+},
+"L|Q852767": [
+"southern rock",
+"rock sureño"
+],
+"E|Q4669846": {
+"qid": "Q4669846",
+"label": "Absolutely",
+"desc": "album by Sister Hazel",
+"instance": [
+"álbum",
+"album"
+],
+"occupation": [],
+"genre": [
+"southern rock",
+"rock sureño"
+],
+"image": "",
+"_t": 1798521389.7899096
+},
+"E|Q4669847": {
+"qid": "Q4669847",
+"label": "Absolutely",
+"desc": "album by Rik Emmett",
+"instance": [
+"álbum",
+"album"
+],
+"occupation": [],
+"genre": [
+"rock music",
+"rock"
+],
+"image": "",
+"_t": 1798521390.0730128
+},
+"E|Q4669849": {
+"qid": "Q4669849",
+"label": "Absolutely",
+"desc": "television series",
+"instance": [
+"television series",
+"serie de televisión"
+],
+"occupation": [],
+"genre": [],
+"image": "",
+"_t": 1798521390.3285532
+},
+"E|Q48798735": {
+"qid": "Q48798735",
+"label": "Absolutely",
+"desc": "1986 single by Eurogliders",
+"instance": [
+"obra de composición musical",
+"musical work/composition"
+],
+"occupation": [],
+"genre": [
+"pop rock",
+"pop rock"
+],
+"image": "",
+"_t": 1798521390.5804436
+},
+"S|absolutely": {
+"n": 0,
+"_t": 1798521390.878031
+},
+"W|en|Adrian Vandenberg": {
+"q": "Q2038293",
+"_t": 1798521398.6695943
+},
+"L|Q1028181": [
+"pintor",
+"painter"
+],
+"E|Q2038293": {
+"qid": "Q2038293",
+"label": "Adrian Vandenberg",
+"desc": "Dutch guitarist",
+"instance": [
+"human",
+"ser humano"
+],
+"occupation": [
+"productor discográfico",
+"record producer",
+"guitarist",
+"guitarrista",
+"compositor",
+"composer",
+"pintor",
+"painter",
+"compositor de canciones",
+"songwriter",
+"musician",
+"músico"
+],
+"genre": [
+"heavy metal",
+"heavy metal music"
+],
+"image": "AdrianVandenberg.jpg",
+"_t": 1798521399.2795372
 }
 }

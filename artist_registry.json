@@ -97,7 +97,11 @@
 },
 "taburete": {
 "name": "Taburete",
-"mles": 57.7
+"mles": 57.7,
+"links": [
+"https://tickets.oneboxtds.com/suitefestivalweb/select/3106198?hl=ca-ES"
+],
+"genre": "festival"
 },
 "luna-sur-tardeo": {
 "name": "LUNA SUR TARDEO",
@@ -161,7 +165,7 @@
 "links": [
 "https://conciertos.club/barcelona/conciertos/130744-miss-caffeina-iglu"
 ],
-"genre": "rock"
+"genre": "mixed"
 },
 "kream-ice-land-by-alvama-ice": {
 "name": "Kream Ice Land by Alvama Ice",
@@ -867,9 +871,9 @@
 "name": "Macaco",
 "mles": 0.0,
 "links": [
-"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=652054&u=https%3A%2F%2Ffeverup.com%2Fm%2F652054&subId1=barcelona&intsrc=CATF_15532"
+"https://conciertos.club/barcelona/conciertos/121347-macaco"
 ],
-"genre": "rock"
+"genre": "mixed"
 },
 "hybrid-park": {
 "name": "Hybrid Park",
@@ -1538,7 +1542,7 @@
 "links": [
 "https://conciertos.club/barcelona/conciertos/128737-cupido"
 ],
-"genre": "rock"
+"genre": "mixed"
 },
 "carmen-ferre": {
 "name": "Carmen Ferre",
@@ -2074,7 +2078,7 @@
 "name": "Blanca la Almendrita",
 "mles": 59.5,
 "links": [
-"https://entradas.conciertos.club/es/events/blanca-la-almendrita-27-de-febrero-barcelona-marula-cafe"
+"https://conciertos.club/barcelona/conciertos/130797-blanca-la-almendrita"
 ],
 "genre": "mixed"
 },
@@ -6212,7 +6216,7 @@
 "links": [
 "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=620316&u=https%3A%2F%2Ffeverup.com%2Fm%2F620316&subId1=barcelona&intsrc=CATF_15532"
 ],
-"genre": "jazz"
+"genre": "mixed"
 },
 "alcala-norte": {
 "name": "Alcalá Norte",
@@ -6220,7 +6224,7 @@
 "links": [
 "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=695477&u=https%3A%2F%2Ffeverup.com%2Fm%2F695477&subId1=barcelona&intsrc=CATF_15532"
 ],
-"genre": "rock"
+"genre": "mixed"
 },
 "el-sonido-de-motown": {
 "name": "El Sonido de Motown",
@@ -6280,12 +6284,12 @@
 "genre": "urban"
 },
 "lagos": {
-"name": "LAGOS",
+"name": "Lagos",
 "mles": 0.0,
 "links": [
-"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Flagos-entradas%2F1827842498&subId1=madrid"
+"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fartist%2Flagos-entradas%2F1163703&subId1=barcelona"
 ],
-"genre": "pop"
+"genre": "urban"
 },
 "michael-schenker-msg": {
 "name": "Michael Schenker MSG",
@@ -6299,9 +6303,9 @@
 "name": "Squeeze",
 "mles": 0.0,
 "links": [
-"https://www.jacksonlive.es/noticia/gira-de-squeeze-en-espana-2027"
+"https://www.taquilla.com/barcelona/sala-apolo-barcelona"
 ],
-"genre": "rock"
+"genre": "mixed"
 },
 "mono": {
 "name": "MONO",
@@ -6355,7 +6359,7 @@
 "name": "Manowar",
 "mles": 0.0,
 "links": [
-"https://www.olimpicarena.com/en/agenda/manowar/"
+"https://www.ticketle.es/manowar-barcelona-tickets-20-03-2027/event/637229"
 ],
 "genre": "rock"
 },
@@ -6387,9 +6391,9 @@
 "name": "La Zowi",
 "mles": 0.0,
 "links": [
-"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Fla-zowi-entradas%2F1101192042&subId1=madrid"
+"https://www.laganzua.net/conciertos/la-zowi-barcelona-1018695"
 ],
-"genre": "urban"
+"genre": "mixed"
 },
 "aniversario-fulanita-de-tal": {
 "name": "Aniversario Fulanita de Tal",
@@ -6408,7 +6412,7 @@
 "genre": "urban"
 },
 "kaleo": {
-"name": "Kaleo",
+"name": "KALEO",
 "mles": 0.0,
 "links": [
 "https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Fkaleo-way-down-we-go-tour-entradas%2F449488343&subId1=barcelona"
@@ -6499,9 +6503,11 @@
 "name": "Afro Latin Jam All Stars",
 "mles": 0.0,
 "links": [
-"https://entradas.conciertos.club/es/events/afro-latin-jam-all-stars-en-marula-cafe"
+"https://conciertos.club/barcelona/conciertos/77393-afro-latin-jam-all-stars/1802637000",
+"https://conciertos.club/barcelona/conciertos/77393-afro-latin-jam-all-stars/1803241800",
+"https://conciertos.club/barcelona/conciertos/77393-afro-latin-jam-all-stars/1803846600"
 ],
-"genre": "jazz"
+"genre": "mixed"
 },
 "the-velvet-trio-blanca-funes": {
 "name": "The Velvet Trio & Blanca Funes",
@@ -6515,7 +6521,7 @@
 "name": "Solo Chopin",
 "mles": 0.0,
 "links": [
-"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=384883&u=https%3A%2F%2Ffeverup.com%2Fm%2F384883&subId1=barcelona&intsrc=CATF_15532"
+"https://conciertos.club/barcelona/conciertos/118913-solo-chopin/1803582000"
 ],
 "genre": "classical"
 },
@@ -6533,7 +6539,7 @@
 "links": [
 "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=596314&u=https%3A%2F%2Ffeverup.com%2Fm%2F596314&subId1=barcelona&intsrc=CATF_15532"
 ],
-"genre": "jazz"
+"genre": "mixed"
 },
 "dalvis-band": {
 "name": "Dalvis Band",
@@ -6563,7 +6569,9 @@
 "name": "Solo Piano",
 "mles": 0.0,
 "links": [
-"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=384885&u=https%3A%2F%2Ffeverup.com%2Fm%2F384885&subId1=barcelona&intsrc=CATF_15532"
+"https://conciertos.club/barcelona/conciertos/123734-solo-piano/1802547000",
+"https://conciertos.club/barcelona/conciertos/123734-solo-piano/1803151800",
+"https://conciertos.club/barcelona/conciertos/123734-solo-piano/1803756600"
 ],
 "genre": "classical"
 },
@@ -6860,10 +6868,9 @@
 "name": "Siloé",
 "mles": 0.0,
 "links": [
-"https://www.stubhub.ie/siloe-tickets-barcelona-sant-jordi-club-12-2-2027/event/107690316/",
-"https://www.jacksonlive.es/concierto/concierto-de-siloe-en-barcelona-13-de-febrero"
+"https://conciertos.club/barcelona/conciertos/128252-siloe"
 ],
-"genre": "rock"
+"genre": "mixed"
 },
 "tributo-a-phil-collins": {
 "name": "Tributo a Phil Collins",
@@ -7333,7 +7340,7 @@
 "name": "Un Viaje al Corazón de Nueva Orleans",
 "mles": 0.0,
 "links": [
-"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=304651&u=https%3A%2F%2Ffeverup.com%2Fm%2F304651&subId1=barcelona&intsrc=CATF_15532"
+"https://conciertos.club/barcelona/conciertos/133134-un-viaje-al-corazon-de-nueva-orleans-the-jazz-room"
 ],
 "genre": "jazz"
 },
@@ -7341,7 +7348,7 @@
 "name": "Enslaved",
 "mles": 0.0,
 "links": [
-"https://conciertos.club/barcelona/locales/sala-razzmatazz-2"
+"https://conciertos.club/barcelona/conciertos/128722-enslaved-solstafir-gaahl-s-wyrd"
 ],
 "genre": "rock"
 },
@@ -7365,7 +7372,7 @@
 "name": "Almost Monday",
 "mles": 0.0,
 "links": [
-"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Falmost-monday-thank-god-its-almost-monday-tour-entradas%2F555895894&subId1=barcelona"
+"https://conciertos.club/barcelona/conciertos/128721-almost-monday"
 ],
 "genre": "rock"
 },
@@ -7375,7 +7382,7 @@
 "links": [
 "https://conciertos.club/barcelona/conciertos/130663-espiritu-system"
 ],
-"genre": "electronic"
+"genre": "mixed"
 },
 "hanz-ruiz": {
 "name": "Hanz Ruiz",
@@ -7415,7 +7422,7 @@
 "links": [
 "https://conciertos.club/barcelona/conciertos/119890-she-past-away"
 ],
-"genre": "rock"
+"genre": "mixed"
 },
 "la-mare": {
 "name": "La Mare",
@@ -7437,9 +7444,9 @@
 "name": "Henge",
 "mles": 0.0,
 "links": [
-"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Fhenge-entradas%2F2622331&subId1=barcelona"
+"https://conciertos.club/barcelona/conciertos/125388-henge"
 ],
-"genre": "rock"
+"genre": "mixed"
 },
 "g-la-sosita": {
 "name": "G La Sosita",
@@ -7447,15 +7454,15 @@
 "links": [
 "https://conciertos.club/barcelona/conciertos/128718-g-la-sosita"
 ],
-"genre": "urban"
+"genre": "mixed"
 },
 "socunbohemio": {
 "name": "Socunbohemio",
 "mles": 0.0,
 "links": [
-"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fartist%2Fsocunbohemio-entradas%2F1154074&subId1=barcelona"
+"https://conciertos.club/barcelona/conciertos/126332-socunbohemio"
 ],
-"genre": "electronic"
+"genre": "mixed"
 },
 "concierto-de-blues": {
 "name": "Concierto de Blues",
@@ -7487,7 +7494,7 @@
 "links": [
 "https://conciertos.club/barcelona/conciertos/128736-tk-mami"
 ],
-"genre": "urban"
+"genre": "mixed"
 },
 "roller-derby": {
 "name": "Roller Derby",
@@ -7503,7 +7510,7 @@
 "links": [
 "https://conciertos.club/barcelona/conciertos/130743-victorias-volavent"
 ],
-"genre": "rock"
+"genre": "mixed"
 },
 "zea-mays": {
 "name": "Zea Mays",
@@ -7511,7 +7518,7 @@
 "links": [
 "https://conciertos.club/barcelona/conciertos/128735-zea-mays"
 ],
-"genre": "rock"
+"genre": "mixed"
 },
 "cult-of-luna": {
 "name": "Cult of Luna",
@@ -7669,9 +7676,9 @@
 "name": "Bardero$",
 "mles": 0.0,
 "links": [
-"https://dice.fm/event/dlgdgo-bardero-show-13th-mar-sala-bikini-barcelona-tickets"
+"https://www.laganzua.net/conciertos/bardero-barcelona-1018668"
 ],
-"genre": "urban"
+"genre": "mixed"
 },
 "opera-hits": {
 "name": "Ópera Hits",
@@ -7687,7 +7694,7 @@
 "links": [
 "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=796814&u=https%3A%2F%2Ffeverup.com%2Fm%2F796814&subId1=barcelona&intsrc=CATF_15532"
 ],
-"genre": "rock"
+"genre": "mixed"
 },
 "los-estanques": {
 "name": "Los Estanques",
@@ -7695,23 +7702,23 @@
 "links": [
 "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=834394&u=https%3A%2F%2Ffeverup.com%2Fm%2F834394&subId1=barcelona&intsrc=CATF_15532"
 ],
-"genre": "rock"
+"genre": "mixed"
 },
 "veintiuno": {
 "name": "Veintiuno",
 "mles": 0.0,
 "links": [
-"https://conciertos.club/barcelona/conciertos/130741-veintiuno"
+"https://www.codetickets.com/portal/salamandra/online/37910/lets:-veintiuno-+-nepal-nepal"
 ],
-"genre": "rock"
+"genre": "mixed"
 },
 "moonspell": {
 "name": "Moonspell",
 "mles": 0.0,
 "links": [
-"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Fmoonspell-iotunn-todomal-entradas%2F570143721&subId1=barcelona"
+"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2F2011958618%3Fbrand%3Dbase_mb_es&subId1=barcelona"
 ],
-"genre": "rock"
+"genre": "mixed"
 },
 "yonaka": {
 "name": "Yonaka",
@@ -7733,31 +7740,31 @@
 "name": "ThatKid",
 "mles": 0.0,
 "links": [
-"https://conciertos.club/barcelona/conciertos/128730-thatkid"
+"https://dice.fm/event/mxwb2r"
 ],
-"genre": "urban"
+"genre": "mixed"
 },
 "la-casa-azul": {
 "name": "La Casa Azul",
 "mles": 0.0,
 "links": [
-"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=523702&u=https%3A%2F%2Ffeverup.com%2Fm%2F523702&subId1=barcelona&intsrc=CATF_15532"
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=695486&u=https%3A%2F%2Ffeverup.com%2Fm%2F695486&subId1=barcelona&intsrc=CATF_15532"
 ],
-"genre": "pop"
+"genre": "mixed"
 },
 "ruben-pozo": {
 "name": "Rubén Pozo",
 "mles": 0.0,
 "links": [
-"https://conciertos.club/barcelona/conciertos/122342-ruben-pozo"
+"https://dice.fm/partner/tickets/event/yoxvx2-ruben-pozo-19th-mar-razzmatazz-3-barcelona-tickets"
 ],
-"genre": "rock"
+"genre": "pop"
 },
 "dani-martin": {
 "name": "Dani Martín",
 "mles": 0.0,
 "links": [
-"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&clickref=barcelona&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-dani-martin-gira-25-p-t-s-anos-barcelona%2F"
+"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&clickref=barcelona&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-dani-martin-gira-25-p-t-s-ano-barcelona%2F"
 ],
 "genre": "pop"
 },
@@ -7781,9 +7788,9 @@
 "name": "Tramhaus",
 "mles": 0.0,
 "links": [
-"https://www.laguiago.com/cataluna/barcelona/tramhaus-en-razz-3-barcelona-2027-31680758/"
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=648897&u=https%3A%2F%2Ffeverup.com%2Fm%2F648897&subId1=barcelona&intsrc=CATF_15532"
 ],
-"genre": "rock"
+"genre": "mixed"
 },
 "blanco-white": {
 "name": "Blanco White",
@@ -7815,7 +7822,7 @@
 "links": [
 "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=796819&u=https%3A%2F%2Ffeverup.com%2Fm%2F796819&subId1=barcelona&intsrc=CATF_15532"
 ],
-"genre": "rock"
+"genre": "mixed"
 },
 "la-la-love-you-tour": {
 "name": "La La Love You Tour",
@@ -7963,5 +7970,544 @@
 "https://www.lacocheraentradas.com/shows/details/2779/potato"
 ],
 "genre": "urban"
+},
+"neon-collective-tributes": {
+"name": "Neon Collective Tributes",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/barcelona/conciertos/130745-neon-collective-tributes"
+],
+"genre": "tribute"
+},
+"allergiques-al-pollen": {
+"name": "Al·lèrgiques al Pol·len",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/barcelona/conciertos/125299-al-lergiques-al-pol-len"
+],
+"genre": "mixed"
+},
+"diada-de-l-antic-cantaire-xarxa-coral": {
+"name": "Diada de l'Antic Cantaire: Xarxa Coral",
+"mles": 0.0,
+"links": [
+"https://www.palaumusica.cat/es/plan-para-un-fin-de-semana_1651334"
+],
+"genre": "mixed"
+},
+"alosa": {
+"name": "Alosa",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/barcelona/conciertos/133321-alosa"
+],
+"genre": "mixed"
+},
+"the-heroes-experience-tributo-a-heroes-del-silencio": {
+"name": "The Héroes Experience: Tributo a Héroes del Silencio",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/barcelona/conciertos/129093-the-heroes-experience-tributo-a-heroes-del-silencio"
+],
+"genre": "tribute"
+},
+"tributo-a-marvin-gaye-una-noche-de-soul": {
+"name": "Tributo a Marvin Gaye: Una Noche de Soul",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/barcelona/conciertos/118758-tributo-a-marvin-gaye-una-noche-de-soul-the-jazz-room"
+],
+"genre": "jazz"
+},
+"the-monsters": {
+"name": "The Monsters",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/barcelona/conciertos/130722-the-monsters"
+],
+"genre": "mixed"
+},
+"nto": {
+"name": "NTO",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/barcelona/conciertos/125298-nto"
+],
+"genre": "electronic"
+},
+"hofe": {
+"name": "Hofe",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/barcelona/locales/la-nau"
+],
+"genre": "mixed"
+},
+"kevin-saunderson-mathew-jonson": {
+"name": "Kevin Saunderson & Mathew Jonson",
+"mles": 0.0,
+"links": [
+"https://www.tomaticket.es/es-es/artista/bikini/barcelona"
+],
+"genre": "electronic"
+},
+"linkoln-park-tributo-a-linkin-park": {
+"name": "Linkoln Park: Tributo a Linkin Park",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/barcelona/conciertos/128719-linkoln-park-tributo-a-linkin-park"
+],
+"genre": "tribute"
+},
+"malifeta": {
+"name": "Malifeta",
+"mles": 0.0,
+"links": [
+"https://www.laguiago.com/cataluna/barcelona/malifeta-33184283/"
+],
+"genre": "mixed"
+},
+"dominguinho": {
+"name": "Dominguinho",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/barcelona/conciertos/130834-dominguinho"
+],
+"genre": "mixed"
+},
+"luis-brea": {
+"name": "Luis Brea",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/barcelona/conciertos/130721-luis-brea"
+],
+"genre": "mixed"
+},
+"begut": {
+"name": "Begut",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/barcelona/conciertos/129189-begut"
+],
+"genre": "mixed"
+},
+"perfecto-miserable": {
+"name": "Perfecto Miserable",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/barcelona/conciertos/125387-perfecto-miserable"
+],
+"genre": "mixed"
+},
+"the-soulbreaker-company-en-barcelona": {
+"name": "THE SOULBREAKER COMPANY en Barcelona",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/entradas-the-soulbreaker-company-barcelona-2"
+],
+"genre": "mixed"
+},
+"diagnostico-binario-en-barcelona": {
+"name": "DIAGNÓSTICO BINARIO en Barcelona",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/entradas-diagnostico-binario-barcelona"
+],
+"genre": "mixed"
+},
+"adrian-vandenberg": {
+"name": "ADRIAN VANDENBERG",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/entradas-adrian-vandenberg-en-barcelona"
+],
+"genre": "mixed"
+},
+"dynamite-shakers-en-barcelona": {
+"name": "DYNAMITE SHAKERS en Barcelona",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/entradas-dynamite-shakers-barcelona"
+],
+"genre": "mixed"
+},
+"tullianos-acoustic-band-tributo-a-jethro-tull-en-barcelona": {
+"name": "Tullianos Acoustic Band tributo a Jethro Tull en Barcelona",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/tullianos-en-barcelona-2027"
+],
+"genre": "tribute"
+},
+"jared-james-nichols": {
+"name": "JARED JAMES NICHOLS",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/jared-james-nichols-en-barcelona-3"
+],
+"genre": "mixed"
+},
+"angel-i-dimoni-i-presentacio-disc-d-otem": {
+"name": "Àngel i Dimoni I Presentació Disc d'OTEM",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/angel-i-dimoni-i-presentacio-disc-d-otem"
+],
+"genre": "mixed"
+},
+"jesus-jones": {
+"name": "JESUS JONES",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/entradas-jesus-jones-barcelona"
+],
+"genre": "mixed"
+},
+"vulgaria": {
+"name": "VULGARIA",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/vulgaria-savonis-en-barcelona"
+],
+"genre": "mixed"
+},
+"niebla-sonica-en-barcelona": {
+"name": "NIEBLA SÓNICA en Barcelona",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/entradas-niebla-sonica-barcelona"
+],
+"genre": "mixed"
+},
+"anaiis": {
+"name": "anaiis",
+"mles": 0.0,
+"links": [
+"https://www.primaverasound.com/es/tours/anaiis-barcelona-sala-upload-madrid-sala-villanos-marzo-2027"
+],
+"genre": "electronic"
+},
+"orpheus-chamber-orchestra-branford-marsalis": {
+"name": "Orpheus Chamber Orchestra & Branford Marsalis",
+"mles": 0.0,
+"links": [
+"https://www.barcelonaobertura.com/concert/orpheus-chamber-orchestra-of-new-york-branford-marsalis/"
+],
+"genre": "classical"
+},
+"chase-matthew": {
+"name": "Chase Matthew",
+"mles": 0.0,
+"links": [
+"https://www.requesound.com/conciertos/chase-matthew-en-concierto-en-barcelona/"
+],
+"genre": "mixed"
+},
+"odissea-i-els-colors-del-mar-d-iniesta": {
+"name": "Odissea i els colors del mar d'Iniesta",
+"mles": 0.0,
+"links": [
+"https://www.palaumusica.cat/en/choirs-agenda_1160732"
+],
+"genre": "classical"
+},
+"odetari": {
+"name": "Odetari",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=881019&u=https%3A%2F%2Ffeverup.com%2Fm%2F881019&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "mixed"
+},
+"curtcircuit-naim": {
+"name": "Curtcircuit: NAIM",
+"mles": 0.0,
+"links": [
+"https://sala-apolo.com/en/event/naim-20270310-7477"
+],
+"genre": "mixed"
+},
+"gran-gala-flamenco": {
+"name": "Gran Gala Flamenco",
+"mles": 0.0,
+"links": [
+"https://www.palaumusica.cat/en/gran-gala-flamenco_927626",
+"https://oazis.app/en/event/gran-gala-flamenc-barcelona-2027-03-23",
+"https://oazis.app/en/event/gran-gala-flamenc-barcelona-2027-03-28"
+],
+"genre": "flamenco"
+},
+"obra-vocal-en-llati-d-antoni-soler": {
+"name": "Obra vocal en llatí d'Antoni Soler",
+"mles": 0.0,
+"links": [
+"https://www.palaumusica.cat/en/la-grande-chapelle-albert-recasens_1623849"
+],
+"genre": "mixed"
+},
+"lucho-rk": {
+"name": "Lucho RK",
+"mles": 0.0,
+"links": [
+"https://www.tomaticket.es/es-es/entradas-lucho-rk-sordo-de-un-pie-tour-2027-en-barcelona",
+"https://www.laganzua.net/conciertos/lucho-rk-tercera-fecha-barcelona-barcelona-1017802"
+],
+"genre": "mixed"
+},
+"biennal-de-quartets-modigliani-quartet": {
+"name": "Biennal de Quartets: Modigliani Quartet",
+"mles": 0.0,
+"links": [
+"https://www.auditori.cat/ca/esdeveniment/biennal-quartets-modigliani-quartet/"
+],
+"genre": "classical"
+},
+"the-pineapple-thief": {
+"name": "The Pineapple Thief",
+"mles": 0.0,
+"links": [
+"https://www.madnesslive.es/en/concerts-in-barcelona/2054"
+],
+"genre": "rock"
+},
+"banco-mediolanum-guitar-bcn-2027-dollar-selmouni": {
+"name": "Banco Mediolanum Guitar BCN 2027: Dollar Selmouni",
+"mles": 0.0,
+"links": [
+"https://sala-apolo.com/en/event/banco-mediolanum-guitar-bcn-2027-dollar-selmouni-7310"
+],
+"genre": "festival"
+},
+"fujiya-miyagi": {
+"name": "Fujiya & Miyagi",
+"mles": 0.0,
+"links": [
+"https://www.codetickets.com/portal/salamandra/online/37909/102285"
+],
+"genre": "electronic"
+},
+"paco-pecado": {
+"name": "Paco Pecado",
+"mles": 0.0,
+"links": [
+"https://ajuntament.barcelona.cat/familia/es/detall/concert-paco-pecado_99400785607.html"
+],
+"genre": "mixed"
+},
+"biennal-de-quartets-cosmos-quartet-arete-quartet": {
+"name": "Biennal de Quartets: Cosmos Quartet & Areté Quartet",
+"mles": 0.0,
+"links": [
+"https://www.auditori.cat/ca/esdeveniment/biennal-quartets-cosmos-quartet-arete-quartet/"
+],
+"genre": "classical"
+},
+"alex-perez": {
+"name": "Àlex Pérez",
+"mles": 0.0,
+"links": [
+"https://www.codetickets.com/portal/curtcircuit/online/38488/alex-perez-sidecar"
+],
+"genre": "mixed"
+},
+"svetlana": {
+"name": "Svetlana",
+"mles": 0.0,
+"links": [
+"https://entradas.codetickets.com/entradas/svetlana-al-sant-jordi-club-barcelona/80490/propagandapelfet/svetlana"
+],
+"genre": "mixed"
+},
+"l-heroica-de-beethoven": {
+"name": "L'Heroica de Beethoven",
+"mles": 0.0,
+"links": [
+"https://www.palaumusica.cat/en/eroica-by-beethoven_1614016"
+],
+"genre": "mixed"
+},
+"elisa": {
+"name": "Elisa",
+"mles": 0.0,
+"links": [
+"https://tickets.songkick.com/concerts/43567298-elisa-at-la-2-de-apolo"
+],
+"genre": "mixed"
+},
+"absolutely": {
+"name": "Absolutely",
+"mles": 0.0,
+"links": [
+"https://www.livenation.es/event/absolutely-paracosm-the-tour-barcelona-tickets-edp1718494"
+],
+"genre": "mixed"
+},
+"trio-fazil-say": {
+"name": "Trio Fazil Say",
+"mles": 0.0,
+"links": [
+"https://entrades.palaumusica.cat/selection/event/seat?perfId=10229771503617"
+],
+"genre": "mixed"
+},
+"a-night-with-anna-netrebko-brian-jagde-and-george-petean": {
+"name": "A Night with Anna Netrebko, Brian Jagde and George Petean",
+"mles": 0.0,
+"links": [
+"https://liceubarcelona.koobin.com/ca/anna-netrebko--brian-jadge-20270317-1930"
+],
+"genre": "classical"
+},
+"grand-final-72nd-maria-canals-international-piano-competition": {
+"name": "Grand Final: 72nd Maria Canals International Piano Competition",
+"mles": 0.0,
+"links": [
+"https://palaumusica-promot.shop.secutix.com/selection/event/date?lang=en&productId=10229884460871"
+],
+"genre": "classical"
+},
+"aloboi": {
+"name": "Aloboi",
+"mles": 0.0,
+"links": [
+"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2F329380388&subId1=barcelona"
+],
+"genre": "mixed"
+},
+"bach-s-st-matthew-passion-with-simon-rattle": {
+"name": "Bach's St Matthew Passion with Simon Rattle",
+"mles": 0.0,
+"links": [
+"https://entradas.palaumusica.cat/selection/event/date?lang=en&productId=10229751176315"
+],
+"genre": "mixed"
+},
+"leo-middea": {
+"name": "Leo Middea",
+"mles": 0.0,
+"links": [
+"https://shotgun.live/en/artists/leomiddea"
+],
+"genre": "mixed"
+},
+"saint-etienne": {
+"name": "Saint Etienne",
+"mles": 0.0,
+"links": [
+"https://www.laganzua.net/conciertos/saint-etienne-barcelona-1017971"
+],
+"genre": "mixed"
+},
+"dave-bolano": {
+"name": "Dave Bolaño",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=880803&u=https%3A%2F%2Fwww.feverup.com%2Fen%2Fbarcelona%2Fm%2F880803&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "festival"
+},
+"viva-belgrado": {
+"name": "Viva Belgrado",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=695495&u=https%3A%2F%2Ffeverup.com%2Fm%2F695495&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "mixed"
+},
+"iq": {
+"name": "IQ",
+"mles": 0.0,
+"links": [
+"https://www.jacksonlive.es"
+],
+"genre": "rock"
+},
+"bach-s-st-matthew-passion": {
+"name": "Bach's St Matthew Passion",
+"mles": 0.0,
+"links": [
+"https://www.palaumusica.cat/en/collegium-1704-luks_1624044"
+],
+"genre": "mixed"
+},
+"shego": {
+"name": "Shego",
+"mles": 0.0,
+"links": [
+"https://www.songkick.com/es/concerts/43440191-shego-at-parallel-62"
+],
+"genre": "mixed"
+},
+"angel-stanich-band": {
+"name": "Angel Stanich Band",
+"mles": 0.0,
+"links": [
+"https://www.eventim-light.com/es/a/686c2be46e5e9b33603f8819/e/6accef4634ee3bcc806569c7"
+],
+"genre": "mixed"
+},
+"nikita-kiselov": {
+"name": "Nikita Kiselov",
+"mles": 0.0,
+"links": [
+"https://bikinibcn.com/club/"
+],
+"genre": "mixed"
+},
+"clair-obscur-expedition-33": {
+"name": "Clair Obscur: Expedition 33",
+"mles": 0.0,
+"links": [
+"https://www.doctormusic.com/concert-2027-clair-obscur-expedition-33-a-painted-symphony-barcelona"
+],
+"genre": "classical"
+},
+"barcelona-guitar-trio-dance": {
+"name": "Barcelona Guitar Trio & Dance",
+"mles": 0.0,
+"links": [
+"https://www.palaumusica.cat/en/barcelona-guitar-trio-dance_1018227"
+],
+"genre": "tribute"
+},
+"tatta": {
+"name": "Tatta",
+"mles": 0.0,
+"links": [
+"https://www.tomaticket.es/es-us/recintos/razzmatazz-3-barcelona"
+],
+"genre": "mixed"
+},
+"omah-lay": {
+"name": "Omah Lay",
+"mles": 0.0,
+"links": [
+"https://dice.fm/event/6dkwe7-omah-lay-x-afrobrunch-barcelona-world-tour-27th-mar-razzmatazz-barcelona-tickets"
+],
+"genre": "mixed"
+},
+"matinee-easter-weekend-pervert": {
+"name": "Matinée Easter Weekend: Pervert",
+"mles": 0.0,
+"links": [
+"https://notelimites.com/en/eventos/matinee-easter-weekend-pervert-tm-zy7ga4"
+],
+"genre": "mixed"
+},
+"ak-chamel": {
+"name": "AK'Chamel",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=857212&u=https%3A%2F%2Ffeverup.com%2Fm%2F857212&subId1=barcelona&intsrc=CATF_15532"
+],
+"genre": "mixed"
+},
+"matinee-easter-weekend-guapo": {
+"name": "Matinée Easter Weekend: Guapo",
+"mles": 0.0,
+"links": [
+"https://matineeeaster.net/en/"
+],
+"genre": "mixed"
 }
 }

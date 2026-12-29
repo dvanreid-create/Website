@@ -1,6 +1,6 @@
 {
- "count": 11,
- "generated": "2026-12-28T05:18:14Z",
+ "count": 9,
+ "generated": "2026-12-29T05:18:57Z",
  "items": [
   {
    "sku": "entradas-leyendas-y-misteros",
@@ -137,43 +137,11 @@
    "cat": "Musicals & Theatre",
    "v": "Málaga",
    "area": "Málaga",
-   "p": "From €32.50",
+   "p": "From €30.00",
    "img": "https://www.entradas.com/obj/media/ES-eventim/teaser/222x222/2026/222x222_cabaret27.png",
    "src": "entradas",
    "ticket": "https://www.awin1.com/cread.php?awinmid=24761&awinaffid=2958081&ued=https%3A%2F%2Fwww.entradas.com%2Fen%2Fartist%2Fcabaret%2F",
    "url": "https://www.entradas.com/en/artist/cabaret/",
-   "rating": 0,
-   "nrev": 0,
-   "idx": 1
-  },
-  {
-   "sku": "entradas-hora-y-media-del-club-de-la-comedia",
-   "n": "La Hora y Media de El Club de la Comedia",
-   "c": "theatre",
-   "cat": "Musicals & Theatre",
-   "v": "Málaga",
-   "area": "Málaga",
-   "p": "From €27.00",
-   "img": "https://www.entradas.com/obj/media/ES-eventim/teaser/222x222/2026/ElClubComediaCambioRecinto_222x222.jpg",
-   "src": "entradas",
-   "ticket": "https://www.awin1.com/cread.php?awinmid=24761&awinaffid=2958081&ued=https%3A%2F%2Fwww.entradas.com%2Fen%2Fartist%2Fhora-y-media-del-club-de-la-comedia%2F",
-   "url": "https://www.entradas.com/en/artist/hora-y-media-del-club-de-la-comedia/",
-   "rating": 0,
-   "nrev": 0,
-   "idx": 1
-  },
-  {
-   "sku": "entradas-la-bella-y-la-bestia-el-musical",
-   "n": "The Beauty And The Beast",
-   "c": "theatre",
-   "cat": "Musicals & Theatre",
-   "v": "Málaga",
-   "area": "Málaga",
-   "p": "From €27.00",
-   "img": "https://www.entradas.com/obj/media/ES-eventim/teaser/222x222/2026/labellaylabestia_valladolid_222x222.png",
-   "src": "entradas",
-   "ticket": "https://www.awin1.com/cread.php?awinmid=24761&awinaffid=2958081&ued=https%3A%2F%2Fwww.entradas.com%2Fen%2Fartist%2Fla-bella-y-la-bestia-el-musical%2F",
-   "url": "https://www.entradas.com/en/artist/la-bella-y-la-bestia-el-musical/",
    "rating": 0,
    "nrev": 0,
    "idx": 1

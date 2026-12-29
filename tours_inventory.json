@@ -1,7 +1,7 @@
 {
   "_comment": "Auto-written by tours_scrape.py each sweep; read by build_site.py for Málaga Tours & More. Tours first (biggest Fever commission).",
-  "generated": "2026-12-28",
-  "count": 116,
+  "generated": "2026-12-29",
+  "count": 117,
   "items": [
     {
       "sku": "194665",
@@ -142,6 +142,20 @@
       "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=872171&u=https%3A%2F%2Ffeverup.com%2Fm%2F872171&intsrc=CATF_15532",
       "feat": 0,
       "d": "Enjoy “Himar Armas: Adulto en Prácticas” Monologue at Belushi Club de Comedia in Zaragoza. A hilarious, interactive monologue about surviving adult life. Get your tickets now!"
+    },
+    {
+      "sku": "857145",
+      "n": "Afternoon Tea at a historic palace in Granada",
+      "c": "tours",
+      "cat": "Day Trip",
+      "v": "Málaga",
+      "area": "Málaga",
+      "p": "From €27",
+      "img": "9799427a-8de0-4237-98ff-0e1c79c19e74.png",
+      "url": "https://feverup.com/m/857145/en",
+      "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=857145&u=https%3A%2F%2Ffeverup.com%2Fm%2F857145&intsrc=CATF_15532",
+      "feat": 0,
+      "d": "Enjoy afternoon tea at a 19th-century palace in Granada, with sweet treats, savoury sandwiches, and coffee, tea or juice!"
     },
     {
       "sku": "141812",
@@ -299,7 +313,7 @@
     },
     {
       "sku": "693796",
-      "n": "Caminito del Rey: Guided Day Trip from the Costa del Sol",
+      "n": "Caminito del Rey: guided day trip from the Costa del Sol",
       "c": "tours",
       "cat": "Day Trip",
       "v": "Málaga",
@@ -309,7 +323,7 @@
       "url": "https://feverup.com/m/693796/en",
       "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=693796&u=https%3A%2F%2Ffeverup.com%2Fm%2F693796&intsrc=CATF_15532",
       "feat": 0,
-      "d": "Caminito del Rey: Guided day trip from the Costa del Sol in Málaga. Get your tickets on Fever now!"
+      "d": "Caminito del Rey: guided day trip from the Costa del Sol in Málaga. Get your tickets on Fever now!"
     },
     {
       "sku": "693797",
@@ -522,18 +536,18 @@
       "d": "🎬 An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness. 🕒 Release date: 2026-11-11 🎥 Director: Ti West ⭐ C"
     },
     {
-      "sku": "720957",
-      "n": "Edgar Allan Poe Speakeasy Málaga",
+      "sku": "880183",
+      "n": "Edgar Allan Poe Speakeasy Granada",
       "c": "tours",
-      "cat": "Experience",
+      "cat": "Day Trip",
       "v": "Málaga",
       "area": "Málaga",
-      "p": "From €42",
+      "p": "From €30",
       "img": "55b4bbf4-195c-11f1-8bbb-e6d239827f8b.jpg",
-      "url": "https://feverup.com/m/720957/en",
-      "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=720957&u=https%3A%2F%2Ffeverup.com%2Fm%2F720957&intsrc=CATF_15532",
+      "url": "https://feverup.com/m/880183/en",
+      "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=880183&u=https%3A%2F%2Ffeverup.com%2Fm%2F880183&intsrc=CATF_15532",
       "feat": 0,
-      "d": "Enjoy Edgar Allan Poe’s works, brought to life by expert historians and paired with themed cocktails in Málaga. Get your tickets now!"
+      "d": "Enjoy the works of Edgar Allan Poe told by expert historians and paired with themed cocktails in Granada. Get your tickets!"
     },
     {
       "sku": "655977",
@@ -578,34 +592,6 @@
       "d": "MADRING is preparing to host the FORMULA 1 LENOVO GRAN PREMIO DE ESPAÑA in September 2027. Get your tickets now for F1® in Madrid!"
     },
     {
-      "sku": "632234",
-      "n": "Funzo in Málaga",
-      "c": "tours",
-      "cat": "Experience",
-      "v": "Málaga",
-      "area": "Málaga",
-      "p": "From €26",
-      "img": "c7ffa166-3eef-11f1-8e0f-ea9ced2918a7.jpg",
-      "url": "https://feverup.com/m/632234/en",
-      "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=632234&u=https%3A%2F%2Ffeverup.com%2Fm%2F632234&intsrc=CATF_15532",
-      "feat": 0,
-      "d": "Funzo presents his new album TDAH on January 09, 2027, at Sala Paris 15, Málaga. Get your tickets now!"
-    },
-    {
-      "sku": "590844",
-      "n": "Geoparque de Granada: Tour guiado + Transporte",
-      "c": "tours",
-      "cat": "Day Trip",
-      "v": "Málaga",
-      "area": "Málaga",
-      "p": "From €125",
-      "img": "04b574de-13c4-11f1-9c7e-0ed8c20a11cb.jpeg",
-      "url": "https://feverup.com/m/590844/en",
-      "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=590844&u=https%3A%2F%2Ffeverup.com%2Fm%2F590844&intsrc=CATF_15532",
-      "feat": 0,
-      "d": "Geoparque de Granada: Tour guiado + Transporte in Granada. Get your tickets on Fever now!"
-    },
-    {
       "sku": "837652",
       "n": "Godzilla Minus Zero",
       "c": "tours",
@@ -646,6 +632,34 @@
       "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=89659&u=https%3A%2F%2Ffeverup.com%2Fm%2F89659&intsrc=CATF_15532",
       "feat": 0,
       "d": "Individual tickets to visit the Alcazaba of Malaga with art historian guide. Duration: 1 hour approx. Get your tickets now!"
+    },
+    {
+      "sku": "502738",
+      "n": "Healthy Poke Maracena (Go Fit)",
+      "c": "tours",
+      "cat": "Experience",
+      "v": "Málaga",
+      "area": "Málaga",
+      "p": "From €14",
+      "img": "40675a2a-02a2-11f1-9f02-f6c37d028681.jpeg",
+      "url": "https://feverup.com/m/502738/en",
+      "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=502738&u=https%3A%2F%2Ffeverup.com%2Fm%2F502738&intsrc=CATF_15532",
+      "feat": 0,
+      "d": "Enjoy Classic Salmon Duo in Madrid: gyozas, salmon bowls and soft drinks in a healthy and delicious plan. Get yours now!"
+    },
+    {
+      "sku": "502761",
+      "n": "Healthy Poke Marbella",
+      "c": "tours",
+      "cat": "Experience",
+      "v": "Málaga",
+      "area": "Málaga",
+      "p": "From €14",
+      "img": "40675a2a-02a2-11f1-9f02-f6c37d028681.jpeg",
+      "url": "https://feverup.com/m/502761/en",
+      "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=502761&u=https%3A%2F%2Ffeverup.com%2Fm%2F502761&intsrc=CATF_15532",
+      "feat": 0,
+      "d": "Enjoy Classic Salmon Duo in Madrid: gyozas, salmon bowls and soft drinks in a healthy and delicious plan. Get yours now!"
     },
     {
       "sku": "502741",
@@ -716,20 +730,6 @@
       "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=553173&u=https%3A%2F%2Ffeverup.com%2Fm%2F553173&intsrc=CATF_15532",
       "feat": 0,
       "d": "Explore the city with a superhero adventure! Kid Quest combines puzzles, urban exploration and outdoor fun for 4-8 year olds - get your tickets now!"
-    },
-    {
-      "sku": "653967",
-      "n": "La La Love You Tour - Malaga - Paris 15",
-      "c": "tours",
-      "cat": "Experience",
-      "v": "Málaga",
-      "area": "Málaga",
-      "p": "From €30",
-      "img": "0ff84774-599f-11f1-b141-ee2a4135a7f2.png",
-      "url": "https://feverup.com/m/653967/en",
-      "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=653967&u=https%3A%2F%2Ffeverup.com%2Fm%2F653967&intsrc=CATF_15532",
-      "feat": 0,
-      "d": "La La Love You presents “La La Tour” on February 26, 2027, at Sala Paris 15, Malaga. Get your tickets to experience a unique live punk pop concert!"
     },
     {
       "sku": "693799",
@@ -990,7 +990,7 @@
       "cat": "Family",
       "v": "Málaga",
       "area": "Málaga",
-      "p": "From €20",
+      "p": "From €22",
       "img": "e4d0cb1e-677c-11ee-95ff-d6a9f1426772",
       "url": "https://feverup.com/m/141791/en",
       "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=141791&u=https%3A%2F%2Ffeverup.com%2Fm%2F141791&intsrc=CATF_15532",
@@ -1228,7 +1228,7 @@
       "cat": "Food & Drink",
       "v": "Málaga",
       "area": "Málaga",
-      "p": "From €29",
+      "p": "From €27",
       "img": "ae7b34c0-794c-11f1-9162-f6ecba384b1c.jpg",
       "url": "https://feverup.com/m/765350/en",
       "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=765350&u=https%3A%2F%2Ffeverup.com%2Fm%2F765350&intsrc=CATF_15532",
@@ -1360,6 +1360,20 @@
       "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=577866&u=https%3A%2F%2Ffeverup.com%2Fm%2F577866&intsrc=CATF_15532",
       "feat": 0,
       "d": "Tickets for Jewellery Workshop and Unlimited Wine in Málaga 🎫 Jewellery workshop and unlimited wine Málaga General Info 📅 Dates and times: Select your dates/times directly in the ticket selector 📍 Location: Calle Santos 6, 29005, Málaga Description Looking for an original plan in Málaga? Discover"
+    },
+    {
+      "sku": "857161",
+      "n": "Weekend brunch at Palacio de los Patos",
+      "c": "food",
+      "cat": "Food & Drink",
+      "v": "Málaga",
+      "area": "Málaga",
+      "p": "From €40",
+      "img": "8064ca52-e396-4945-9c6c-b24ebe876f34.png",
+      "url": "https://feverup.com/m/857161/en",
+      "ticket": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=857161&u=https%3A%2F%2Ffeverup.com%2Fm%2F857161&intsrc=CATF_15532",
+      "feat": 0,
+      "d": "Enjoy a weekend brunch at a 19th-century palace in Granada, with starters to share, a main course, and coffee, tea or juice!"
     },
     {
       "sku": "590899",
