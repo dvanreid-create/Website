@@ -1,32 +1,72 @@
 {
   "_comment": "EL CORTE INGLES — MALAGA PROVINCE MUSIC INVENTORY. Built 2026-09-21 by reading ECI's own recinto directory (elcorteingles.es/entradas/recintos/malaga/) and every venue page under it, in Sofia's browser session — the box and the Claude sandbox are both IP-blocked by ECI. PURPOSE: eci_resolve() in build_site.py only ever runs for STARLITE rows (its first line returns unchanged unless the venue contains 'starlite'), so ECI was invisible for every other Malaga room. Leoni Torres (18 Oct, Sala Paris 15) was live on a promoter page paying NOTHING while ECI sold the same night at 48,50 EUR. Sofia: 'we need to make sure ECI is always covered, not only linked to Starlite'. This file is that coverage. REFRESH IT from the same directory whenever the window rolls.",
-  "generated": "2026-12-15",
+  "generated": "2026-12-30",
   "source": "https://www.elcorteingles.es/entradas/recintos/malaga/",
-  "venues_scanned": 23,
+  "venues_scanned": 28,
   "events": [
     {
-      "act": "Antoñito Molina",
-      "ymd": "2027-06-12",
-      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-antonito-molina-malaga-2027-06-12/",
-      "eci_from": 46.2,
-      "venue": "Auditorio Municipal Cortijo de Torres",
+      "act": "La Bella y La Bestia, Tributo Musical",
+      "ymd": "2027-01-02",
+      "url": "https://www.elcorteingles.es/entradas/en-familia/entradas-la-bella-y-la-bestia-tributo-musical-malaga/",
+      "eci_from": 19.5,
+      "venue": "Teatro ESAD",
       "city": "Málaga"
     },
     {
-      "act": "Niña Pastori - Color Fania",
-      "ymd": "2027-03-07",
-      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-nina-pastori-color-fania-torremolinos/",
-      "eci_from": 49.5,
-      "venue": "Auditorio Municipal Príncipe de Asturias",
-      "city": "Torremolinos"
+      "act": "El Rey León, Tributo Musical",
+      "ymd": "2027-01-03",
+      "url": "https://www.elcorteingles.es/entradas/en-familia/entradas-el-rey-leon-tributo-musical-malaga-32580325801796/",
+      "eci_from": 16.85,
+      "venue": "Teatro ESAD",
+      "city": "Málaga"
     },
     {
-      "act": "Paco Montalvo - Obras Maestras",
-      "ymd": "2027-04-24",
-      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-paco-montalvo-obras-maestras-torremolinos/",
-      "eci_from": 38.5,
-      "venue": "Auditorio Municipal Príncipe de Asturias",
-      "city": "Torremolinos"
+      "act": "Hija de la Luna",
+      "ymd": "2027-01-04",
+      "url": "https://www.elcorteingles.es/entradas/teatro/entradas-hija-de-la-luna-malaga-57215572153087/",
+      "eci_from": 25,
+      "venue": "Teatro del Soho CaixaBank",
+      "city": "Málaga"
+    },
+    {
+      "act": "Cenicienta, Tributo Musical",
+      "ymd": "2027-01-04",
+      "url": "https://www.elcorteingles.es/entradas/teatro/entradas-cenicienta-tributo-musical-malaga-35426354261796/",
+      "eci_from": 19.85,
+      "venue": "Teatro ESAD",
+      "city": "Málaga"
+    },
+    {
+      "act": "Rancapino - Recital flamenco - Flamenco en el Soho",
+      "ymd": "2027-01-08",
+      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-rancapino-recital-flamenco-malaga-62095620953087/",
+      "eci_from": 30,
+      "venue": "Teatro del Soho CaixaBank",
+      "city": "Málaga"
+    },
+    {
+      "act": "Farru - Fiesta Flamenca - Flamenco en el Soho",
+      "ymd": "2027-01-09",
+      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-farru-con-colaboracion-especial-duquende-natural-malaga-62058620583087/",
+      "eci_from": 22.5,
+      "venue": "Teatro del Soho CaixaBank",
+      "city": "Málaga"
+    },
+    {
+      "act": "Alabama Gospel Choir",
+      "ymd": "2027-01-10",
+      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-alabama-gospel-choir-todos-390390KBN35/",
+      "eci_from": 39.78,
+      "venue": "FYCMA",
+      "city": "Málaga"
+    },
+    {
+      "act": "Johann Strauss: Gran Concierto de Año Nuevo - Strauss Philharmonic Orchestra & Ballet",
+      "ymd": "2027-01-23",
+      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-gran-concierto-de-ano-nuevo-todos-389389KBN35/",
+      "eci_from": 50.53,
+      "venue": "FYCMA",
+      "city": "Málaga"
     },
     {
       "act": "DJ Symphonic New Edition",
@@ -37,91 +77,35 @@
       "city": "Málaga"
     },
     {
-      "act": "Dani Martín - Las últimas 14 noches de la Gira 25 p*t*s años",
-      "ymd": "2027-06-19",
-      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-dani-martin-malaga/",
-      "eci_from": 60,
-      "venue": "Málaga Forum",
+      "act": "Alma Lírica",
+      "ymd": "2027-01-29",
+      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-alma-lirica-malaga/",
+      "eci_from": 30,
+      "venue": "Sala Fundación Unicaja Mª Cristina",
       "city": "Málaga"
     },
     {
-      "act": "Festival de Rock de Fuengirola",
-      "ymd": "2027-06-05",
-      "url": "https://www.elcorteingles.es/entradas/festivales/entradas-festival-de-rock-de-fuengirola-fuengirola-ROCKMARE27ROCKMARE27MARE/",
-      "eci_from": 45,
-      "venue": "Marenostrum Fuengirola",
-      "city": "Fuengirola"
-    },
-    {
-      "act": "Alejandro Sanz - ¿Y Ahora Qué +?",
-      "ymd": "2027-07-10",
-      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-alejandro-sanz-y-ahora-que-fuengirola-2027-07-10/",
-      "eci_from": 77,
-      "venue": "Marenostrum Fuengirola",
-      "city": "Fuengirola"
-    },
-    {
-      "act": "Take That - Dreamers Tour",
-      "ymd": "2027-07-11",
-      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-take-that-fuengirola/",
-      "eci_from": 85,
-      "venue": "Marenostrum Fuengirola",
-      "city": "Fuengirola"
-    },
-    {
-      "act": "David Bisbal - Tour Eternos",
-      "ymd": "2027-07-22",
-      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-david-bisbal-fuengirola-DAVIDBISBAL2027DAVIDBISBAL2027MARE/",
-      "eci_from": 63.8,
-      "venue": "Marenostrum Fuengirola",
-      "city": "Fuengirola"
-    },
-    {
-      "act": "Pecos",
-      "ymd": "2027-08-07",
-      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-pecos-fuengirola-2027-08-07/",
-      "eci_from": 55,
-      "venue": "Marenostrum Fuengirola",
-      "city": "Fuengirola"
-    },
-    {
-      "act": "Bryan Adams: Roll With the Punches - Marenostrum Fuengirola",
-      "ymd": "2027-08-22",
-      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-bryan-adams-fuengirola-BRYANADAMS2027BRYANADAMS2027MARE/",
-      "eci_from": 71.5,
-      "venue": "Marenostrum Fuengirola",
-      "city": "Fuengirola"
-    },
-    {
-      "act": "Luis Fonsi - Mar Infinito World Tour",
-      "ymd": "2027-06-25",
-      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-luis-fonsi-mar-infinito-world-tour-malaga/",
-      "eci_from": 49.5,
-      "venue": "Plaza de Toros de La Malagueta",
+      "act": "Hans Zimmer y los grandes del cine",
+      "ymd": "2027-01-30",
+      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-hans-zimmer-y-los-grandes-del-cine-todos-396396KBN35/",
+      "eci_from": 50.53,
+      "venue": "FYCMA",
       "city": "Málaga"
     },
     {
-      "act": "Yerai Cortés",
-      "ymd": "2027-06-26",
-      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-yerai-cortes-malaga/",
-      "eci_from": 38.5,
-      "venue": "Plaza de Toros de La Malagueta",
+      "act": "Te Atrevo. Águeda Saavedra y Juan Tomás de la Molía - Flamenco en el Soho",
+      "ymd": "2027-02-04",
+      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-te-atrevo-agueda-saavedra-juan-tomas-de-la-molia-malaga-62055620553087/",
+      "eci_from": 28,
+      "venue": "Teatro del Soho CaixaBank",
       "city": "Málaga"
     },
     {
-      "act": "Alejandro Astola",
-      "ymd": "2027-07-03",
-      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-alejandro-astola-malaga/",
-      "eci_from": 38.5,
-      "venue": "Plaza de Toros de La Malagueta",
-      "city": "Málaga"
-    },
-    {
-      "act": "Diego El Cigala",
-      "ymd": "2027-07-10",
-      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-diego-el-cigala-malaga/",
-      "eci_from": 44,
-      "venue": "Plaza de Toros de La Malagueta",
+      "act": "Tributo a Los Rodríguez, Jarabe de Palo y Maná",
+      "ymd": "2027-02-05",
+      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-tributo-los-rodriguez-jarabe-de-palo-y-mana-malaga/",
+      "eci_from": 19.25,
+      "venue": "Sala Trinchera",
       "city": "Málaga"
     },
     {
@@ -133,12 +117,108 @@
       "city": "Málaga"
     },
     {
+      "act": "Carmina Burana & Réquiem",
+      "ymd": "2027-02-22",
+      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-carmina-burana-requiem-malaga-10271027KBN35/",
+      "eci_from": 50.53,
+      "venue": "FYCMA",
+      "city": "Málaga"
+    },
+    {
+      "act": "Novena Sinfonía & C.Aranjuez",
+      "ymd": "2027-02-23",
+      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-novena-sinfonia-c-aranjuez-malaga-10281028KBN35/",
+      "eci_from": 50.53,
+      "venue": "FYCMA",
+      "city": "Málaga"
+    },
+    {
+      "act": "Capullo de Jerez",
+      "ymd": "2027-02-26",
+      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-capullo-de-jerez-malaga-60927609271796/",
+      "eci_from": 24.26,
+      "venue": "Teatro ESAD",
+      "city": "Málaga"
+    },
+    {
+      "act": "Falete",
+      "ymd": "2027-02-27",
+      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-falete-malaga-59535595351796/",
+      "eci_from": 22.05,
+      "venue": "Teatro ESAD",
+      "city": "Málaga"
+    },
+    {
+      "act": "La Sirenita, Tributo Musical",
+      "ymd": "2027-02-28",
+      "url": "https://www.elcorteingles.es/entradas/en-familia/entradas-la-sirenita-tributo-musical-malaga/",
+      "eci_from": 19.85,
+      "venue": "Teatro ESAD",
+      "city": "Málaga"
+    },
+    {
+      "act": "Niña Pastori - Color Fania",
+      "ymd": "2027-03-07",
+      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-nina-pastori-color-fania-torremolinos/",
+      "eci_from": 49.5,
+      "venue": "Auditorio Municipal Príncipe de Asturias",
+      "city": "Torremolinos"
+    },
+    {
       "act": "Descemer Bueno",
       "ymd": "2027-03-07",
       "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-descemer-bueno-malaga/",
       "eci_from": 33,
       "venue": "Sala París 15",
       "city": "Málaga"
+    },
+    {
+      "act": "Gilberto Santa Rosa - La Media Vuelta",
+      "ymd": "2027-03-11",
+      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-gilberto-santa-rosa-malaga-malaga-GILBERTOSRMLGGILBERTOSRMLGCARPENA/",
+      "eci_from": 65,
+      "venue": "Palacio de Deportes José María Martín Carpena",
+      "city": "Málaga"
+    },
+    {
+      "act": "Concierto de Cuaresma",
+      "ymd": "2027-03-12",
+      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-concierto-de-cuaresma-malaga-2027-03-12/",
+      "eci_from": 25,
+      "venue": "Teatro del Soho CaixaBank",
+      "city": "Málaga"
+    },
+    {
+      "act": "La Bella y La Bestia, Tributo Musical",
+      "ymd": "2027-03-13",
+      "url": "https://www.elcorteingles.es/entradas/en-familia/entradas-la-bella-y-la-bestia-tributo-musical-torrox-malaga-2026-11-21/",
+      "eci_from": 19.85,
+      "venue": "Teatro Municipal Villa de Torrox",
+      "city": "Torrox"
+    },
+    {
+      "act": "Pedro el Granaíno - Pan de Oro - Flamenco en el Soho",
+      "ymd": "2027-03-18",
+      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-pedro-el-granaino-pan-de-oro-malaga-62060620603087/",
+      "eci_from": 22.5,
+      "venue": "Teatro del Soho CaixaBank",
+      "city": "Málaga"
+    },
+    {
+      "act": "Daniel Casares - Flamenco en el Soho",
+      "ymd": "2027-03-19",
+      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-daniel-casares-malaga-62036620363087/",
+      "eci_from": 22,
+      "venue": "Teatro del Soho CaixaBank",
+      "city": "Málaga"
+    },
+    {
+      "act": "Andrés Franco - El Agropecuario",
+      "ymd": "2027-03-24",
+      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-andres-franco-el-agropecuario-benalmadena-63294632943842/",
+      "eci_from": 44,
+      "venue": "Enfinite",
+      "city": "Benalmádena"
     },
     {
       "act": "Holi Not Holi",
@@ -157,12 +237,44 @@
       "city": "Málaga"
     },
     {
+      "act": "Les Ballets Trockadero de Monte Caro - TIP TOE Soho International Dance Festival",
+      "ymd": "2027-04-06",
+      "url": "https://www.elcorteingles.es/entradas/festivales/entradas-les-ballets-trockadero-de-monte-caro-malaga/",
+      "eci_from": 24.86,
+      "venue": "Teatro del Soho CaixaBank",
+      "city": "Málaga"
+    },
+    {
       "act": "La Gran Fiesta de los 80 y 90",
       "ymd": "2027-04-10",
       "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-la-gran-fiesta-de-los-80-y-90-malaga-57393573934690/",
       "eci_from": 26.85,
       "venue": "Sala París 15",
       "city": "Málaga"
+    },
+    {
+      "act": "Luar Na Lubre",
+      "ymd": "2027-04-14",
+      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-luar-na-lubre-malaga-62894628943087/",
+      "eci_from": 26.75,
+      "venue": "Teatro del Soho CaixaBank",
+      "city": "Málaga"
+    },
+    {
+      "act": "Blink-182 y Green Day por Mescalina",
+      "ymd": "2027-04-17",
+      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-blink-182-y-green-day-por-mescalina-malaga/",
+      "eci_from": 19.25,
+      "venue": "Sala Trinchera",
+      "city": "Málaga"
+    },
+    {
+      "act": "Paco Montalvo - Obras Maestras",
+      "ymd": "2027-04-24",
+      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-paco-montalvo-obras-maestras-torremolinos/",
+      "eci_from": 38.5,
+      "venue": "Auditorio Municipal Príncipe de Asturias",
+      "city": "Torremolinos"
     },
     {
       "act": "Tributo a Radio Futura, El Último de la Fila y Héroes del Silencio",
@@ -173,18 +285,98 @@
       "city": "Málaga"
     },
     {
-      "act": "Tributo a Los Rodríguez, Jarabe de Palo y Maná",
-      "ymd": "2027-02-05",
-      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-tributo-los-rodriguez-jarabe-de-palo-y-mana-malaga/",
-      "eci_from": 19.25,
-      "venue": "Sala Trinchera",
+      "act": "Popurri - Isabel do Diego - Autóctonxs by San Miguel",
+      "ymd": "2027-05-08",
+      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-popurri-isabel-do-diego-malaga-62782627823087/",
+      "eci_from": 20,
+      "venue": "Teatro del Soho CaixaBank",
       "city": "Málaga"
+    },
+    {
+      "act": "Pentagrama Español Larios Pop",
+      "ymd": "2027-05-20",
+      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-pentagrama-espanol-larios-pop-malaga-59017590173087/",
+      "eci_from": 25,
+      "venue": "Teatro del Soho CaixaBank",
+      "city": "Málaga"
+    },
+    {
+      "act": "Festival de Rock de Fuengirola",
+      "ymd": "2027-06-05",
+      "url": "https://www.elcorteingles.es/entradas/festivales/entradas-festival-de-rock-de-fuengirola-fuengirola-ROCKMARE27ROCKMARE27MARE/",
+      "eci_from": 50,
+      "venue": "Marenostrum Fuengirola",
+      "city": "Fuengirola"
+    },
+    {
+      "act": "Siempre Así - A Nuestra Manera",
+      "ymd": "2027-06-11",
+      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-siempre-asi-malaga-2027-06-11/",
+      "eci_from": 33,
+      "venue": "Plaza de Toros de La Malagueta",
+      "city": "Málaga"
+    },
+    {
+      "act": "Antoñito Molina",
+      "ymd": "2027-06-12",
+      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-antonito-molina-malaga-2027-06-12/",
+      "eci_from": 46.2,
+      "venue": "Auditorio Municipal Cortijo de Torres",
+      "city": "Málaga"
+    },
+    {
+      "act": "Camela - Gira Titánicos",
+      "ymd": "2027-06-18",
+      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-camela-gira-titanicos-malaga/",
+      "eci_from": 38.5,
+      "venue": "Plaza de Toros de La Malagueta",
+      "city": "Málaga"
+    },
+    {
+      "act": "Dani Martín - Las últimas 14 noches de la Gira 25 p*t*s años",
+      "ymd": "2027-06-19",
+      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-dani-martin-malaga/",
+      "eci_from": 60,
+      "venue": "Málaga Forum",
+      "city": "Málaga"
+    },
+    {
+      "act": "Luis Fonsi - Mar Infinito World Tour",
+      "ymd": "2027-06-25",
+      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-luis-fonsi-mar-infinito-world-tour-malaga/",
+      "eci_from": 49.5,
+      "venue": "Plaza de Toros de La Malagueta",
+      "city": "Málaga"
+    },
+    {
+      "act": "Yerai Cortés",
+      "ymd": "2027-06-26",
+      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-yerai-cortes-malaga/",
+      "eci_from": 38.5,
+      "venue": "Plaza de Toros de La Malagueta",
+      "city": "Málaga"
+    },
+    {
+      "act": "Kany García - Starlite Occident 2027",
+      "ymd": "2027-06-26",
+      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-kany-garcia-starlite-occident-2027-marbella/",
+      "eci_from": 29,
+      "venue": "Starlite Festival",
+      "city": "Marbella"
+    },
+    {
+      "act": "The Waterboys - Starlite Occident 2027",
+      "ymd": "2027-06-30",
+      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-the-watebroys-starlite-occident-2027-marbella/",
+      "eci_from": 25,
+      "venue": "Starlite Festival",
+      "city": "Marbella"
     },
     {
       "act": "Camilo - Starlite Occident 2027",
       "ymd": "2027-07-01",
       "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-camilo-starlite-occident-2027-marbella/",
-      "eci_from": 55,
+      "eci_from": 61,
       "venue": "Starlite Festival",
       "city": "Marbella"
     },
@@ -192,17 +384,113 @@
       "act": "Pablo Alborán - Starlite Occident 2027",
       "ymd": "2027-07-02",
       "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-pablo-alboran-starlite-occident-2027-marbella/",
-      "eci_from": 63,
+      "eci_from": 87,
       "venue": "Starlite Festival",
       "city": "Marbella"
+    },
+    {
+      "act": "Alejandro Astola",
+      "ymd": "2027-07-03",
+      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-alejandro-astola-malaga/",
+      "eci_from": 38.5,
+      "venue": "Plaza de Toros de La Malagueta",
+      "city": "Málaga"
+    },
+    {
+      "act": "Weekend Beach Festival",
+      "ymd": "2027-07-08",
+      "url": "https://www.elcorteingles.es/entradas/festivales/entradas-weekend-beach-2027-velez-malaga/",
+      "eci_from": 71.5,
+      "venue": "Recinto de Conciertos",
+      "city": "Vélez-Málaga"
     },
     {
       "act": "Alice Cooper - Starlite Occident 2027",
       "ymd": "2027-07-08",
       "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-alice-cooper-starlite-occident-2027-marbella/",
+      "eci_from": 47,
+      "venue": "Starlite Festival",
+      "city": "Marbella"
+    },
+    {
+      "act": "Alejandro Sanz - ¿Y Ahora Qué +?",
+      "ymd": "2027-07-10",
+      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-alejandro-sanz-y-ahora-que-fuengirola-2027-07-10/",
+      "eci_from": 77,
+      "venue": "Marenostrum Fuengirola",
+      "city": "Fuengirola"
+    },
+    {
+      "act": "Diego El Cigala",
+      "ymd": "2027-07-10",
+      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-diego-el-cigala-malaga/",
+      "eci_from": 44,
+      "venue": "Plaza de Toros de La Malagueta",
+      "city": "Málaga"
+    },
+    {
+      "act": "Take That - Dreamers Tour",
+      "ymd": "2027-07-11",
+      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-take-that-fuengirola/",
+      "eci_from": 85,
+      "venue": "Marenostrum Fuengirola",
+      "city": "Fuengirola"
+    },
+    {
+      "act": "Morat - Starlite Occident 2027",
+      "ymd": "2027-07-15",
+      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-morat-starlite-occident-2027-marbella/",
+      "eci_from": 69,
+      "venue": "Starlite Festival",
+      "city": "Marbella"
+    },
+    {
+      "act": "Morat - Starlite Occident 2027",
+      "ymd": "2027-07-16",
+      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-morat-starlite-occident-2027-marbella-2027-07-16/",
+      "eci_from": 45,
+      "venue": "Starlite Festival",
+      "city": "Marbella"
+    },
+    {
+      "act": "Camilo - Starlite Occident 2027",
+      "ymd": "2027-07-21",
+      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-camilo-starlite-occident-marbella/",
       "eci_from": 39,
       "venue": "Starlite Festival",
       "city": "Marbella"
+    },
+    {
+      "act": "Puro Latino Fest Torremolinos 2027",
+      "ymd": "2027-07-23",
+      "url": "https://www.elcorteingles.es/entradas/festivales/entradas-puro-latino-fest-torremolinos-2027-torremolinos/",
+      "eci_from": 69,
+      "venue": "Recinto Ferial de Torremolinos",
+      "city": "Torremolinos"
+    },
+    {
+      "act": "Eladio Carrión - Starlite Occident 2027",
+      "ymd": "2027-07-23",
+      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-eladio-carrion-starlite-occident-2027-marbella/",
+      "eci_from": 41,
+      "venue": "Starlite Festival",
+      "city": "Marbella"
+    },
+    {
+      "act": "Ronnie Wood - Starlite Occident 2027",
+      "ymd": "2027-07-27",
+      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-ronnie-wood-starlite-occident-2027-marbella/",
+      "eci_from": 35,
+      "venue": "Starlite Festival",
+      "city": "Marbella"
+    },
+    {
+      "act": "Vanesa Martín - Tour 2027",
+      "ymd": "2027-07-30",
+      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-vanesa-martin-tour-2027-malaga/",
+      "eci_from": 44,
+      "venue": "Plaza de Toros de La Malagueta",
+      "city": "Málaga"
     },
     {
       "act": "Los Delinqüentes - Starlite Occident 2027",
@@ -213,10 +501,58 @@
       "city": "Marbella"
     },
     {
+      "act": "Andrés Calamaro - Starlite Occident 2027",
+      "ymd": "2027-07-31",
+      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-andres-calamaro-starlite-occident-2027-marbella/",
+      "eci_from": 27,
+      "venue": "Starlite Festival",
+      "city": "Marbella"
+    },
+    {
+      "act": "Café Quijano - Starlite Occident 2027",
+      "ymd": "2027-08-02",
+      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-cafe-quijano-starlite-occident-2027-marbella/",
+      "eci_from": 22,
+      "venue": "Starlite Festival",
+      "city": "Marbella"
+    },
+    {
+      "act": "Siempre Así - Starlite Occident 2027",
+      "ymd": "2027-08-03",
+      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-siempre-asi-starlite-occident-2027-marbella/",
+      "eci_from": 22,
+      "venue": "Starlite Festival",
+      "city": "Marbella"
+    },
+    {
+      "act": "Lucho RK - Starlite Occident 2027",
+      "ymd": "2027-08-04",
+      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-lucho-rk-starlite-occident-2027-marbella-2027-08-04/",
+      "eci_from": 61,
+      "venue": "Starlite Festival",
+      "city": "Marbella"
+    },
+    {
       "act": "Lucho RK - Starlite Occident 2027",
       "ymd": "2027-08-05",
       "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-lucho-rk-starlite-occident-2027-marbella/",
       "eci_from": 59,
+      "venue": "Starlite Festival",
+      "city": "Marbella"
+    },
+    {
+      "act": "Pecos",
+      "ymd": "2027-08-07",
+      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-pecos-fuengirola-2027-08-07/",
+      "eci_from": 55,
+      "venue": "Marenostrum Fuengirola",
+      "city": "Fuengirola"
+    },
+    {
+      "act": "Rels B - Starlite Occident 2027",
+      "ymd": "2027-08-07",
+      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-rels-b-starlite-occident-2027-marbella/",
+      "eci_from": 55,
       "venue": "Starlite Festival",
       "city": "Marbella"
     },
@@ -240,120 +576,24 @@
       "act": "La Plazuela - Starlite Occident 2027",
       "ymd": "2027-08-14",
       "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-la-plazuela-starlite-occident-2027-marbella/",
-      "eci_from": 22,
+      "eci_from": 27,
       "venue": "Starlite Festival",
       "city": "Marbella"
     },
     {
-      "act": "Concierto de Navidad en el Soho",
-      "ymd": "2026-12-25",
-      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-concierto-de-navidad-en-el-soho-malaga-60316603163087/",
-      "eci_from": 30,
-      "venue": "Teatro del Soho CaixaBank",
-      "city": "Málaga"
+      "act": "Bryan Adams: Roll With the Punches - Marenostrum Fuengirola",
+      "ymd": "2027-08-22",
+      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-bryan-adams-fuengirola-BRYANADAMS2027BRYANADAMS2027MARE/",
+      "eci_from": 71.5,
+      "venue": "Marenostrum Fuengirola",
+      "city": "Fuengirola"
     },
     {
-      "act": "Rancapino - Recital flamenco - Flamenco en el Soho",
-      "ymd": "2027-01-08",
-      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-rancapino-recital-flamenco-malaga-62095620953087/",
-      "eci_from": 30,
-      "venue": "Teatro del Soho CaixaBank",
-      "city": "Málaga"
-    },
-    {
-      "act": "Farru - Fiesta Flamenca - Flamenco en el Soho",
-      "ymd": "2027-01-09",
-      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-farru-con-duquende-natural-malaga-62058620583087/",
-      "eci_from": 22.5,
-      "venue": "Teatro del Soho CaixaBank",
-      "city": "Málaga"
-    },
-    {
-      "act": "Te Atrevo. Águeda Saavedra y Juan Tomás de la Molía - Flamenco en el Soho",
-      "ymd": "2027-02-04",
-      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-te-atrevo-agueda-saavedra-juan-tomas-de-la-molia-malaga-62055620553087/",
-      "eci_from": 28,
-      "venue": "Teatro del Soho CaixaBank",
-      "city": "Málaga"
-    },
-    {
-      "act": "Concierto de Cuaresma",
-      "ymd": "2027-03-12",
-      "url": "https://www.elcorteingles.es/entradas/teatro/entradas-concierto-de-cuaresma-malaga-2027-03-12/",
-      "eci_from": 25,
-      "venue": "Teatro del Soho CaixaBank",
-      "city": "Málaga"
-    },
-    {
-      "act": "Pedro el Granaíno - Pan de Oro - Flamenco en el Soho",
-      "ymd": "2027-03-18",
-      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-pedro-el-granaino-pan-de-oro-malaga-62060620603087/",
-      "eci_from": 22.5,
-      "venue": "Teatro del Soho CaixaBank",
-      "city": "Málaga"
-    },
-    {
-      "act": "Daniel Casares - Flamenco en el Soho",
-      "ymd": "2027-03-19",
-      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-daniel-casares-malaga-62036620363087/",
-      "eci_from": 22,
-      "venue": "Teatro del Soho CaixaBank",
-      "city": "Málaga"
-    },
-    {
-      "act": "Les Ballets Trockadero de Monte Caro - TIP TOE Soho International Dance Festival",
-      "ymd": "2027-04-06",
-      "url": "https://www.elcorteingles.es/entradas/festivales/entradas-les-ballets-trockadero-de-monte-caro-malaga/",
-      "eci_from": 25,
-      "venue": "Teatro del Soho CaixaBank",
-      "city": "Málaga"
-    },
-    {
-      "act": "Luar Na Lubre",
-      "ymd": "2027-04-14",
-      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-luar-na-lubre-malaga-62894628943087/",
-      "eci_from": 26.75,
-      "venue": "Teatro del Soho CaixaBank",
-      "city": "Málaga"
-    },
-    {
-      "act": "Popurri - Isabel do Diego - Autóctonxs by San Miguel",
-      "ymd": "2027-05-08",
-      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-popurri-isabel-do-diego-malaga-62782627823087/",
-      "eci_from": 20,
-      "venue": "Teatro del Soho CaixaBank",
-      "city": "Málaga"
-    },
-    {
-      "act": "Pentagrama Español Larios Pop",
-      "ymd": "2027-05-20",
-      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-pentagrama-espanol-larios-pop-malaga-59017590173087/",
-      "eci_from": 25,
-      "venue": "Teatro del Soho CaixaBank",
-      "city": "Málaga"
-    },
-    {
-      "act": "El Fantasma de la Ópera, Concierto a Piano y Voz",
-      "ymd": "2026-12-26",
-      "url": "https://www.elcorteingles.es/entradas/teatro/entradas-el-fantasma-de-la-opera-malaga/",
-      "eci_from": 24.26,
-      "venue": "Teatro ESAD",
-      "city": "Málaga"
-    },
-    {
-      "act": "Capullo de Jerez",
-      "ymd": "2027-02-26",
-      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-capullo-de-jerez-malaga-60927609271796/",
-      "eci_from": 24.26,
-      "venue": "Teatro ESAD",
-      "city": "Málaga"
-    },
-    {
-      "act": "Falete",
-      "ymd": "2027-02-27",
-      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-falete-malaga-59535595351796/",
-      "eci_from": 22.05,
-      "venue": "Teatro ESAD",
+      "act": "Raphael - Tour 2027",
+      "ymd": "2027-11-20",
+      "url": "https://www.elcorteingles.es/entradas/conciertos/entradas-raphael-tour-2027-malaga-malaga/",
+      "eci_from": 49.5,
+      "venue": "Palacio de Deportes José María Martín Carpena",
       "city": "Málaga"
     }
   ]
