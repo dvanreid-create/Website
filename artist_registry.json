@@ -3,7 +3,7 @@
 "name": "Sergio Dalma",
 "mles": 62.0,
 "links": [
-"https://www.ticketle.es/sergio-dalma-barcelona-tickets-30-01-2027/event/637223"
+"https://www.baila.fm/en/events/entradas-sergio-dalma-tour-ritorno-a-via-dalma-madrid-movistar-arena"
 ],
 "genre": "pop"
 },
@@ -15,7 +15,7 @@
 "name": "Carlos Sadness",
 "mles": 0.0,
 "links": [
-"https://www.awin1.com/cread.php?awinmid=24761&awinaffid=728913&clickref=carlossadn27barc&ued=https%3A%2F%2Fwww.entradas.com%2Fevent%2Ffestival-guitar-bcn-carlos-sadness-guitar-bcn-2027-sala-apolo-22522570%2F"
+"https://www.salabut.es/agenda-conciertos/"
 ],
 "genre": "festival"
 },
@@ -109,7 +109,11 @@
 },
 "antonito-molina": {
 "name": "Antoñito Molina",
-"mles": 50.5
+"mles": 50.5,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "flamenco"
 },
 "antonio-jose": {
 "name": "Antonio José",
@@ -149,7 +153,11 @@
 },
 "sidecars": {
 "name": "Sidecars",
-"mles": 63.7
+"mles": 63.7,
+"links": [
+"https://inverfest.com/programacion/"
+],
+"genre": "festival"
 },
 "gloria-trevi": {
 "name": "Gloria Trevi",
@@ -221,7 +229,11 @@
 },
 "the-jazz-room-a-journey-to-the-heart-of-new-orleans": {
 "name": "The Jazz Room: A Journey to the Heart of New Orleans",
-"mles": 0.0
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=250209&u=https%3A%2F%2Ffeverup.com%2Fm%2F250209&intsrc=CATF_15532"
+],
+"genre": "jazz"
 },
 "revive-a-queen": {
 "name": "Revive a Queen",
@@ -401,7 +413,11 @@
 },
 "blanca-paloma": {
 "name": "Blanca Paloma",
-"mles": 41.9
+"mles": 41.9,
+"links": [
+"https://inverfest.com/programacion/"
+],
+"genre": "festival"
 },
 "apartamentos-acapulco": {
 "name": "Apartamentos Acapulco",
@@ -453,7 +469,11 @@
 },
 "raimundo-amador": {
 "name": "Raimundo Amador",
-"mles": 59.7
+"mles": 59.7,
+"links": [
+"https://inverfest.com/programacion/"
+],
+"genre": "flamenco"
 },
 "south-funk": {
 "name": "South Funk",
@@ -793,7 +813,11 @@
 },
 "sober": {
 "name": "Sôber",
-"mles": 61.6
+"mles": 61.6,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "rock"
 },
 "leoni-torres": {
 "name": "Leoni Torres",
@@ -849,7 +873,11 @@
 },
 "javier-ruibal": {
 "name": "Javier Ruibal",
-"mles": 59.8
+"mles": 59.8,
+"links": [
+"https://inverfest.com/programacion/"
+],
+"genre": "festival"
 },
 "the-animesy": {
 "name": "The Animesy",
@@ -871,7 +899,7 @@
 "name": "Macaco",
 "mles": 0.0,
 "links": [
-"https://conciertos.club/barcelona/conciertos/121347-macaco"
+"https://fever.pxf.io/"
 ],
 "genre": "mixed"
 },
@@ -899,7 +927,7 @@
 "name": "OBK",
 "mles": 79.8,
 "links": [
-"https://entradas.crashmusic.es/event/concierto-obk-barcelona-sant-jordi-club-miercoles-30-de-diciembre-2026"
+"https://www.baila.fm/en/events/concierto-obk-vertigo-tour-gira-35-aniversario-obk-madrid-2027"
 ],
 "genre": "pop"
 },
@@ -1187,10 +1215,10 @@
 "mles": 0.0
 },
 "howlin-ramblers": {
-"name": "Howlin' Ramblers",
+"name": "Howlin Ramblers",
 "mles": 58.9,
 "links": [
-"https://zzpub.es/conciertos-en-malaga-octubre-2026/"
+"https://entradas.conciertos.club/es/events/howlin-ramblers-x-anniversary-tour"
 ],
 "genre": "rock"
 },
@@ -1414,9 +1442,9 @@
 "name": "Pedro Pastor",
 "mles": 67.1,
 "links": [
-"https://lacocheracabaret.com/evento/pedro-pastor-10-anos-locos-descalzos/"
+"https://fever.pxf.io/c/3875474/1356939/16345?u=https%3A%2F%2Ffeverup.com%2Fm%2F592247"
 ],
-"genre": "pop"
+"genre": "mixed"
 },
 "malas-companias": {
 "name": "Malas Compañías",
@@ -1572,7 +1600,7 @@
 "name": "Yosh",
 "mles": 56.7,
 "links": [
-"https://conciertos.club/malaga/conciertos/126710-yosh"
+"https://conciertos.club/madrid"
 ],
 "genre": "urban"
 },
@@ -1672,9 +1700,9 @@
 "name": "Mala Gestión",
 "mles": 61.7,
 "links": [
-"https://entrees.es/evento/ext/concierto-mala-gestion-malaga-sala-marte-viernes-13-de-noviembre-entradas"
+"https://inverfest.com/programacion/"
 ],
-"genre": "rock"
+"genre": "festival"
 },
 "20-aniversario-drunk-o-rama": {
 "name": "20 aniversario Drunk-o-rama",
@@ -1762,9 +1790,9 @@
 "name": "Carlos Ares",
 "mles": 49.4,
 "links": [
-"https://oazis.app/en/event/carlos-ares-sant-jordi-club"
+"https://inverfest.com/programacion/"
 ],
-"genre": "rock"
+"genre": "festival"
 },
 "kinky-bwoy": {
 "name": "Kinky Bwoy",
@@ -1824,7 +1852,11 @@
 },
 "la-cabra-mecanica": {
 "name": "La Cabra Mecánica",
-"mles": 58.7
+"mles": 58.7,
+"links": [
+"https://inverfest.com/programacion/"
+],
+"genre": "festival"
 },
 "ruslana": {
 "name": "Ruslana",
@@ -1887,10 +1919,10 @@
 "genre": "flamenco"
 },
 "iberia-sumergida": {
-"name": "Iberia Sumergida",
+"name": "IBERIA SUMERGIDA",
 "mles": 49.4,
 "links": [
-"https://entradium.com/events/iberia-sumergida-en-la-trinchera-malaga-malaga-la-trinchera-malaga"
+"https://mutick.com/e/entradas-iberia-sumergia-especial-reyes-madrid"
 ],
 "genre": "tribute"
 },
@@ -3156,9 +3188,9 @@
 "name": "Pasión Vega",
 "mles": 0.0,
 "links": [
-"https://www.giglon.com/web/guest/todos?idEvent=pasion-vega-pasion-almodovar"
+"https://inverfest.com/programacion/"
 ],
-"genre": "pop"
+"genre": "festival"
 },
 "el-musical-de-los-80s-y-los-90s": {
 "name": "El Musical de los 80s y los 90s",
@@ -4247,7 +4279,7 @@
 "name": "Cervatana",
 "mles": 0.0,
 "links": [
-"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=677140&u=https%3A%2F%2Ffeverup.com%2Fm%2F677140&intsrc=CATF_15532"
+"https://fever.pxf.io/"
 ],
 "genre": "mixed"
 },
@@ -5036,7 +5068,9 @@
 "name": "Concierto de Año Nuevo",
 "mles": 0.0,
 "links": [
-"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&clickref=barcelona&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-concierto-de-ano-nuevo-del-gran-teatre-del-liceu-todos-575575KBN42%2F"
+"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=728913&clickref=orquestacl26madr&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-concierto-de-ano-nuevo-madrid-2026-12-30",
+"https://fever.pxf.io/c/3875474/1356939/16345?u=https%3A%2F%2Ffeverup.com%2Fm%2F143705",
+"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=728913&clickref=conciertod27madr&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-concierto-de-ano-nuevo-madrid-SNA462SNA462SP01%2F"
 ],
 "genre": "classical"
 },
@@ -5092,7 +5126,7 @@
 "name": "André Rieu",
 "mles": 0.0,
 "links": [
-"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Fandre-rieu-entradas%2F811553694"
+"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Fandre-rieu-entradas%2F1554290712"
 ],
 "genre": "classical"
 },
@@ -5100,7 +5134,7 @@
 "name": "Grande Royale",
 "mles": 0.0,
 "links": [
-"https://conciertos.club/malaga/locales/sala-core"
+"https://conciertos.club/madrid"
 ],
 "genre": "rock"
 },
@@ -5557,9 +5591,9 @@
 "name": "Captains",
 "mles": 0.0,
 "links": [
-"https://dice.fm/event/7d5vg7-captains-en-mazo-8th-jan-wurlitzer-ballroom-madrid-tickets"
+"https://conciertos.club/madrid"
 ],
-"genre": "rock"
+"genre": "mixed"
 },
 "discoscuro": {
 "name": "Discoscuro",
@@ -5653,7 +5687,7 @@
 "name": "The Jazz Room: Tribute to Marvin Gaye",
 "mles": 0.0,
 "links": [
-"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=419333&u=https%3A%2F%2Ffeverup.com%2Fm%2F419333%2Fen&subId1=madrid&intsrc=CATF_15532"
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=419333&u=https%3A%2F%2Ffeverup.com%2Fm%2F419333&intsrc=CATF_15532"
 ],
 "genre": "jazz"
 },
@@ -5701,7 +5735,7 @@
 "name": "Marcelo Criminal",
 "mles": 0.0,
 "links": [
-"https://dice.fm/event/q2pvdy-marcelo-criminal-en-mazo-22nd-jan-wurlitzer-ballroom-madrid-tickets"
+"https://conciertos.club/madrid"
 ],
 "genre": "rock"
 },
@@ -5717,9 +5751,9 @@
 "name": "Los Enemigos",
 "mles": 0.0,
 "links": [
-"https://dice.fm/event/53lvo8-los-enemigos-8th-jan-sala-apolo-barcelona-tickets"
+"https://inverfest.com/programacion/"
 ],
-"genre": "rock"
+"genre": "festival"
 },
 "150-x-ar-gang-at-fabrik": {
 "name": "150 x AR GANG at FABRIK",
@@ -5741,7 +5775,7 @@
 "name": "Jersey",
 "mles": 0.0,
 "links": [
-"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=695474&u=https%3A%2F%2Ffeverup.com%2Fm%2F695474&subId1=barcelona&intsrc=CATF_15532"
+"https://fever.pxf.io/"
 ],
 "genre": "electronic"
 },
@@ -5765,7 +5799,7 @@
 "name": "Editors",
 "mles": 0.0,
 "links": [
-"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=601758&u=https%3A%2F%2Ffeverup.com%2Fm%2F601758&subId1=barcelona&intsrc=CATF_15532"
+"https://conciertos.club/madrid"
 ],
 "genre": "rock"
 },
@@ -5773,7 +5807,7 @@
 "name": "Panda Bear & Sonic Boom",
 "mles": 0.0,
 "links": [
-"https://www.bandsintown.com/es/e/109056032-panda-bear-at-copernico-the-club"
+"https://dice.fm/event/yoqagr-panda-bear-sonic-boom-29th-jan-sala-coprnico-madrid-tickets"
 ],
 "genre": "rock"
 },
@@ -5802,10 +5836,10 @@
 "genre": "rock"
 },
 "slift": {
-"name": "SLIFT",
+"name": "Slift",
 "mles": 0.0,
 "links": [
-"https://www.bandsintown.com/e/108265905-slift-at-copernico"
+"https://conciertospormadrid.com/conciertos-madrid-febrero/"
 ],
 "genre": "rock"
 },
@@ -5845,7 +5879,7 @@
 "name": "ELYELLA",
 "mles": 0.0,
 "links": [
-"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fartist%2Felyella-entradas%2F999404&subId1=madrid"
+"https://www.rebeltickets.es/en/madrid/event/elyella-madrid-13-feb-2027"
 ],
 "genre": "electronic"
 },
@@ -5869,15 +5903,15 @@
 "name": "Malmö 040",
 "mles": 0.0,
 "links": [
-"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=573237&u=https%3A%2F%2Ffeverup.com%2Fm%2F573237&intsrc=CATF_15532"
+"https://fever.pxf.io/c/3875474/1356939/16345?u=https%3A%2F%2Ffeverup.com%2Fm%2F573237"
 ],
-"genre": "mixed"
+"genre": "rock"
 },
 "las-petunias": {
 "name": "Las Petunias",
 "mles": 0.0,
 "links": [
-"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=695494&u=https%3A%2F%2Ffeverup.com%2Fm%2F695494&subId1=barcelona&intsrc=CATF_15532"
+"https://conciertos.club/madrid/conciertos/128935-las-petunias-petunias"
 ],
 "genre": "rock"
 },
@@ -5885,7 +5919,7 @@
 "name": "Inmortal Bach",
 "mles": 0.0,
 "links": [
-"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&clickref=madrid&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-inmortal-bach-madrid%2F"
+"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fmadrid%2Fmusica-clasica%2F"
 ],
 "genre": "classical"
 },
@@ -5911,7 +5945,7 @@
 "links": [
 "https://www.extasisband.com/event/la-riviera-extasis/"
 ],
-"genre": "tribute"
+"genre": "festival"
 },
 "sergio-dalma-ritorno-a-via-dalma-tour": {
 "name": "Sergio Dalma: Ritorno a Via Dalma Tour",
@@ -6075,7 +6109,7 @@
 "name": "Warcry",
 "mles": 0.0,
 "links": [
-"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Fwarcry-xxv-aniversario-entradas%2F1814603154&subId1=madrid"
+"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=728913&clickref=warcry27madr&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-warcry-xxv-anivrsario-madrid%2F"
 ],
 "genre": "rock"
 },
@@ -6115,7 +6149,7 @@
 "name": "Mon Laferte",
 "mles": 0.0,
 "links": [
-"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Fmon-laferte-entradas%2F1776378129&subId1=madrid"
+"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fticketmaster-es.tm7508.net%2Fc%2F3875474%2F427744%2F7508%3Fu%3Dhttps%253A%252F%252Fwww.ticketmaster.es%252Fevent%252Fmon-laferte-entradas%252F1776378129&subId1=madrid"
 ],
 "genre": "pop"
 },
@@ -6147,8 +6181,7 @@
 "name": "Muse",
 "mles": 0.0,
 "links": [
-"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Fmuse-the-wow-signal-europa-tour-entradas%2F1731131423&subId1=madrid",
-"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Fmuse-the-wow-signal-europa-tour-entradas%2F398294606&subId1=madrid"
+"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&clickref=madrid&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2F"
 ],
 "genre": "rock"
 },
@@ -6156,9 +6189,9 @@
 "name": "Los 3 Tenores, una historia cantada",
 "mles": 0.0,
 "links": [
-"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&clickref=madrid&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-los-3-tenores-una-historia-cantada-madrid%2F"
+"https://tickets.oneboxtds.com/teatro-calderon/events"
 ],
-"genre": "tribute"
+"genre": "classical"
 },
 "flamenco-a-bocajarro": {
 "name": "Flamenco a Bocajarro",
@@ -6169,12 +6202,11 @@
 "genre": "flamenco"
 },
 "tini": {
-"name": "Tini",
+"name": "TINI",
 "mles": 0.0,
 "links": [
-"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Ftini-entradas%2F2085966463&subId1=barcelona",
-"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Ftini-entradas%2F1299380003&subId1=barcelona",
-"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Ftini-entradas%2F1834852993&subId1=barcelona"
+"https://www.movistararena.es/en/programacion/evento/tini-futttura-world-tour/26-1-2027/20:00/informacion",
+"https://www.movistararena.es/en/programacion/evento/tini-futttura-world-tour"
 ],
 "genre": "pop"
 },
@@ -6182,9 +6214,9 @@
 "name": "Elio Toffana",
 "mles": 0.0,
 "links": [
-"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=662609&u=https%3A%2F%2Ffeverup.com%2Fm%2F662609%2Fen&subId1=madrid&intsrc=CATF_15532"
+"https://fever.pxf.io/"
 ],
-"genre": "pop"
+"genre": "urban"
 },
 "ktulu": {
 "name": "KTULU",
@@ -6206,7 +6238,7 @@
 "name": "Jacob Banks",
 "mles": 0.0,
 "links": [
-"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fartist%2Fjacob-banks-entradas%2F919003&subId1=barcelona"
+"https://www.laganzua.net/conciertos/jacob-banks-madrid-1017965"
 ],
 "genre": "jazz"
 },
@@ -6222,9 +6254,9 @@
 "name": "Alcalá Norte",
 "mles": 0.0,
 "links": [
-"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=695477&u=https%3A%2F%2Ffeverup.com%2Fm%2F695477&subId1=barcelona&intsrc=CATF_15532"
+"https://fever.pxf.io/c/3875474/1356939/16345?u=https%3A%2F%2Ffeverup.com%2Fm%2F531094"
 ],
-"genre": "mixed"
+"genre": "rock"
 },
 "el-sonido-de-motown": {
 "name": "El Sonido de Motown",
@@ -6246,18 +6278,19 @@
 "name": "Mr. Kilombo",
 "mles": 0.0,
 "links": [
-"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=861078&u=https%3A%2F%2Ffeverup.com%2Fm%2F861078&intsrc=CATF_15532",
-"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=861131&u=https%3A%2F%2Ffeverup.com%2Fm%2F861131&intsrc=CATF_15532"
+"https://fever.pxf.io/c/3875474/1356939/16345?u=https%3A%2F%2Ffeverup.com%2Fm%2F861070",
+"https://fever.pxf.io/c/3875474/1356939/16345?u=https%3A%2F%2Ffeverup.com%2Fm%2F861078",
+"https://fever.pxf.io/c/3875474/1356939/16345?u=https%3A%2F%2Ffeverup.com%2Fm%2F861131"
 ],
-"genre": "mixed"
+"genre": "jazz"
 },
 "dirty-honey": {
 "name": "Dirty Honey",
 "mles": 0.0,
 "links": [
-"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=677127&u=https%3A%2F%2Ffeverup.com%2Fm%2F677127&intsrc=CATF_15532"
+"https://fever.pxf.io/"
 ],
-"genre": "mixed"
+"genre": "rock"
 },
 "sonorous-depression": {
 "name": "Sonorous Depression",
@@ -6327,7 +6360,7 @@
 "name": "Reality",
 "mles": 0.0,
 "links": [
-"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Freality-entradas%2F140568485&subId1=barcelona"
+"https://conciertos.club/madrid"
 ],
 "genre": "urban"
 },
@@ -6335,7 +6368,7 @@
 "name": "Bullet For My Valentine",
 "mles": 0.0,
 "links": [
-"https://www.laganzua.net/conciertos/bullet-for-my-valentine-pendulum-dark-divine-barcelona-1017382"
+"https://conciertos.club/madrid/conciertos/128210-bullet-for-my-valentine-pendulum"
 ],
 "genre": "rock"
 },
@@ -6529,7 +6562,7 @@
 "name": "Concierto de Navidad y Año Nuevo",
 "mles": 0.0,
 "links": [
-"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=818969&u=https%3A%2F%2Ffeverup.com%2Fm%2F818969&subId1=barcelona&intsrc=CATF_15532"
+"https://fever.pxf.io/c/3875474/1928078/16345?u=https%3A%2F%2Ffeverup.com%2Fm%2F818962"
 ],
 "genre": "classical"
 },
@@ -6561,7 +6594,7 @@
 "name": "Tributo a Ariana Grande",
 "mles": 0.0,
 "links": [
-"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=784738&u=https%3A%2F%2Ffeverup.com%2Fm%2F784738&subId1=barcelona&intsrc=CATF_15532"
+"https://fever.pxf.io/c/3875474/1928078/16345?u=https%3A%2F%2Ffeverup.com%2Fm%2F694167"
 ],
 "genre": "tribute"
 },
@@ -6587,7 +6620,7 @@
 "name": "El Señor de los Anillos",
 "mles": 0.0,
 "links": [
-"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=524095&u=https%3A%2F%2Ffeverup.com%2Fm%2F524095&subId1=barcelona&intsrc=CATF_15532"
+"https://fever.pxf.io/c/3875474/1928078/16345?u=https%3A%2F%2Ffeverup.com%2Fm%2F826471"
 ],
 "genre": "classical"
 },
@@ -6603,7 +6636,9 @@
 "name": "Las Cuatro Estaciones de Vivaldi",
 "mles": 0.0,
 "links": [
-"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=459120&u=https%3A%2F%2Ffeverup.com%2Fm%2F459120&subId1=barcelona&intsrc=CATF_15532"
+"https://fever.pxf.io/c/3875474/1928078/16345?u=https%3A%2F%2Ffeverup.com%2Fm%2F835746",
+"https://fever.pxf.io/c/3875474/1356939/16345?u=https%3A%2F%2Ffeverup.com%2Fm%2F367608",
+"https://fever.pxf.io/c/3875474/1928078/16345?u=https%3A%2F%2Ffeverup.com%2Fm%2F576310"
 ],
 "genre": "classical"
 },
@@ -6619,7 +6654,8 @@
 "name": "Tributo a Hans Zimmer",
 "mles": 0.0,
 "links": [
-"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=405688&u=https%3A%2F%2Ffeverup.com%2Fm%2F405688&subId1=barcelona&intsrc=CATF_15532"
+"https://fever.pxf.io/c/3875474/1928078/16345?u=https%3A%2F%2Ffeverup.com%2Fm%2F112052",
+"https://conciertos.club/madrid"
 ],
 "genre": "tribute"
 },
@@ -6635,7 +6671,7 @@
 "name": "Tributo a Marvin Gaye",
 "mles": 0.0,
 "links": [
-"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=647491&u=https%3A%2F%2Ffeverup.com%2Fm%2F647491&subId1=barcelona&intsrc=CATF_15532"
+"https://conciertos.club/madrid"
 ],
 "genre": "jazz"
 },
@@ -6643,9 +6679,9 @@
 "name": "Queen vs. ABBA",
 "mles": 0.0,
 "links": [
-"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=641347&u=https%3A%2F%2Ffeverup.com%2Fm%2F641347&subId1=barcelona&intsrc=CATF_15532"
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=266280&u=https%3A%2F%2Ffeverup.com%2Fm%2F266280&intsrc=CATF_15532"
 ],
-"genre": "tribute"
+"genre": "classical"
 },
 "tributo-a-joe-hisaishi": {
 "name": "Tributo a Joe Hisaishi",
@@ -6667,15 +6703,16 @@
 "name": "La Ley Innata",
 "mles": 0.0,
 "links": [
-"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=652201&u=https%3A%2F%2Ffeverup.com%2Fm%2F652201&subId1=barcelona&intsrc=CATF_15532"
+"https://fever.pxf.io/c/3875474/1928078/16345?u=https%3A%2F%2Ffeverup.com%2Fm%2F585677"
 ],
-"genre": "tribute"
+"genre": "classical"
 },
 "lo-mejor-de-los-80": {
 "name": "Lo Mejor de los 80",
 "mles": 0.0,
 "links": [
-"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=126750&u=https%3A%2F%2Ffeverup.com%2Fm%2F126750&subId1=barcelona&intsrc=CATF_15532"
+"https://fever.pxf.io/c/3875474/1928078/16345?u=https%3A%2F%2Ffeverup.com%2Fm%2F641305",
+"https://conciertos.club/madrid"
 ],
 "genre": "tribute"
 },
@@ -6683,7 +6720,8 @@
 "name": "Coldplay & Imagine Dragons",
 "mles": 0.0,
 "links": [
-"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=272010&u=https%3A%2F%2Ffeverup.com%2Fm%2F272010&subId1=barcelona&intsrc=CATF_15532"
+"https://fever.pxf.io/c/3875474/1928078/16345?u=https%3A%2F%2Ffeverup.com%2Fm%2F160548",
+"https://fever.pxf.io/c/3875474/1928078/16345?u=https%3A%2F%2Ffeverup.com%2Fm%2F266279"
 ],
 "genre": "tribute"
 },
@@ -6715,7 +6753,7 @@
 "name": "Tributo a Queen",
 "mles": 0.0,
 "links": [
-"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=394589&u=https%3A%2F%2Ffeverup.com%2Fm%2F394589&subId1=barcelona&intsrc=CATF_15532"
+"https://conciertos.club/madrid"
 ],
 "genre": "tribute"
 },
@@ -6739,9 +6777,9 @@
 "name": "Lo Mejor de Hans Zimmer",
 "mles": 0.0,
 "links": [
-"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=784475&u=https%3A%2F%2Ffeverup.com%2Fm%2F784475&subId1=barcelona&intsrc=CATF_15532"
+"https://fever.pxf.io/c/3875474/1928078/16345?u=https%3A%2F%2Ffeverup.com%2Fm%2F118384"
 ],
-"genre": "tribute"
+"genre": "classical"
 },
 "trobar-de-morte": {
 "name": "Trobar de Morte",
@@ -6763,9 +6801,9 @@
 "name": "Lo Mejor de Ludovico Einaudi",
 "mles": 0.0,
 "links": [
-"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=551008&u=https%3A%2F%2Ffeverup.com%2Fm%2F551008&subId1=barcelona&intsrc=CATF_15532"
+"https://fever.pxf.io/c/3875474/1928078/16345?u=https%3A%2F%2Ffeverup.com%2Fm%2F709408"
 ],
-"genre": "tribute"
+"genre": "classical"
 },
 "viva-suecia": {
 "name": "Viva Suecia",
@@ -6811,7 +6849,7 @@
 "name": "Queen & ABBA",
 "mles": 0.0,
 "links": [
-"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=144439&u=https%3A%2F%2Ffeverup.com%2Fm%2F144439&subId1=barcelona&intsrc=CATF_15532"
+"https://fever.pxf.io/c/3875474/1928078/16345?u=https%3A%2F%2Ffeverup.com%2Fm%2F183038"
 ],
 "genre": "tribute"
 },
@@ -6827,7 +6865,7 @@
 "name": "Orden Ogan",
 "mles": 0.0,
 "links": [
-"https://getrock.es/ordenogan2027/"
+"https://conciertos.club/madrid"
 ],
 "genre": "rock"
 },
@@ -6835,8 +6873,7 @@
 "name": "Kase.O",
 "mles": 0.0,
 "links": [
-"https://www.enterticket.net/girakaseo2027/",
-"https://www.enterticket.es/eventos/kase-o-camisa-de-fuerza-barcelona-571709"
+"https://conciertos.club/madrid"
 ],
 "genre": "urban"
 },
@@ -6852,7 +6889,7 @@
 "name": "Whitechapel",
 "mles": 0.0,
 "links": [
-"https://seatpick.com/es/entradas-whitechapel-barcelona-razzmatazz-2/evento/471911"
+"https://conciertos.club/madrid"
 ],
 "genre": "rock"
 },
@@ -6860,7 +6897,7 @@
 "name": "Amorphis",
 "mles": 0.0,
 "links": [
-"https://www.madnesslive.es/es/conciertos-en-barcelona/1998-comprar-entrada-amorphis-insomnium-unto-others-barcelona.html"
+"https://www.madnesslive.es/es/conciertos-en-madrid/1999-comprar-entrada-amorphis-insomnium-unto-others-madrid.html"
 ],
 "genre": "rock"
 },
@@ -6876,7 +6913,7 @@
 "name": "Tributo a Phil Collins",
 "mles": 0.0,
 "links": [
-"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=126750&u=https%3A%2F%2Ffeverup.com%2Fm%2F126750&subId1=barcelona&intsrc=CATF_15532"
+"https://fever.pxf.io/c/3875474/1928078/16345?u=https%3A%2F%2Ffeverup.com%2Fm%2F709407"
 ],
 "genre": "tribute"
 },
@@ -7146,7 +7183,7 @@
 "name": "Kiko Veneno",
 "mles": 0.0,
 "links": [
-"https://www.guitarbcn.com/es/concert/kiko-veneno/"
+"https://www.teatrocircoprice.es/ciclos/inverfest-2027"
 ],
 "genre": "festival"
 },
@@ -7292,15 +7329,15 @@
 "name": "María Arnal",
 "mles": 0.0,
 "links": [
-"https://conciertos.club/barcelona/conciertos/128726-maria-arnal"
+"https://conciertos.club/madrid"
 ],
-"genre": "rock"
+"genre": "pop"
 },
 "diagnostico-binario": {
 "name": "Diagnóstico Binario",
 "mles": 0.0,
 "links": [
-"https://conciertos.club/barcelona/conciertos/130666-diagnostico-binario"
+"https://conciertos.club/madrid"
 ],
 "genre": "rock"
 },
@@ -7308,7 +7345,7 @@
 "name": "Master Peace",
 "mles": 0.0,
 "links": [
-"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=695492&u=https%3A%2F%2Ffeverup.com%2Fm%2F695492&subId1=barcelona&intsrc=CATF_15532"
+"https://fever.pxf.io/"
 ],
 "genre": "urban"
 },
@@ -7321,10 +7358,10 @@
 "genre": "electronic"
 },
 "nimino": {
-"name": "Nimino",
+"name": "nimino",
 "mles": 0.0,
 "links": [
-"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=695489&u=https%3A%2F%2Ffeverup.com%2Fm%2F695489&subId1=barcelona&intsrc=CATF_15532"
+"https://fever.pxf.io/"
 ],
 "genre": "electronic"
 },
@@ -7332,7 +7369,7 @@
 "name": "Ismael González",
 "mles": 0.0,
 "links": [
-"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Fismael-gonzalez-entradas%2F1236551502&subId1=barcelona"
+"https://ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fticketmaster-es.tm7508.net%2Fc%2F3875474%2F427744%2F7508%3Fu%3Dhttps%253A%252F%252Fwww.ticketmaster.es%252Fevent%252Fismael-gonzalez-entradas%252F809736972&subId1=madrid"
 ],
 "genre": "rock"
 },
@@ -7340,7 +7377,7 @@
 "name": "Un Viaje al Corazón de Nueva Orleans",
 "mles": 0.0,
 "links": [
-"https://conciertos.club/barcelona/conciertos/133134-un-viaje-al-corazon-de-nueva-orleans-the-jazz-room"
+"https://fever.pxf.io/c/3875474/1928078/16345?u=https%3A%2F%2Ffeverup.com%2Fm%2F250209"
 ],
 "genre": "jazz"
 },
@@ -7356,7 +7393,7 @@
 "name": "SiM",
 "mles": 0.0,
 "links": [
-"https://conciertos.club/barcelona/conciertos/130664-sim"
+"https://conciertos.club/madrid/conciertos/130681-sim"
 ],
 "genre": "rock"
 },
@@ -7372,7 +7409,7 @@
 "name": "Almost Monday",
 "mles": 0.0,
 "links": [
-"https://conciertos.club/barcelona/conciertos/128721-almost-monday"
+"https://concerts50.com/es/show/almost-monday-in-madrid-tickets-feb-19-2027"
 ],
 "genre": "rock"
 },
@@ -7380,9 +7417,9 @@
 "name": "Espíritu System",
 "mles": 0.0,
 "links": [
-"https://conciertos.club/barcelona/conciertos/130663-espiritu-system"
+"https://inverfest.com/programacion/"
 ],
-"genre": "mixed"
+"genre": "festival"
 },
 "hanz-ruiz": {
 "name": "Hanz Ruiz",
@@ -7436,7 +7473,7 @@
 "name": "Lagwagon",
 "mles": 0.0,
 "links": [
-"https://conciertos.club/barcelona/conciertos/127624-lagwagon"
+"https://conciertos.club/madrid"
 ],
 "genre": "rock"
 },
@@ -7572,9 +7609,9 @@
 "name": "La Pantera",
 "mles": 0.0,
 "links": [
-"https://www.songkick.com/es/concerts/43521667-la-pantera-at-palau-sant-jordi"
+"https://inverfest.com/programacion/"
 ],
-"genre": "urban"
+"genre": "festival"
 },
 "tributo-a-fleetwood-mac-candlelight": {
 "name": "Tributo a Fleetwood Mac Candlelight",
@@ -7700,9 +7737,9 @@
 "name": "Los Estanques",
 "mles": 0.0,
 "links": [
-"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=834394&u=https%3A%2F%2Ffeverup.com%2Fm%2F834394&subId1=barcelona&intsrc=CATF_15532"
+"https://inverfest.com/programacion/"
 ],
-"genre": "mixed"
+"genre": "festival"
 },
 "veintiuno": {
 "name": "Veintiuno",
@@ -8031,7 +8068,7 @@
 "name": "NTO",
 "mles": 0.0,
 "links": [
-"https://conciertos.club/barcelona/conciertos/125298-nto"
+"https://www.salabut.es/agenda-conciertos/"
 ],
 "genre": "electronic"
 },
@@ -8071,7 +8108,7 @@
 "name": "Dominguinho",
 "mles": 0.0,
 "links": [
-"https://conciertos.club/barcelona/conciertos/130834-dominguinho"
+"https://salariviera.com/event/dominguinho/"
 ],
 "genre": "mixed"
 },
@@ -8116,12 +8153,13 @@
 "genre": "mixed"
 },
 "adrian-vandenberg": {
-"name": "ADRIAN VANDENBERG",
+"name": "Adrian Vandenberg",
 "mles": 0.0,
 "links": [
-"https://mutick.com/e/entradas-adrian-vandenberg-en-barcelona"
+"https://conciertos.club/madrid",
+"https://mutick.com/e/entradas-adrian-vandenberg-en-madrid"
 ],
-"genre": "mixed"
+"genre": "rock"
 },
 "dynamite-shakers-en-barcelona": {
 "name": "DYNAMITE SHAKERS en Barcelona",
@@ -8140,12 +8178,13 @@
 "genre": "tribute"
 },
 "jared-james-nichols": {
-"name": "JARED JAMES NICHOLS",
+"name": "Jared James Nichols",
 "mles": 0.0,
 "links": [
-"https://mutick.com/e/jared-james-nichols-en-barcelona-3"
+"https://conciertos.club/madrid",
+"https://mutick.com/e/jared-james-nichols-en-madrid-3"
 ],
-"genre": "mixed"
+"genre": "rock"
 },
 "angel-i-dimoni-i-presentacio-disc-d-otem": {
 "name": "Àngel i Dimoni I Presentació Disc d'OTEM",
@@ -8159,7 +8198,7 @@
 "name": "JESUS JONES",
 "mles": 0.0,
 "links": [
-"https://mutick.com/e/entradas-jesus-jones-barcelona"
+"https://mutick.com/e/entradas-jesus-jones-madrid"
 ],
 "genre": "mixed"
 },
@@ -8290,9 +8329,9 @@
 "name": "Paco Pecado",
 "mles": 0.0,
 "links": [
-"https://ajuntament.barcelona.cat/familia/es/detall/concert-paco-pecado_99400785607.html"
+"https://inverfest.com/programacion/"
 ],
-"genre": "mixed"
+"genre": "festival"
 },
 "biennal-de-quartets-cosmos-quartet-arete-quartet": {
 "name": "Biennal de Quartets: Cosmos Quartet & Areté Quartet",
@@ -8471,12 +8510,12 @@
 "genre": "tribute"
 },
 "tatta": {
-"name": "Tatta",
+"name": "TATTA",
 "mles": 0.0,
 "links": [
-"https://www.tomaticket.es/es-us/recintos/razzmatazz-3-barcelona"
+"https://conciertos.club/madrid"
 ],
-"genre": "mixed"
+"genre": "urban"
 },
 "omah-lay": {
 "name": "Omah Lay",
@@ -8507,6 +8546,2821 @@
 "mles": 0.0,
 "links": [
 "https://matineeeaster.net/en/"
+],
+"genre": "mixed"
+},
+"homenaje-a-bebo": {
+"name": "Homenaje a Bebo",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/3875474/1356939/16345?u=https%3A%2F%2Ffeverup.com%2Fm%2F867932"
+],
+"genre": "jazz"
+},
+"indies-rojiblancos": {
+"name": "Indies Rojiblancos",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/3875474/1356939/16345?u=https%3A%2F%2Ffeverup.com%2Fm%2F863564"
+],
+"genre": "rock"
+},
+"los-imposibles": {
+"name": "Los Imposibles",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "rock"
+},
+"senor-aliaga": {
+"name": "Señor Aliaga",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "tribute"
+},
+"jam-de-cumbia": {
+"name": "Jam de Cumbia",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/3875474/1356939/16345?u=https%3A%2F%2Ffeverup.com%2Fm%2F309342"
+],
+"genre": "mixed"
+},
+"casamarela": {
+"name": "Casamarela",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "mixed"
+},
+"on-fire-jam": {
+"name": "On Fire Jam!",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid/conciertos/126350-on-fire-jam"
+],
+"genre": "jazz"
+},
+"the-fucking-jam": {
+"name": "The Fucking Jam",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "rock"
+},
+"noches-de-piano-jazz": {
+"name": "Noches de Piano Jazz",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/3875474/1356939/16345?u=https%3A%2F%2Ffeverup.com%2Fm%2F650144"
+],
+"genre": "jazz"
+},
+"concierto-de-versiones": {
+"name": "Concierto de versiones",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/3875474/1356939/16345?u=https%3A%2F%2Ffeverup.com%2Fm%2F521579"
+],
+"genre": "tribute"
+},
+"the-ultimate-stone-roses": {
+"name": "The Ultimate Stone Roses",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid",
+"https://mutick.com/e/entradas-the-ultimate-stone-roses-madrid"
+],
+"genre": "tribute"
+},
+"lo-mejor-de-los-3-tenores": {
+"name": "Lo Mejor de los 3 Tenores",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=728913&clickref=orquestacl27madr&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-gala-de-ano-nuevo-madrid%2F"
+],
+"genre": "classical"
+},
+"the-bank-robbers": {
+"name": "The Bank Robbers",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "rock"
+},
+"lo-mejor-de-la-zarzuela": {
+"name": "Lo Mejor de la Zarzuela",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/3875474/1928078/16345?u=https%3A%2F%2Ffeverup.com%2Fm%2F779304"
+],
+"genre": "classical"
+},
+"carbon": {
+"name": "Carbón",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/3875474/1356939/16345?u=https%3A%2F%2Ffeverup.com%2Fm%2F867871"
+],
+"genre": "tribute"
+},
+"los-perrostratos": {
+"name": "Los Perrostratos",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "tribute"
+},
+"inverfest-carino": {
+"name": "Inverfest: Cariño",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=24761&awinaffid=728913&clickref=carino-inverfest27madr&ued=https%3A%2F%2Fwww.entradas.com%2Fevent%2Fcarino-inverfest-madrid-2027-sala-la-riviera-22323213%2F"
+],
+"genre": "rock"
+},
+"la-banda-del-69": {
+"name": "La Banda del 69",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "tribute"
+},
+"inverfest-bulo": {
+"name": "Inverfest: Bulo",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "rock"
+},
+"la-movida-madrilena": {
+"name": "La Movida Madrileña",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=635999&u=https%3A%2F%2Ffeverup.com%2Fm%2F635999&intsrc=CATF_15532"
+],
+"genre": "classical"
+},
+"inverfest-sienna": {
+"name": "Inverfest: Sienna",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=24761&awinaffid=728913&clickref=sienna-inverfest27madr&ued=https%3A%2F%2Fwww.entradas.com%2Fevent%2Fsienna-inverfest-madrid-2027-sala-la-riviera-22323214%2F"
+],
+"genre": "rock"
+},
+"carolina-durante": {
+"name": "Carolina Durante",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/3875474/1356939/16345?u=https%3A%2F%2Ffeverup.com%2Fm%2F516189"
+],
+"genre": "rock"
+},
+"inverfest-querido": {
+"name": "Inverfest: Querido",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=24761&awinaffid=728913&clickref=querido-inverfest27madr&ued=https%3A%2F%2Fwww.entradas.com%2Fevent%2Fquerido-inverfest-madrid-2027-sala-el-sol-22323201%2F"
+],
+"genre": "rock"
+},
+"galileo-86": {
+"name": "Galileo 86",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "tribute"
+},
+"godino": {
+"name": "Godino",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "rock"
+},
+"clasicos-del-rock": {
+"name": "Clásicos del Rock",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/3875474/1356939/16345?u=https%3A%2F%2Ffeverup.com%2Fm%2F836167"
+],
+"genre": "tribute"
+},
+"tributo-a-michael-jackson": {
+"name": "Tributo a Michael Jackson",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "tribute"
+},
+"teksuo": {
+"name": "Teksuo",
+"mles": 0.0,
+"links": [
+"https://entradas.conciertos.club/es/events/teksuo-madrid"
+],
+"genre": "rock"
+},
+"inverfest-tanxugueiras": {
+"name": "Inverfest: Tanxugueiras",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=24761&awinaffid=728913&clickref=tanxugueir-inverfest27madr&ued=https%3A%2F%2Fwww.entradas.com%2Fevent%2Ftanxugueiras-inverfest-madrid-2027-sala-la-riviera-22323215%2F"
+],
+"genre": "mixed"
+},
+"inverfest-sarria": {
+"name": "Inverfest: Sarria",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "rock"
+},
+"whitney-houston-hologram-tour": {
+"name": "Whitney Houston Hologram Tour",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/3875474/1356939/16345?u=https%3A%2F%2Ffeverup.com%2Fm%2F95233"
+],
+"genre": "tribute"
+},
+"javier-botella": {
+"name": "Javier Botella",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/3875474/1356939/16345?u=https%3A%2F%2Ffeverup.com%2Fm%2F858884"
+],
+"genre": "jazz"
+},
+"tributo-a-queen-the-beatles": {
+"name": "Tributo a Queen & The Beatles",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "tribute"
+},
+"tributo-a-coldplay": {
+"name": "Tributo a Coldplay",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=115425&u=https%3A%2F%2Ffeverup.com%2Fm%2F115425&intsrc=CATF_15532"
+],
+"genre": "tribute"
+},
+"tributo-a-abba": {
+"name": "Tributo a Abba",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=139030&u=https%3A%2F%2Ffeverup.com%2Fm%2F139030&intsrc=CATF_15532"
+],
+"genre": "tribute"
+},
+"tributo-a-fleetwood-mac": {
+"name": "Tributo a Fleetwood Mac",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=641358&u=https%3A%2F%2Ffeverup.com%2Fm%2F641358&intsrc=CATF_15532"
+],
+"genre": "tribute"
+},
+"inverfest-sho-hai": {
+"name": "Inverfest: Sho-Hai",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=24761&awinaffid=728913&clickref=shohai-inverfest27madr&ued=https%3A%2F%2Fwww.entradas.com%2Fevent%2Fsho-hai-inverfest-madrid-2027-sala-la-riviera-22323216%2F"
+],
+"genre": "urban"
+},
+"peaky-blinders": {
+"name": "Peaky Blinders",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=842600&u=https%3A%2F%2Ffeverup.com%2Fm%2F842600&intsrc=CATF_15532"
+],
+"genre": "classical"
+},
+"coldplay-vs-ed-sheeran": {
+"name": "Coldplay vs Ed Sheeran",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=533045&u=https%3A%2F%2Ffeverup.com%2Fm%2F533045&intsrc=CATF_15532"
+],
+"genre": "classical"
+},
+"diego-el-cigala": {
+"name": "Diego El Cigala",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "flamenco"
+},
+"inverfest-poster-boy": {
+"name": "Inverfest: Poster Boy",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=24761&awinaffid=728913&clickref=posterboy-inverfest27madr&ued=https%3A%2F%2Fwww.entradas.com%2Fevent%2Fposter-boy-inverfest-madrid-2027-sala-el-sol-22323203%2F"
+],
+"genre": "rock"
+},
+"inverfest-funambulista": {
+"name": "Inverfest: Funambulista",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=24761&awinaffid=728913&clickref=funambulis-inverfest27madr&ued=https%3A%2F%2Fwww.entradas.com%2Fevent%2Ffunambulista-inverfest-madrid-2027-sala-la-riviera-22323217%2F"
+],
+"genre": "mixed"
+},
+"lucia-fernandez": {
+"name": "Lucía Fernández",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "mixed"
+},
+"inverfest-casino": {
+"name": "Inverfest: Casino",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "rock"
+},
+"los-geiperman-tributo-a-hombres-g": {
+"name": "Los Geiperman. Tributo a Hombres G",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/3875474/1356939/16345?u=https%3A%2F%2Ffeverup.com%2Fm%2F836166"
+],
+"genre": "tribute"
+},
+"motosierras": {
+"name": "Motosierras",
+"mles": 0.0,
+"links": [
+"https://entradas.conciertos.club/events/motosierras-del-tornados"
+],
+"genre": "rock"
+},
+"destellos": {
+"name": "Destellos",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid/conciertos/131148-destellos-agosto"
+],
+"genre": "rock"
+},
+"inverfest-nina-polaca": {
+"name": "Inverfest: Niña Polaca",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=24761&awinaffid=728913&clickref=ninapolaca-inverfest27madr&ued=https%3A%2F%2Fwww.entradas.com%2Fevent%2Fnina-polaca-inverfest-madrid-2027-movistar-arena-22325307%2F"
+],
+"genre": "rock"
+},
+"inverfest-drugos": {
+"name": "Inverfest: Drugos",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=24761&awinaffid=728913&clickref=drugos-inverfest27madr&ued=https%3A%2F%2Fwww.entradas.com%2Fevent%2Fdrugos-inverfest-madrid-2027-sala-la-riviera-22323218%2F"
+],
+"genre": "mixed"
+},
+"inverfest-ruben-pozo": {
+"name": "Inverfest: Rubén Pozo",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "rock"
+},
+"inverfest-begut": {
+"name": "Inverfest: Begut",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "mixed"
+},
+"inverfest-modelo": {
+"name": "Inverfest: Modelo",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "rock"
+},
+"mikel-erentxun-duncan-dhu": {
+"name": "Mikel Erentxun / Duncan Dhu",
+"mles": 0.0,
+"links": [
+"https://www.movistararena.es/en/programacion/"
+],
+"genre": "festival"
+},
+"pablopablo": {
+"name": "pablopablo",
+"mles": 0.0,
+"links": [
+"https://inverfest.com/programacion/"
+],
+"genre": "festival"
+},
+"meritxell-neddermann": {
+"name": "Meritxell Neddermann",
+"mles": 0.0,
+"links": [
+"https://inverfest.com/programacion/"
+],
+"genre": "festival"
+},
+"la-sonrisa-de-julia": {
+"name": "La Sonrisa de Julia",
+"mles": 0.0,
+"links": [
+"https://inverfest.com/programacion/"
+],
+"genre": "festival"
+},
+"laia-alcolea": {
+"name": "Laia Alcolea",
+"mles": 0.0,
+"links": [
+"https://www.jacksonlive.es/concierto/concierto-de-laia-alcolea-en-madrid"
+],
+"genre": "festival"
+},
+"vera-fauna": {
+"name": "Vera Fauna",
+"mles": 0.0,
+"links": [
+"https://inverfest.com/programacion/"
+],
+"genre": "festival"
+},
+"concierto-welcome-2027": {
+"name": "Concierto Welcome 2027",
+"mles": 0.0,
+"links": [
+"https://www.taquilla.com/alcala-de-henares/ego-events-alcala-de-henares"
+],
+"genre": "pop"
+},
+"suicide-commando": {
+"name": "Suicide Commando",
+"mles": 0.0,
+"links": [
+"https://ra.co/clubs/1963"
+],
+"genre": "electronic"
+},
+"carmesi": {
+"name": "Carmesí",
+"mles": 0.0,
+"links": [
+"https://inverfest.com/programacion/"
+],
+"genre": "festival"
+},
+"fatima-hajji-all-night-long-5o-aniversario-b2b-hector-oaks": {
+"name": "Fatima Hajji \"All Night Long\" 5º Aniversario b2b Héctor Oaks",
+"mles": 0.0,
+"links": [
+"https://www.fabrikmadrid.com/uploads/code_fatimahajji_2027/"
+],
+"genre": "electronic"
+},
+"madness-remember-session": {
+"name": "Madness Remember Session",
+"mles": 0.0,
+"links": [
+"https://oazis.app/evenements/madness-remember-session"
+],
+"genre": "electronic"
+},
+"the-jazz-room-tributo-a-marvin-gaye": {
+"name": "The Jazz Room: Tributo a Marvin Gaye",
+"mles": 0.0,
+"links": [
+"https://clubgre2jazz.com/es/agenda/madrid/2027-01/"
+],
+"genre": "jazz"
+},
+"piano-jazz-cafe-de-la-opera": {
+"name": "Piano Jazz Café de la Ópera",
+"mles": 0.0,
+"links": [
+"https://clubgre2jazz.com/es/agenda/madrid/2027-01/"
+],
+"genre": "jazz"
+},
+"alberto-vela": {
+"name": "Alberto Vela",
+"mles": 0.0,
+"links": [
+"https://inverfest.com/programacion/"
+],
+"genre": "festival"
+},
+"yonatan-voltzok": {
+"name": "Yonatan Voltzok",
+"mles": 0.0,
+"links": [
+"https://clubgre2jazz.com/es/agenda/madrid/2027-01/"
+],
+"genre": "jazz"
+},
+"guille-galvan": {
+"name": "Guille Galván",
+"mles": 0.0,
+"links": [
+"https://inverfest.com/programacion/"
+],
+"genre": "festival"
+},
+"marwan": {
+"name": "Marwán",
+"mles": 0.0,
+"links": [
+"https://inverfest.com/programacion/"
+],
+"genre": "festival"
+},
+"german-salto": {
+"name": "Germán Salto",
+"mles": 0.0,
+"links": [
+"https://inverfest.com/programacion/"
+],
+"genre": "festival"
+},
+"matt-elliott": {
+"name": "Matt Elliott",
+"mles": 0.0,
+"links": [
+"https://entradium.com/events/matt-elliott-en-madrid"
+],
+"genre": "rock"
+},
+"d-valentino": {
+"name": "D. Valentino",
+"mles": 0.0,
+"links": [
+"https://inverfest.com/programacion/"
+],
+"genre": "festival"
+},
+"pony-bravo": {
+"name": "Pony Bravo",
+"mles": 0.0,
+"links": [
+"https://inverfest.com/programacion/"
+],
+"genre": "festival"
+},
+"dear-joanne-natalia-ferviu": {
+"name": "Dear Joanne & Natalia Ferviú",
+"mles": 0.0,
+"links": [
+"https://tickets.oneboxtds.com/latrastiendasonora/select/3074560"
+],
+"genre": "festival"
+},
+"puno-dragon": {
+"name": "Puño Dragón",
+"mles": 0.0,
+"links": [
+"https://inverfest.com/programacion/",
+"https://salariviera.com/conciertossalariviera/"
+],
+"genre": "festival"
+},
+"carlos-nunez": {
+"name": "Carlos Núñez",
+"mles": 0.0,
+"links": [
+"https://inverfest.com/programacion/"
+],
+"genre": "festival"
+},
+"renaldo-clara": {
+"name": "Renaldo & Clara",
+"mles": 0.0,
+"links": [
+"https://inverfest.com/programacion/"
+],
+"genre": "festival"
+},
+"leo-leo": {
+"name": "LEO & LEO",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "mixed"
+},
+"gazella": {
+"name": "Gazella",
+"mles": 0.0,
+"links": [
+"https://www.jacksonlive.es/concierto/concierto-de-gazella-en-madrid"
+],
+"genre": "festival"
+},
+"nat-simons": {
+"name": "Nat Simons",
+"mles": 0.0,
+"links": [
+"https://inverfest.com/programacion/"
+],
+"genre": "festival"
+},
+"kariatides": {
+"name": "Kariátides",
+"mles": 0.0,
+"links": [
+"https://inverfest.com/programacion/"
+],
+"genre": "festival"
+},
+"cine-sinfonico-john-williams-vs-hans-zimmer": {
+"name": "Cine Sinfónico: John Williams vs Hans Zimmer",
+"mles": 0.0,
+"links": [
+"https://inverfest.com/programacion/"
+],
+"genre": "classical"
+},
+"floridablanca": {
+"name": "Floridablanca",
+"mles": 0.0,
+"links": [
+"https://inverfest.com/programacion/"
+],
+"genre": "festival"
+},
+"canal-street-jazz-band": {
+"name": "Canal Street Jazz Band",
+"mles": 0.0,
+"links": [
+"https://salaclamores.es/calendario"
+],
+"genre": "jazz"
+},
+"luis-fercan": {
+"name": "Luis Fercán",
+"mles": 0.0,
+"links": [
+"https://inverfest.com/programacion/"
+],
+"genre": "festival"
+},
+"marilia-monzon": {
+"name": "Marilia Monzón",
+"mles": 0.0,
+"links": [
+"https://inverfest.com/programacion/"
+],
+"genre": "festival"
+},
+"santiago-auseron": {
+"name": "Santiago Auserón",
+"mles": 0.0,
+"links": [
+"https://inverfest.com/programacion/"
+],
+"genre": "festival"
+},
+"escandaloso-xposito": {
+"name": "Escandaloso Xpósito",
+"mles": 0.0,
+"links": [
+"https://inverfest.com/programacion/"
+],
+"genre": "festival"
+},
+"la-milagrosa": {
+"name": "La Milagrosa",
+"mles": 0.0,
+"links": [
+"https://inverfest.com/programacion/"
+],
+"genre": "festival"
+},
+"jorge-pardo-6tet": {
+"name": "Jorge Pardo 6tet",
+"mles": 0.0,
+"links": [
+"https://inverfest.com/programacion/"
+],
+"genre": "jazz"
+},
+"maria-rodes": {
+"name": "Maria Rodés",
+"mles": 0.0,
+"links": [
+"https://inverfest.com/programacion/"
+],
+"genre": "festival"
+},
+"dollar-selmouni": {
+"name": "Dollar Selmouni",
+"mles": 0.0,
+"links": [
+"https://www.laguiago.com/madrid/dollar-selmouni-33405100/"
+],
+"genre": "festival"
+},
+"javi-chapela": {
+"name": "Javi Chapela",
+"mles": 0.0,
+"links": [
+"https://inverfest.com/programacion/"
+],
+"genre": "festival"
+},
+"los-nikis-de-la-pradera": {
+"name": "Los Nikis de la Pradera",
+"mles": 0.0,
+"links": [
+"https://inverfest.com/programacion/"
+],
+"genre": "festival"
+},
+"pancho-varona": {
+"name": "Pancho Varona",
+"mles": 0.0,
+"links": [
+"https://inverfest.com/programacion/"
+],
+"genre": "festival"
+},
+"canastereo": {
+"name": "Canastéreo",
+"mles": 0.0,
+"links": [
+"https://inverfest.com/programacion/"
+],
+"genre": "festival"
+},
+"yawners": {
+"name": "Yawners",
+"mles": 0.0,
+"links": [
+"https://tickets.oneboxtds.com/latrastiendasonora/select/3074617"
+],
+"genre": "festival"
+},
+"janus-lester": {
+"name": "Janus Lester",
+"mles": 0.0,
+"links": [
+"https://inverfest.com/programacion/"
+],
+"genre": "jazz"
+},
+"sal-del-coche": {
+"name": "Sal del Coche",
+"mles": 0.0,
+"links": [
+"https://inverfest.com/programacion/"
+],
+"genre": "festival"
+},
+"califato-34": {
+"name": "Califato ¾",
+"mles": 0.0,
+"links": [
+"https://inverfest.com/programacion/"
+],
+"genre": "flamenco"
+},
+"el-nido": {
+"name": "El Nido",
+"mles": 0.0,
+"links": [
+"https://www.jacksonlive.es/concierto/concierto-de-el-nido-en-madrid"
+],
+"genre": "festival"
+},
+"la-trinidad": {
+"name": "La Trinidad",
+"mles": 0.0,
+"links": [
+"https://inverfest.com/programacion/"
+],
+"genre": "festival"
+},
+"the-jazz-room-tributo-a-frank-sinatra-y-louis-armstrong": {
+"name": "The Jazz Room: Tributo a Frank Sinatra y Louis Armstrong",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=562311&u=https%3A%2F%2Ffeverup.com%2Fm%2F562311%2Fen&intsrc=CATF_15532"
+],
+"genre": "jazz"
+},
+"amancio-prada": {
+"name": "Amancio Prada",
+"mles": 0.0,
+"links": [
+"https://inverfest.com/programacion/"
+],
+"genre": "festival"
+},
+"baloncesto": {
+"name": "Baloncesto",
+"mles": 0.0,
+"links": [
+"https://inverfest.com/programacion/"
+],
+"genre": "festival"
+},
+"natalia-lacunza": {
+"name": "Natalia Lacunza",
+"mles": 0.0,
+"links": [
+"https://inverfest.com/programacion/",
+"https://tienda.madrid-destino.com/es/teatro-circo-price/natalia-lacunza/"
+],
+"genre": "festival"
+},
+"la-pantera-bby": {
+"name": "La Pantera bby",
+"mles": 0.0,
+"links": [
+"https://www.movistararena.es/programacion/evento/la-pantera/1-2-2027"
+],
+"genre": "festival"
+},
+"r-de-rumba-porcel": {
+"name": "R de Rumba & Porcel",
+"mles": 0.0,
+"links": [
+"https://www.requesound.com/conciertos/rderumba-porcel-en-concierto-madrid-febrero-2027/"
+],
+"genre": "festival"
+},
+"inazio": {
+"name": "Inazio",
+"mles": 0.0,
+"links": [
+"https://www.teatrocircoprice.es/ciclos/inverfest-2027"
+],
+"genre": "festival"
+},
+"rocio-marquez": {
+"name": "Rocío Márquez",
+"mles": 0.0,
+"links": [
+"https://inverfest.com/conciertos/rocio-marquez-2027-02-05/"
+],
+"genre": "flamenco"
+},
+"toundra": {
+"name": "Toundra",
+"mles": 0.0,
+"links": [
+"https://tickets.oneboxtds.com/inverfest/select/2868447"
+],
+"genre": "festival"
+},
+"quinto-diario": {
+"name": "Quinto Diario",
+"mles": 0.0,
+"links": [
+"https://inverfest.com/programacion/"
+],
+"genre": "festival"
+},
+"salvador-sobral": {
+"name": "Salvador Sobral",
+"mles": 0.0,
+"links": [
+"https://inverfest.com/conciertos/salvador-sobral-2027-02-06/"
+],
+"genre": "jazz"
+},
+"hermana-furia": {
+"name": "Hermana Furia",
+"mles": 0.0,
+"links": [
+"https://inverfest.com/programacion/"
+],
+"genre": "festival"
+},
+"anier": {
+"name": "Anier",
+"mles": 0.0,
+"links": [
+"https://inverfest.com/conciertos/anier-2027-02-06/"
+],
+"genre": "urban"
+},
+"falla-y-ole": {
+"name": "Falla y Olé",
+"mles": 0.0,
+"links": [
+"https://inverfest.com/programacion/"
+],
+"genre": "classical"
+},
+"dulzaro": {
+"name": "Dulzaro",
+"mles": 0.0,
+"links": [
+"https://inverfest.com/programacion/"
+],
+"genre": "festival"
+},
+"mayte-martin": {
+"name": "Mayte Martín",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "flamenco"
+},
+"the-steepwater-band": {
+"name": "The Steepwater Band",
+"mles": 0.0,
+"links": [
+"https://www.laganzua.net/conciertos/the-steepwater-band-madrid-1017667"
+],
+"genre": "rock"
+},
+"martirio": {
+"name": "Martirio",
+"mles": 0.0,
+"links": [
+"https://inverfest.com/programacion/"
+],
+"genre": "flamenco"
+},
+"standstill": {
+"name": "Standstill",
+"mles": 0.0,
+"links": [
+"https://tickets.oneboxtds.com/lacanciondelinvierno/select/2879933"
+],
+"genre": "festival"
+},
+"sole-gimenez": {
+"name": "Sole Giménez",
+"mles": 0.0,
+"links": [
+"https://inverfest.com/programacion/"
+],
+"genre": "festival"
+},
+"laaza": {
+"name": "Laaza",
+"mles": 0.0,
+"links": [
+"https://inverfest.com/programacion/"
+],
+"genre": "festival"
+},
+"amor-de-cine": {
+"name": "Amor de Cine",
+"mles": 0.0,
+"links": [
+"https://inverfest.com/programacion/"
+],
+"genre": "classical"
+},
+"concierto-solidario": {
+"name": "Concierto Solidario",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "mixed"
+},
+"violin-brahms-y-sinfonia-dvorak-7": {
+"name": "Violín Brahms y Sinfonía Dvořák 7",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fmadrid%2Fmusica-clasica%2F"
+],
+"genre": "classical"
+},
+"ugly": {
+"name": "Ugly",
+"mles": 0.0,
+"links": [
+"https://www.movistararena.es/en/programacion/evento/ugly/17-2-2027/21:00"
+],
+"genre": "pop"
+},
+"aiko-el-grupo": {
+"name": "Aiko El Grupo",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "rock"
+},
+"carlos-de-jacoba-ciutat": {
+"name": "Carlos de Jacoba & Ciutat",
+"mles": 0.0,
+"links": [
+"https://inverfest.com/programacion/"
+],
+"genre": "festival"
+},
+"diamante-electrico": {
+"name": "Diamante Eléctrico",
+"mles": 0.0,
+"links": [
+"https://dice.fm/event/r3ylnq-diamante-elctrico-en-mazo-19th-feb-sala-nazca-madrid-tickets"
+],
+"genre": "rock"
+},
+"conchita": {
+"name": "Conchita",
+"mles": 0.0,
+"links": [
+"https://inverfest.com/programacion/"
+],
+"genre": "festival"
+},
+"juancho-marques": {
+"name": "Juancho Marqués",
+"mles": 0.0,
+"links": [
+"https://inverfest.com/programacion/"
+],
+"genre": "urban"
+},
+"space-hammu": {
+"name": "Space Hammu",
+"mles": 0.0,
+"links": [
+"https://inverfest.com/programacion/"
+],
+"genre": "festival"
+},
+"jorge-vercillo": {
+"name": "Jorge Vercillo",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fjorge-vercillo%2F"
+],
+"genre": "pop"
+},
+"orcam": {
+"name": "ORCAM",
+"mles": 0.0,
+"links": [
+"https://fundacionorcam.koobin.com/"
+],
+"genre": "classical"
+},
+"disney-worlds-collide-concert-tour": {
+"name": "Disney Worlds Collide Concert Tour",
+"mles": 0.0,
+"links": [
+"https://www.movistararena.es/en/programacion/evento/disney-worlds-collide-concert-tour"
+],
+"genre": "mixed"
+},
+"i-solisti-veneti": {
+"name": "I Solisti Veneti",
+"mles": 0.0,
+"links": [
+"https://hispaniaconcertalia.es/abonos-y-entradas/"
+],
+"genre": "classical"
+},
+"nano-mz": {
+"name": "NANO Mz",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "urban"
+},
+"carrera-blanca": {
+"name": "Carrera Blanca",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "rock"
+},
+"billman": {
+"name": "Billman",
+"mles": 0.0,
+"links": [
+"https://inverfest.com/programacion/"
+],
+"genre": "festival"
+},
+"chipi-la-canalla": {
+"name": "Chipi La Canalla",
+"mles": 0.0,
+"links": [
+"https://inverfest.com/programacion/"
+],
+"genre": "festival"
+},
+"zetazen": {
+"name": "ZETAZEN",
+"mles": 0.0,
+"links": [
+"https://www.movistararena.es/en/programacion/evento/zetazen/26-2-2027/21:00"
+],
+"genre": "electronic"
+},
+"yarea": {
+"name": "Yarea",
+"mles": 0.0,
+"links": [
+"https://inverfest.com/programacion/"
+],
+"genre": "festival"
+},
+"depresion-sonora": {
+"name": "Depresión Sonora",
+"mles": 0.0,
+"links": [
+"https://www.e-ticketplus.com/entradas/depresin-sonora-en-madrid-madrid-sala-la-riviera-id38870"
+],
+"genre": "rock"
+},
+"orquesta-filarmonica-de-madrid": {
+"name": "Orquesta Filarmónica de Madrid",
+"mles": 0.0,
+"links": [
+"https://www.unientradas.es/es/espectaculo/concierto-ofm-programa-7/26-27FM07"
+],
+"genre": "classical"
+},
+"alegria-madrid-flamenco-show": {
+"name": "Alegria Madrid: Flamenco Show",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=141812&u=https%3A%2F%2Ffeverup.com%2Fm%2F141812&intsrc=CATF_15532"
+],
+"genre": "flamenco"
+},
+"kelipe-flamenco-show-in-madrid": {
+"name": "Kelipé Flamenco Show in Madrid",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=141765&u=https%3A%2F%2Ffeverup.com%2Fm%2F141765&intsrc=CATF_15532"
+],
+"genre": "flamenco"
+},
+"especial-anual-ramones": {
+"name": "Especial Anual Ramones",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "tribute"
+},
+"sex-museum": {
+"name": "Sex Museum",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "rock"
+},
+"micky-y-los-colosos-del-ritmo": {
+"name": "Micky y Los Colosos del Ritmo",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "rock"
+},
+"hecky": {
+"name": "Hecky",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "urban"
+},
+"cala-vento": {
+"name": "Cala Vento",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "rock"
+},
+"metropop": {
+"name": "Metropop",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "tribute"
+},
+"dmana": {
+"name": "dMANÁ",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "tribute"
+},
+"agila": {
+"name": "Agila",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "tribute"
+},
+"inverfest-the-crab-apples": {
+"name": "Inverfest: The Crab Apples",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "rock"
+},
+"imnotcold": {
+"name": "Imnotcold",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "mixed"
+},
+"inverfest-violeta-zeta": {
+"name": "Inverfest: Violeta Zeta",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "tribute"
+},
+"inverfest-o-funk-illo": {
+"name": "Inverfest: O'Funk'illo",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "jazz"
+},
+"los-geiperman": {
+"name": "Los Geiperman",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/3875474/1356939/16345?u=https%3A%2F%2Ffeverup.com%2Fm%2F836166"
+],
+"genre": "tribute"
+},
+"duncan-dhu": {
+"name": "Duncan DHU",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=24761&awinaffid=728913&clickref=mikelerent-inverfest27madr&ued=https%3A%2F%2Fwww.entradas.com%2Fevent%2Fduncan-dhu-inverfest-madrid-2027-movistar-arena-22325308%2F"
+],
+"genre": "rock"
+},
+"inverfest-pablopablo": {
+"name": "Inverfest: pablopablo",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "rock"
+},
+"inverfest-meritxell-neddermann": {
+"name": "Inverfest: Meritxell Neddermann",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "mixed"
+},
+"inverfest-la-sonrisa-de-julia": {
+"name": "Inverfest: La sonrisa de Julia",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "rock"
+},
+"inverfest-vera-fauna": {
+"name": "Inverfest: Vera Fauna",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=24761&awinaffid=728913&clickref=verafauna-inverfest27madr&ued=https%3A%2F%2Fwww.entradas.com%2Fevent%2Fvera-fauna-inverfest-madrid-2027-sala-la-riviera-22323219%2F"
+],
+"genre": "rock"
+},
+"erick-herve": {
+"name": "Erick Hervé",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "urban"
+},
+"the-savoy-six": {
+"name": "The Savoy Six",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "jazz"
+},
+"inverfest-pasion-vega": {
+"name": "Inverfest: Pasión Vega",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid/conciertos/134570-inverfest-pasion-vega"
+],
+"genre": "mixed"
+},
+"inverfest-la-cabra-mecanica": {
+"name": "Inverfest: La Cabra Mecánica",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "mixed"
+},
+"rhapsody-of-fire": {
+"name": "Rhapsody of Fire",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "rock"
+},
+"band-of-friends": {
+"name": "Band of Friends",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid",
+"https://mutick.com/e/entradas-band-of-friends-en-madrid-2"
+],
+"genre": "tribute"
+},
+"the-pink-stones": {
+"name": "The Pink Stones",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/"
+],
+"genre": "rock"
+},
+"inverfest-marwan": {
+"name": "Inverfest: Marwan",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "mixed"
+},
+"inverfest-german-salto": {
+"name": "Inverfest: Germán Salto",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=24761&awinaffid=2958081&clickref=madrid&ued=https%3A%2F%2Fwww.entradas.com%2F"
+],
+"genre": "rock"
+},
+"inverfest-guille-galvan": {
+"name": "Inverfest: Guille Galván",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "rock"
+},
+"inverfest-pony-bravo": {
+"name": "Inverfest: Pony Bravo",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "rock"
+},
+"inverfest-raimundo-amador": {
+"name": "Inverfest: Raimundo Amador",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "flamenco"
+},
+"inverfest-rufus-t-firefly": {
+"name": "Inverfest: Rufus T. Firefly",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "rock"
+},
+"inverfest-carlos-sadness": {
+"name": "Inverfest: Carlos Sadness",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=24761&awinaffid=728913&clickref=carlossadn-inverfest27madr&ued=https%3A%2F%2Fwww.entradas.com%2Fevent%2Fcarlos-sadness-inverfest-madrid-2027-sala-but-22340898%2F"
+],
+"genre": "pop"
+},
+"carmen-y-maria": {
+"name": "Carmen y María",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "mixed"
+},
+"jorge-atienza": {
+"name": "Jorge Atienza",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "mixed"
+},
+"burnoutx": {
+"name": "BurnoutX",
+"mles": 0.0,
+"links": [
+"https://entradas.conciertos.club/events/burnoutx-no-drama-sala-la-trinchera-22-enero-27"
+],
+"genre": "rock"
+},
+"zahara": {
+"name": "Zahara",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "pop"
+},
+"de-bach-a-los-beatles": {
+"name": "De Bach a Los Beatles",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "classical"
+},
+"jorge-bedoya": {
+"name": "Jorge Bedoya",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/3875474/1356939/16345?u=https%3A%2F%2Ffeverup.com%2Fm%2F124464"
+],
+"genre": "mixed"
+},
+"inverfest-los-enemigos": {
+"name": "Inverfest: Los Enemigos",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=24761&awinaffid=728913&clickref=losenemigo-inverfest27madr&ued=https%3A%2F%2Fwww.entradas.com%2Fevent%2Flos-enemigos-inverfest-madrid-2027-sala-la-riviera-22323221%2F"
+],
+"genre": "rock"
+},
+"inverfest-renaldo-clara": {
+"name": "Inverfest: Renaldo & Clara",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "mixed"
+},
+"depedro": {
+"name": "Depedro",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "mixed"
+},
+"inverfest-barry-b": {
+"name": "Inverfest: Barry B",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=24761&awinaffid=2958081&clickref=madrid&ued=https%3A%2F%2Fwww.entradas.com%2F"
+],
+"genre": "urban"
+},
+"inverfest-blanca-paloma": {
+"name": "Inverfest: Blanca Paloma",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "mixed"
+},
+"smooth-beans": {
+"name": "Smooth Beans",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "electronic"
+},
+"callas-en-concierto": {
+"name": "Callas en concierto",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/3875474/1356939/16345?u=https%3A%2F%2Ffeverup.com%2Fm%2F143705"
+],
+"genre": "mixed"
+},
+"inverfest-john-williams-vs-hans-zimmer": {
+"name": "Inverfest: John Williams vs Hans Zimmer",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "classical"
+},
+"inverfest-floridablanca": {
+"name": "Inverfest: Floridablanca",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "electronic"
+},
+"inverfest-luis-fercan": {
+"name": "Inverfest: Luis Fercán",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "mixed"
+},
+"inverfest-marilia-monzon": {
+"name": "Inverfest: Marilia Monzón",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "mixed"
+},
+"inverfest-santiago-auseron": {
+"name": "Inverfest: Santiago Auserón",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "mixed"
+},
+"inverfest-escandaloso-xposito": {
+"name": "Inverfest: Escandaloso Xpósito",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=24761&awinaffid=2958081&clickref=madrid&ued=https%3A%2F%2Fwww.entradas.com%2F"
+],
+"genre": "urban"
+},
+"inverfest-la-milagrosa": {
+"name": "Inverfest: La Milagrosa",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=24761&awinaffid=728913&clickref=lamilagros-inverfest27madr&ued=https%3A%2F%2Fwww.entradas.com%2Fevent%2Fla-milagrosa-inverfest-madrid-2027-sala-la-riviera-22323222%2F"
+],
+"genre": "rock"
+},
+"inverfest-maria-rodes": {
+"name": "Inverfest: María Rodés",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "mixed"
+},
+"inverfest-dollar-selmouni": {
+"name": "Inverfest: Dollar Selmouni",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "urban"
+},
+"inverfest-javi-chapela": {
+"name": "Inverfest: Javi Chapela",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "rock"
+},
+"inverfest-jorge-pardo": {
+"name": "Inverfest: Jorge Pardo",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=24761&awinaffid=2958081&clickref=madrid&ued=https%3A%2F%2Fwww.entradas.com%2F"
+],
+"genre": "jazz"
+},
+"inverfest-sidecars": {
+"name": "Inverfest: Sidecars",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=24761&awinaffid=728913&clickref=sidecars-inverfest27madr&ued=https%3A%2F%2Fwww.entradas.com%2Fevent%2Fsidecars-inverfest-madrid-2027-movistar-arena-22325281%2F"
+],
+"genre": "rock"
+},
+"inverfest-pancho-varona": {
+"name": "Inverfest: Pancho Varona",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "mixed"
+},
+"inverfest-canastereo": {
+"name": "Inverfest: Canastéreo",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "mixed"
+},
+"javier-gijon-llanos-gomez": {
+"name": "Javier Gijón & Llanos Gómez",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "mixed"
+},
+"inverfest-yawners": {
+"name": "Inverfest: Yawners",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "rock"
+},
+"inverfest-janus-lester": {
+"name": "Inverfest: Janus Lester",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "rock"
+},
+"inverfest-javier-ruibal": {
+"name": "Inverfest: Javier Ruibal",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=24761&awinaffid=728913&clickref=javierruib-inverfest27madr&ued=https%3A%2F%2Fwww.entradas.com%2Fevent%2Fjavier-ruibal-inverfest-madrid-2027-umusic-hotel-teatro-albeniz-22327552%2F"
+],
+"genre": "flamenco"
+},
+"goasis": {
+"name": "Goasis",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/3875474/1356939/16345?u=https%3A%2F%2Ffeverup.com%2Fm%2F867932"
+],
+"genre": "tribute"
+},
+"inverfest-carlos-ares": {
+"name": "Inverfest: Carlos Ares",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=24761&awinaffid=728913&clickref=carlosares-inverfest27madr&ued=https%3A%2F%2Fwww.entradas.com%2Fevent%2Fcarlos-ares-inverfest-madrid-2027-movistar-arena-22323440%2F"
+],
+"genre": "urban"
+},
+"inverfest-califato-3-4": {
+"name": "Inverfest: Califato 3/4",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=24761&awinaffid=2958081&clickref=madrid&ued=https%3A%2F%2Fwww.entradas.com%2F"
+],
+"genre": "electronic"
+},
+"inverfest-baloncesto": {
+"name": "Inverfest: Baloncesto",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "rock"
+},
+"inverfest-natalia-lacunza": {
+"name": "Inverfest: Natalia Lacunza",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=24761&awinaffid=728913&clickref=natalialac-inverfest27madr&ued=https%3A%2F%2Fwww.entradas.com%2Fevent%2Fnatalia-lacunza-inverfest-madrid-2027-sala-la-riviera-22323224%2F"
+],
+"genre": "pop"
+},
+"inverfest-la-pantera": {
+"name": "Inverfest: La Pantera",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "urban"
+},
+"inverfest-amancio-prada": {
+"name": "Inverfest: Amancio Prada",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=24761&awinaffid=728913&clickref=amanciopra-inverfest27madr&ued=https%3A%2F%2Fwww.entradas.com%2Fevent%2Famancio-prada-inverfest-madrid-2027-umusic-hotel-teatro-albeniz-22327553%2F"
+],
+"genre": "mixed"
+},
+"sam-ghezzi-blues-band": {
+"name": "Sam Ghezzi Blues Band",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid/conciertos/134388-sam-ghezzi-blues-band"
+],
+"genre": "jazz"
+},
+"inverfest-kiko-veneno": {
+"name": "Inverfest: Kiko Veneno",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "mixed"
+},
+"inverfest-xoel-lopez": {
+"name": "Inverfest: Xoel López",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=24761&awinaffid=728913&clickref=xoellopez-inverfest27madr&ued=https%3A%2F%2Fwww.entradas.com%2Fevent%2Fxoel-lopez-inverfest-madrid-2027-sala-la-riviera-22323225%2F",
+"https://conciertos.club/madrid"
+],
+"genre": "rock"
+},
+"inverfest-quinto-diario": {
+"name": "Inverfest: Quinto Diario",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=24761&awinaffid=728913&clickref=quintodiar-inverfest27madr&ued=https%3A%2F%2Fwww.entradas.com%2Fevent%2Fquinto-diario-inverfest-madrid-2027-sala-el-sol-22323211%2F",
+"https://conciertos.club/madrid"
+],
+"genre": "rock"
+},
+"inverfest-rderumba-porcel": {
+"name": "Inverfest: RdeRumba & Porcel",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=24761&awinaffid=2958081&clickref=madrid&ued=https%3A%2F%2Fwww.entradas.com%2F"
+],
+"genre": "urban"
+},
+"inverfest-inazio": {
+"name": "Inverfest: Inazio",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "mixed"
+},
+"rumours-of-fleetwood-mac": {
+"name": "Rumours Of Fleetwood Mac",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/3875474/1356939/16345?u=https%3A%2F%2Ffeverup.com%2Fm%2F867932"
+],
+"genre": "tribute"
+},
+"inverfest-toundra": {
+"name": "Inverfest: Toundra",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "rock"
+},
+"inverfest-los-zigarros": {
+"name": "Inverfest: Los Zigarros",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "rock"
+},
+"inverfest-anier": {
+"name": "Inverfest: Anier",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "urban"
+},
+"obscura": {
+"name": "Obscura",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "rock"
+},
+"inverfest-dulzaro": {
+"name": "Inverfest: Dulzaro",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "mixed"
+},
+"inverfest-junio": {
+"name": "Inverfest: Junio",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "rock"
+},
+"gbh": {
+"name": "GBH",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "rock"
+},
+"pinpilinpussies": {
+"name": "Pinpilinpussies",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "rock"
+},
+"inverfest-los-estanques": {
+"name": "Inverfest: Los Estanques",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "rock"
+},
+"inverfest-belako": {
+"name": "Inverfest: Belako",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "rock"
+},
+"inverfest-standstill": {
+"name": "Inverfest: Standstill",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=24761&awinaffid=728913&clickref=standstill-inverfest27madr&ued=https%3A%2F%2Fwww.entradas.com%2Fevent%2Fstandstill-inverfest-madrid-2027-sala-la-riviera-22323228%2F"
+],
+"genre": "rock"
+},
+"clasicos-romanticos-de-san-valentin": {
+"name": "Clásicos Románticos de San Valentín",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/3875474/1928078/16345?u=https%3A%2F%2Ffeverup.com%2Fm%2F520294"
+],
+"genre": "classical"
+},
+"inverfest-paco-pecado": {
+"name": "Inverfest: Paco Pecado",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "mixed"
+},
+"marina-dominguez": {
+"name": "Marina Domínguez",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=24761&awinaffid=728913&clickref=marinadomi27madr&ued=https%3A%2F%2Fwww.entradas.com%2Fevent%2Fmarina-dominguez-cafe-la-palma-22349221%2F"
+],
+"genre": "mixed"
+},
+"canciones-de-amor-atemporales-de-peliculas-clasicas": {
+"name": "Canciones de Amor Atemporales de Películas Clásicas",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/3875474/1928078/16345?u=https%3A%2F%2Ffeverup.com%2Fm%2F818960"
+],
+"genre": "classical"
+},
+"lori-meyers": {
+"name": "Lori Meyers",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "rock"
+},
+"inverfest-gara-duran": {
+"name": "Inverfest: Gara Durán",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "mixed"
+},
+"silee": {
+"name": "Silee",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "urban"
+},
+"diana-navarro": {
+"name": "Diana Navarro",
+"mles": 0.0,
+"links": [
+"https://www.awin1.com/cread.php?awinmid=24761&awinaffid=2958081&clickref=madrid&ued=https%3A%2F%2Fwww.entradas.com%2F"
+],
+"genre": "flamenco"
+},
+"diamante-negro": {
+"name": "Diamante Negro",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "rock"
+},
+"talleres-molina": {
+"name": "Talleres Molina",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "rock"
+},
+"vertize": {
+"name": "Vértize",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "rock"
+},
+"jose-insaciable": {
+"name": "José Insaciable",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "rock"
+},
+"pagagnini-de-yllana": {
+"name": "Pagagnini de Yllana",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/3875474/1356939/16345?u=https%3A%2F%2Ffeverup.com%2Fm%2F127885"
+],
+"genre": "classical"
+},
+"inverfest-exta6": {
+"name": "Inverfest: Éxta6",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "urban"
+},
+"nepal-nepal": {
+"name": "Nepal Nepal",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "rock"
+},
+"inverfest-yarea": {
+"name": "Inverfest: Yarea",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "urban"
+},
+"tain": {
+"name": "Taïn",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "rock"
+},
+"ruinosa-y-las-strippers-de-rahola": {
+"name": "Ruïnosa y las Strippers de Rahola",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "rock"
+},
+"raimundo-el-canastero": {
+"name": "Raimundo el Canastero",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "flamenco"
+},
+"policarpo-318": {
+"name": "Policarpo 318",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "urban"
+},
+"talco": {
+"name": "Talco",
+"mles": 0.0,
+"links": [
+"https://conciertos.club/madrid"
+],
+"genre": "mixed"
+},
+"cosimo-the-hot-coals-en-madrid": {
+"name": "Cosimo & The Hot Coals en Madrid",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/entradas-cosimo-the-hot-coals-madrid-2027"
+],
+"genre": "mixed"
+},
+"dynamite-shakers-en-madrid": {
+"name": "DYNAMITE SHAKERS en Madrid",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/entradas-dynamite-shakers-madrid"
+],
+"genre": "rock"
+},
+"niebla-sonica-en-madrid": {
+"name": "NIEBLA SÓNICA en Madrid",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/entradas-niebla-sonica-madrid"
+],
+"genre": "mixed"
+},
+"the-fleshtones": {
+"name": "THE FLESHTONES",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/the-fleshtones-gira-50o-aniversario-en-madrid"
+],
+"genre": "rock"
+},
+"nochevieja-en-maravillas": {
+"name": "NOCHEVIEJA EN MARAVILLAS",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/nochevieja-2026-en-maravillas"
+],
+"genre": "mixed"
+},
+"cactus-railroad-company": {
+"name": "CACTUS RAILROAD COMPANY",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/cactus-railroad-company-muddy-boots-en-madrid"
+],
+"genre": "mixed"
+},
+"celia-moriel": {
+"name": "CELIA MORIEL",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/celia-moriel-uma-roca-en-madrid"
+],
+"genre": "mixed"
+},
+"the-atomic-vipers-en-madrid": {
+"name": "THE ATOMIC VIPERS en Madrid",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/the-atomic-vipers-en-madrid"
+],
+"genre": "mixed"
+},
+"guiye": {
+"name": "GUIYE",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/guiye-acople-willowisp-en-madrid"
+],
+"genre": "mixed"
+},
+"imnotcold-en-madrid": {
+"name": "IMNOTCOLD en Madrid",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/imnotcold-en-madrid"
+],
+"genre": "mixed"
+},
+"soul-lads-project-en-madrid": {
+"name": "SOUL LADS PROJECT en Madrid",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/soul-lads-project-en-madrid"
+],
+"genre": "jazz"
+},
+"tiger-and-milk": {
+"name": "Tiger and Milk",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/tiger-and-milk-mia-salazar"
+],
+"genre": "mixed"
+},
+"53drew": {
+"name": "53DREW",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/53drew-ajoke-en-madrid"
+],
+"genre": "mixed"
+},
+"recreativos-con-cinco-duros-en-madrid": {
+"name": "RECREATIVOS CON CINCO DUROS en Madrid",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/recreativos-con-cinco-duros-en-madrid-2"
+],
+"genre": "mixed"
+},
+"nochevieja-en-cassette-2026": {
+"name": "NOCHEVIEJA EN CASSETTE 2026",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/nochevieja-2026"
+],
+"genre": "mixed"
+},
+"mar-casak": {
+"name": "MAR CASAK",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/mar-casak"
+],
+"genre": "mixed"
+},
+"nochevieja-en-tempo-club-madrid": {
+"name": "NOCHEVIEJA en Tempo Club Madrid",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/entradas-noche-vieja-2026-tempo-club-madrid"
+],
+"genre": "mixed"
+},
+"flamenco-etnico": {
+"name": "FLAMENCO ÉTNICO",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/flamenco-etnico-tempo-club-madrid"
+],
+"genre": "flamenco"
+},
+"melting-shakers": {
+"name": "MELTING SHAKERS",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/melting-shakers-tempo-club-madrid-2"
+],
+"genre": "mixed"
+},
+"ago": {
+"name": "AGO",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/ago-tempo-club-madrid"
+],
+"genre": "mixed"
+},
+"j-m-boix-trio": {
+"name": "J.M. BOIX TRÍO",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/j-m-boix-trio-tempo-cliub-madrid"
+],
+"genre": "mixed"
+},
+"el-duke-andaluz": {
+"name": "EL DUKE ANDALUZ",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/el-duke-andaluz-tempo-club-madrid"
+],
+"genre": "mixed"
+},
+"atokateja": {
+"name": "ATOKATEJA",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/atokateja-tempo-club-madrid"
+],
+"genre": "mixed"
+},
+"ay-trick": {
+"name": "AY TRICK!",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/ay-trick-tempo-club-madrid-3"
+],
+"genre": "mixed"
+},
+"red-cactus": {
+"name": "RED CACTUS",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/red-cactus-tempo-club-madrid"
+],
+"genre": "mixed"
+},
+"the-noisys": {
+"name": "THE NOISYS",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/the-noisys-tempo-club-madrid"
+],
+"genre": "mixed"
+},
+"saturnales": {
+"name": "SATURNALES",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/saturnales-tempo-club-madrid-2"
+],
+"genre": "mixed"
+},
+"bas-kisjes-bigband": {
+"name": "BAS KISJES BIGBAND",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/bas-kisjes-bigband-tempo-club-madrid"
+],
+"genre": "mixed"
+},
+"biodramina-mood": {
+"name": "BIODRAMINA MOOD",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/biodramina-mood-tempo-club-madrid"
+],
+"genre": "mixed"
+},
+"celia-carballo": {
+"name": "CELIA CARBALLO",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/celia-carballo-tempo-club-madrid"
+],
+"genre": "mixed"
+},
+"miss-davis-the-forty-fives": {
+"name": "MISS DAVIS & THE FORTY-FIVES",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/miss-davis-the-forty-fives-tempo-club-madrid"
+],
+"genre": "mixed"
+},
+"santa-canela": {
+"name": "SANTA CANELA",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/santa-canela-puya-tempo-club-madrid"
+],
+"genre": "mixed"
+},
+"brigida": {
+"name": "BRÍGIDA",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/brigida-tempo-club-madrid"
+],
+"genre": "mixed"
+},
+"nauci-gold": {
+"name": "NAUCI GOLD",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/nauci-gold-tempo-club-madrid"
+],
+"genre": "mixed"
+},
+"protozoo": {
+"name": "PROTOZOO",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/protozoo-paula-vogel-el-perro-madrid"
+],
+"genre": "mixed"
+},
+"raquel-miguez-en-tempo-club-madrid": {
+"name": "RAQUEL MÍGUEZ en Tempo Club Madrid",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/raquel-miguez-pop-alternativo"
+],
+"genre": "mixed"
+},
+"the-swingin-pott": {
+"name": "THE SWINGIN’ POTT",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/the-swingin-pott-tempo-club-madrid"
+],
+"genre": "mixed"
+},
+"control-remoto": {
+"name": "CONTROL REMOTO",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/control-remoto-tempo-club-madrid"
+],
+"genre": "mixed"
+},
+"soulift": {
+"name": "SOULIFT",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/soulift-tempo-club-madrid-2"
+],
+"genre": "mixed"
+},
+"el-grito-de-newton-en-madrid": {
+"name": "EL GRITO DE NEWTON en Madrid",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/entradas-el-grito-de-newton-en-madrid-fotomaton"
+],
+"genre": "mixed"
+},
+"los-belter-en-madrid": {
+"name": "LOS BELTER en Madrid",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/entradas-los-belter-en-madrid-fotomaton"
+],
+"genre": "mixed"
+},
+"srta-trueno-negro": {
+"name": "SRTA TRUENO NEGRO",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/entradas-srta-trueno-negro-sierra-en-madrid-fotomaton"
+],
+"genre": "mixed"
+},
+"santi-campos-e-hijos-en-madrid": {
+"name": "SANTI CAMPOS e HIJOS en Madrid",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/entradas-santi-campos-e-hijos-en-sala-fotomaton"
+],
+"genre": "mixed"
+},
+"veta": {
+"name": "VETA",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/entradas-veta-ornamento-y-delito-en-madrid-fotomaton"
+],
+"genre": "mixed"
+},
+"felix-lineker-en-madrid": {
+"name": "FELIX LINEKER en Madrid",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/entradas-felix-lineker-en-madrid-fotomaton-2"
+],
+"genre": "mixed"
+},
+"miedo": {
+"name": "MIEDO",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/entradas-miedo-medio-hermano-en-madrid-fotomaton"
+],
+"genre": "mixed"
+},
+"playa-espectral": {
+"name": "PLAYA ESPECTRAL",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/entradas-playa-espectral-yovoy-en-madrid-fotomaton"
+],
+"genre": "mixed"
+},
+"dima-midborn": {
+"name": "DIMA MIDBORN",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/entradas-dima-midborn-inturist-en-madrid-fotomaton"
+],
+"genre": "mixed"
+},
+"charlas-musicales-una-vision-de-la-industria-musical": {
+"name": "Charlas musicales, una visión de la industria musical",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/una-vision-de-la-industria-musical-en-madrid"
+],
+"genre": "mixed"
+},
+"ricardo-vicente-en-madrid": {
+"name": "RICARDO VICENTE en Madrid",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/entradas-ricardo-vicente-20-aniversario-fotomaton-madrid"
+],
+"genre": "mixed"
+},
+"the-crazy-nineties": {
+"name": "THE CRAZY NINETIES",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/the-crazy-nineties-el-perro-club-madrid-2"
+],
+"genre": "mixed"
+},
+"airblues": {
+"name": "AIRBLUES",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/airblues-el-perro-club-madrid"
+],
+"genre": "jazz"
+},
+"los-primos": {
+"name": "LOS PRIMOS",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/los-primos-el-perro-club-madrid"
+],
+"genre": "mixed"
+},
+"red-moon-rise": {
+"name": "RED MOON RISE",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/red-moon-rise-before-my-time-el-perro-club-madrid"
+],
+"genre": "mixed"
+},
+"mario-morante-y-los-demonios": {
+"name": "MARIO MORANTE Y LOS DEMONIOS",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/mario-morante-y-los-demonios-el-perro-club-madrid"
+],
+"genre": "mixed"
+},
+"meteora": {
+"name": "METEORA",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/meteora-el-perro-club-madrid"
+],
+"genre": "mixed"
+},
+"rojim": {
+"name": "ROJIM",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/rojim-impersonal-el-perro-club-madrid"
+],
+"genre": "mixed"
+},
+"pisco-pomelo": {
+"name": "PISCO POMELO",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/pisco-pomelo-ego-carajo"
+],
+"genre": "mixed"
+},
+"sonora": {
+"name": "SONORA",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/sonora-el-perro-club-madrid"
+],
+"genre": "mixed"
+},
+"bakan-om-poseck-jr": {
+"name": "BAKAN OM & POSECK JR",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/bakan-om-poseck-jr-el-perro-club-madrid"
+],
+"genre": "mixed"
+},
+"betterdays": {
+"name": "BETTERDAYS",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/betterdays-el-perro-club-madrid"
+],
+"genre": "mixed"
+},
+"mr-cobol": {
+"name": "MR COBOL",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/mr-cobol-z-brass-el-perro-club-madrid"
+],
+"genre": "mixed"
+},
+"laura-rivera": {
+"name": "LAURA RIVERA",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/laura-rivera-el-perro-club-madrid"
+],
+"genre": "mixed"
+},
+"caravana-san-vicente": {
+"name": "CARAVANA SAN VICENTE",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/caravana-san-vicente-el-perro-club-madrid"
+],
+"genre": "mixed"
+},
+"los-unmasked": {
+"name": "LOS UNMASKED",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/los-unmasked-el-perro-club-madrid"
+],
+"genre": "mixed"
+},
+"sr-bizarro": {
+"name": "SR BIZARRO",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/sr-bizarro-el-perro-club-madrid"
+],
+"genre": "mixed"
+},
+"dseed": {
+"name": "DSEED",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/dseed-seymor-el-perro-club-madrid"
+],
+"genre": "mixed"
+},
+"per-verso": {
+"name": "PER VERSO",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/per-verso-el-perro-club-madrid"
+],
+"genre": "mixed"
+},
+"setenta-y-uno": {
+"name": "SETENTA Y UNO",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/setenta-y-uno-deseo-blinsen-el-perro-club-madrid"
+],
+"genre": "mixed"
+},
+"nivel-zero": {
+"name": "NIVEL ZERO",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/nivel-zero-lara-plaza"
+],
+"genre": "mixed"
+},
+"romantica-sekta": {
+"name": "ROMÁNTICA SEKTA",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/romantica-sekta-el-perro-club-madrid"
+],
+"genre": "mixed"
+},
+"cosimo-the-hot-coals-con-elisabet-solo-taller": {
+"name": "Cosimo The Hot Coals con Elisabet Solo Taller",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/entradas-cosimo-the-hot-coals-espacio-madrid"
+],
+"genre": "mixed"
+},
+"gitano-de-palo-en-madrid": {
+"name": "GITANO DE PALO en Madrid",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/entradas-gitano-de-palo-madrid-2027"
+],
+"genre": "mixed"
+},
+"miguel-marcos-en-madrid": {
+"name": "MIGUEL MARCOS en Madrid",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/entradas-miguel-marcos-madrid"
+],
+"genre": "mixed"
+},
+"corizonas-en-madrid": {
+"name": "CORIZONAS en Madrid",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/corizonas-en-madrid-sala-villanos"
+],
+"genre": "mixed"
+},
+"diagnostico-binario-en-madrid": {
+"name": "DIAGNÓSTICO BINARIO en Madrid",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/entradas-diagnostico-binario-madrid"
+],
+"genre": "mixed"
+},
+"she-past-away-en-madrid": {
+"name": "SHE PAST AWAY en Madrid",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/entradas-she-past-away-madrid-2027"
+],
+"genre": "mixed"
+},
+"fiesta-40-aniversario-metallicko-en-madrid": {
+"name": "Fiesta 40 aniversario Metallicko en Madrid",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/entradas-fiesta-40-aniversario-metallicko-madrid"
+],
+"genre": "rock"
+},
+"melliza": {
+"name": "Melliza",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/concierto-melliza-helen-helen-2"
+],
+"genre": "mixed"
+},
+"voltreakk-minusa-club": {
+"name": "VOLTREAKK @ Minusa Club",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/voltreakk-minusa-club"
+],
+"genre": "mixed"
+},
+"nuevo-berlin-en-madrid": {
+"name": "NUEVO BERLÍN en Madrid",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/nuevo-berlin-en-madrid"
+],
+"genre": "mixed"
+},
+"la-rodriguez-en-madrid": {
+"name": "LA RODRIGUEZ en Madrid",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/la-rodriguez"
+],
+"genre": "mixed"
+},
+"la-union-en-madrid": {
+"name": "LA UNIÓN en Madrid",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/la-union-en-concierto"
+],
+"genre": "mixed"
+},
+"momentazos-depedro-en-madrid": {
+"name": "MomentaZos: DEPEDRO en Madrid",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/momentazos-depedro-en-madrid"
+],
+"genre": "mixed"
+},
+"momentazos-young-fresh-fellows": {
+"name": "Momentazos: YOUNG FRESH FELLOWS",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/momentazos-young-fresh-fellows-en-madrid"
+],
+"genre": "mixed"
+},
+"los-lebreles-en-madrid": {
+"name": "LOS LEBRELES en Madrid",
+"mles": 0.0,
+"links": [
+"https://mutick.com/e/entradas-los-lebreles-madrid-2027"
+],
+"genre": "mixed"
+},
+"alcala-norte-in-movistar-arena-madrid-2027": {
+"name": "Alcalá Norte in Movistar Arena, Madrid 2027",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=531094&u=https%3A%2F%2Ffeverup.com%2Fm%2F531094&intsrc=CATF_15532"
+],
+"genre": "mixed"
+},
+"the-jazz-room-madrid-tribute-to-sinatra-and-armstrong": {
+"name": "The Jazz Room Madrid: Tribute to Sinatra and Armstrong",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=562311&u=https%3A%2F%2Ffeverup.com%2Fm%2F562311&intsrc=CATF_15532"
+],
+"genre": "jazz"
+},
+"malmo-040-at-movistar-arena-madrid-2027": {
+"name": "Malmö 040 at Movistar Arena, Madrid 2027",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=573237&u=https%3A%2F%2Ffeverup.com%2Fm%2F573237&intsrc=CATF_15532"
+],
+"genre": "mixed"
+},
+"alhambra-moments-with-pedro-pastor-in-madrid": {
+"name": "Alhambra Moments with Pedro Pastor in Madrid",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=592247&u=https%3A%2F%2Ffeverup.com%2Fm%2F592247&intsrc=CATF_15532"
+],
+"genre": "mixed"
+},
+"54-ultra-at-copernico-2027": {
+"name": "54 ULTRA at Copérnico, 2027",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=620317&u=https%3A%2F%2Ffeverup.com%2Fm%2F620317&intsrc=CATF_15532"
+],
+"genre": "mixed"
+},
+"dirty-honey-at-sala-mon-madrid-2027": {
+"name": "Dirty Honey at Sala Mon, Madrid 2027",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=677127&u=https%3A%2F%2Ffeverup.com%2Fm%2F677127&intsrc=CATF_15532"
+],
+"genre": "mixed"
+},
+"cervatana-madrid-2027": {
+"name": "Cervatana Madrid 2027",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=677140&u=https%3A%2F%2Ffeverup.com%2Fm%2F677140&intsrc=CATF_15532"
+],
+"genre": "mixed"
+},
+"jersey-at-but-madrid-2027": {
+"name": "JERSEY at BUT, Madrid 2027",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=695475&u=https%3A%2F%2Ffeverup.com%2Fm%2F695475&intsrc=CATF_15532"
+],
+"genre": "mixed"
+},
+"mr-kilombo-in-madrid": {
+"name": "Mr. Kilombo in Madrid",
+"mles": 0.0,
+"links": [
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=861078&u=https%3A%2F%2Ffeverup.com%2Fm%2F861078&intsrc=CATF_15532",
+"https://fever.pxf.io/c/7440720/1928078/16345?prodsku=861131&u=https%3A%2F%2Ffeverup.com%2Fm%2F861131&intsrc=CATF_15532"
 ],
 "genre": "mixed"
 }

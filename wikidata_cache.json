@@ -3819,5 +3819,148 @@
 ],
 "image": "AdrianVandenberg.jpg",
 "_t": 1798521399.2795372
+},
+"W|es|Adrian Vandenberg": {
+"q": "Q2038293",
+"_t": 1798587455.024797
+},
+"W|es|Amancio Prada": {
+"q": "Q2989395",
+"_t": 1798592233.784111
+},
+"E|Q2989395": {
+"qid": "Q2989395",
+"label": "Amancio Prada",
+"desc": "Spanish singer and composer",
+"instance": [
+"human",
+"ser humano"
+],
+"occupation": [
+"cantante",
+"singer",
+"compositor",
+"composer"
+],
+"genre": [],
+"image": "Amancio Prada en Boimorto en 2015.jpg",
+"_t": 1798592234.1554544
+},
+"W|en|Anaiis": {
+"q": "Q115623874",
+"_t": 1798600135.7825959
+},
+"E|Q115623874": {
+"qid": "Q115623874",
+"label": "Anaiis",
+"desc": "french-Senegalese singer-songwriter",
+"instance": [
+"human",
+"ser humano"
+],
+"occupation": [
+"cantautor",
+"singer-songwriter"
+],
+"genre": [],
+"image": "",
+"_t": 1798600136.036384
+},
+"_seen|anaiis": [
+"Q115623874",
+"Q114390968"
+],
+"E|Q114390968": {
+"qid": "Q114390968",
+"label": "Anaiis",
+"desc": "French-Senegalese musician",
+"instance": [
+"human",
+"ser humano"
+],
+"occupation": [
+"musician",
+"músico",
+"cantautor",
+"singer-songwriter"
+],
+"genre": [],
+"image": "",
+"_t": 1798600136.5774534
+},
+"S|anaiis": {
+"n": 2,
+"_t": 1798600136.8602002
+},
+"W|es|Ángel Stanich": {
+"q": "Q19691840",
+"_t": 1798600153.122272
+},
+"E|Q19691840": {
+"qid": "Q19691840",
+"label": "Ángel Stanich",
+"desc": "Spanish indie rock musician",
+"instance": [
+"human",
+"ser humano"
+],
+"occupation": [
+"cantante",
+"singer",
+"compositor",
+"composer"
+],
+"genre": [],
+"image": "Brisa Festival 2026 - Ángel Stanich - 6.jpg",
+"_t": 1798600153.3995287
+},
+"W|en|Cala Vento": {
+"q": "Q97196104",
+"_t": 1798602810.9906795
+},
+"E|Q97196104": {
+"qid": "Q97196104",
+"label": "Cala Vento",
+"desc": "Spanish band",
+"instance": [
+"grupo musical",
+"musical group"
+],
+"occupation": [],
+"genre": [
+"rock music",
+"rock"
+],
+"image": "Cala Vento - Palencia Sonora 2017 01.jpg",
+"_t": 1798602811.2211103
+},
+"W|es|Califato ¾": {
+"q": "Q106419214",
+"_t": 1798602820.510813
+},
+"L|Q6110311": [
+"rock andaluz",
+"flamenco rock"
+],
+"E|Q106419214": {
+"qid": "Q106419214",
+"label": "Califato ¾",
+"desc": "agrupación musical andaluza",
+"instance": [
+"grupo musical",
+"musical group"
+],
+"occupation": [],
+"genre": [
+"rock music",
+"rock",
+"punk",
+"electronica",
+"electrónica",
+"rock andaluz",
+"flamenco rock"
+],
+"image": "Brisa Festival 2025 - Califato 3 4-7.jpg",
+"_t": 1798602821.0882027
 }
 }
