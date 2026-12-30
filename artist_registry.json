@@ -11371,5 +11371,37 @@
 "https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2958081&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-paco-montalvo-obras-maestras-torremolinos%2F"
 ],
 "genre": "flamenco"
+},
+"aurum-bandas-sonoras": {
+"name": "Aurum: Bandas Sonoras",
+"mles": 0.0,
+"links": [
+"https://occsonora.com/aurum-bso-malaga/"
+],
+"genre": "classical"
+},
+"afrodise-torremolinos": {
+"name": "Afrodise Torremolinos",
+"mles": 0.0,
+"links": [
+"https://app.afrodisemusic.com/tickets-store/events/49"
+],
+"genre": "electronic"
+},
+"he-s-back-michael-jackson-tribute": {
+"name": "He's Back: Michael Jackson Tribute",
+"mles": 0.0,
+"links": [
+"https://www.aporentradas.com/espectaculo/APORENTRADAS/2/hes-back-michael-jackson-tribute-malaga-1800.html"
+],
+"genre": "tribute"
+},
+"harry-sinfonico-la-magia-continua": {
+"name": "Harry Sinfónico: La Magia continúa",
+"mles": 0.0,
+"links": [
+"https://entradas.ticketlop.es/events/harry-potter-sinfonico-la-magia-continua-malaga-fycma-palacio-de-ferias-y-congresos-de-malaga"
+],
+"genre": "classical"
 }
 }
