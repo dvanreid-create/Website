@@ -1,9 +1,7 @@
-=== tours_debug Wed Dec 30 03:08:38 PM UTC 2026 ===
+=== tours_debug Wed Dec 30 03:55:01 PM UTC 2026 ===
 srchash=c284223458ae46811559fe98d53ae7a1
 --- rebuild procs ---
-13658 docker compose exec -e SKIP_SCRAPE=1 worker bash /app/orchestrator/tours_deploy.sh
-13676 /usr/libexec/docker/cli-plugins/docker-compose compose exec -e SKIP_SCRAPE=1 worker bash /app/orchestrator/tours_deploy.sh
-13699 bash /app/orchestrator/tours_deploy.sh
+none
 --- tours_rebuild.log (tail 80) ---
 HEAD is now at ba02109c4f Tours rebuild 2026-12-26T09:48:24Z [vps]
 [tours] HOME_ONLY=1 -> rebuild home pages + Top 10 only (no scrape, no copy/i18n, no per-offering pages)
