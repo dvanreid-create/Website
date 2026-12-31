@@ -1231,7 +1231,7 @@
 },
 "concierto-extraordinario-de-ano-nuevo": {
 "url": "",
-"t": 1797477368.8232315,
+"t": 1798700183.0875711,
 "src": ""
 },
 "mestiza-presents-sacro-by-kokun": {
@@ -1516,7 +1516,7 @@
 },
 "farru": {
 "url": "",
-"t": 1797477369.0820992,
+"t": 1798700183.3510828,
 "src": ""
 },
 "la-mejor-musica-de-cine": {
@@ -1691,7 +1691,7 @@
 },
 "carmina-burana-de-orff-requiem-de-mozart": {
 "url": "",
-"t": 1797477368.6458056,
+"t": 1798700182.9019916,
 "src": ""
 },
 "cervatana": {
@@ -1701,7 +1701,7 @@
 },
 "funambulista": {
 "url": "",
-"t": 1797477385.5644865,
+"t": 1798700200.0390675,
 "src": ""
 },
 "la-la-love-you": {
@@ -1975,48 +1975,48 @@
 "src": ""
 },
 "andres-barrios": {
-"url": "",
-"t": 1797477367.5614393,
-"src": ""
+"url": "https://www.teatrocervantes.com/public/images/content/espectaculos/896/bdfe3178dca77654924b3ecbba19afc0.jpg",
+"t": 1798700179.9456985,
+"src": "https://www.teatrocervantes.com/es/genero/musica/flamenco-lo-seras-tu-2027/andres-barrios-2266"
 },
 "antonio-rey": {
-"url": "",
-"t": 1797477367.6377466,
-"src": ""
+"url": "https://www.teatrocervantes.com/public/images/content/espectaculos/896/7c41f5adfa65cf70622d5fa7d6f15b7e.jpg",
+"t": 1798700180.9235954,
+"src": "https://www.teatrocervantes.com/es/genero/musica/flamenco-lo-seras-tu-2027/antonio-rey-2249"
 },
 "arcangel-y-sergio-de-lope": {
-"url": "",
-"t": 1797477367.7101545,
-"src": ""
+"url": "https://www.teatrocervantes.com/public/images/content/espectaculos/896/26d4da29d41c3904d9f9d3171a5ddf98.jpg",
+"t": 1798700182.0097237,
+"src": "https://www.teatrocervantes.com/es/genero/musica/flamenco-lo-seras-tu-2027/arcangel-y-sergio-de-lope-2274"
 },
 "cantores-de-hispalis": {
 "url": "",
-"t": 1797477368.5036168,
+"t": 1798700182.7739308,
 "src": ""
 },
 "concierto-de-cuaresma": {
 "url": "",
-"t": 1797477368.776926,
+"t": 1798700183.021466,
 "src": ""
 },
 "daniel-casares": {
 "url": "",
-"t": 1797477368.958381,
+"t": 1798700183.2203655,
 "src": ""
 },
 "fito-fitipaldis": {
 "url": "",
-"t": 1797477370.4554634,
+"t": 1798700184.9112585,
 "src": ""
 },
 "galacho-de-malaga": {
-"url": "",
-"t": 1797477385.6391501,
-"src": ""
+"url": "https://www.teatrocervantes.com/public/images/content/espectaculos/1920/63070c2b9307c424243290d1494982ae.jpeg",
+"t": 1798700201.5428941,
+"src": "https://www.teatrocervantes.com/es/genero/musica/flamenco-lo-seras-tu-2027/galacho-de-malaga-2418"
 },
 "ginebras": {
 "url": "",
-"t": 1797477386.2817798,
+"t": 1798700202.1509845,
 "src": ""
 },
 "j-abdiel": {
@@ -5202,6 +5202,16 @@
 "inverfest-sidecars": {
 "url": "",
 "t": 1798686755.2303364,
+"src": ""
+},
+"inverfest-sienna": {
+"url": "",
+"t": 1798700217.1916301,
+"src": ""
+},
+"inverfest-standstill": {
+"url": "",
+"t": 1798700232.2272723,
 "src": ""
 }
 }
