@@ -76,7 +76,7 @@
 },
 "blues-brothers-tribute-soul-mission": {
 "url": "",
-"t": 1797576192.9655385,
+"t": 1798786512.333209,
 "src": ""
 },
 "arde-bogota": {
@@ -96,12 +96,12 @@
 },
 "capullo-de-jerez": {
 "url": "",
-"t": 1797576193.0608735,
+"t": 1798786512.3788707,
 "src": ""
 },
 "carlos-ares": {
 "url": "",
-"t": 1797576194.3682427,
+"t": 1798786512.9328403,
 "src": ""
 },
 "carmen-ferre": {
@@ -116,7 +116,7 @@
 },
 "chanwei": {
 "url": "",
-"t": 1797576195.3194795,
+"t": 1798786513.8127537,
 "src": ""
 },
 "chiquita-movida-in-malaga": {
@@ -1246,7 +1246,7 @@
 },
 "ciclo-noviembre-musical": {
 "url": "",
-"t": 1797576196.1563199,
+"t": 1798786514.7105463,
 "src": ""
 },
 "digo-lo-bien": {
@@ -1521,7 +1521,7 @@
 },
 "la-mejor-musica-de-cine": {
 "url": "",
-"t": 1797477387.3580475,
+"t": 1798786537.785956,
 "src": ""
 },
 "rancapino": {
@@ -1711,7 +1711,7 @@
 },
 "la-maravillosa-tienda-de-juguetes-de-papa-noel": {
 "url": "",
-"t": 1797477387.229039,
+"t": 1798786537.742936,
 "src": ""
 },
 "levitants": {
@@ -1966,7 +1966,7 @@
 },
 "la-bella-y-la-bestia-tributo-musical": {
 "url": "",
-"t": 1797390682.0135643,
+"t": 1798786535.837698,
 "src": ""
 },
 "yerai-cortes": {
@@ -2021,23 +2021,23 @@
 },
 "j-abdiel": {
 "url": "",
-"t": 1797477386.9743528,
+"t": 1798786518.345344,
 "src": ""
 },
 "jesus-mendez": {
-"url": "",
-"t": 1797477387.0569117,
-"src": ""
+"url": "https://www.teatrocervantes.com/public/images/content/espectaculos/896/c2f3ee11f9e99ad31eed65f434e65254.jpg",
+"t": 1798786526.7418406,
+"src": "https://www.teatrocervantes.com/es/genero/musica/flamenco-lo-seras-tu-2027/jesus-mendez-2275"
 },
 "jose-fermin-fernandez": {
-"url": "",
-"t": 1797477387.131636,
-"src": ""
+"url": "https://www.teatrocervantes.com/public/images/content/espectaculos/896/6edccbbe65bd06333fb4baed53b861be.jpg",
+"t": 1798786531.0101597,
+"src": "https://www.teatrocervantes.com/es/genero/musica/flamenco-lo-seras-tu-2027/jose-fermin-fernandez-2417"
 },
 "la-dolorosa-y-antologia-de-la-zarzuela": {
-"url": "",
-"t": 1797477387.2072039,
-"src": ""
+"url": "https://www.teatrocervantes.com/public/images/content/espectaculos/896/105ec7ba10203044fd0479d394e1e216.jpg",
+"t": 1798786537.6566796,
+"src": "https://www.teatrocervantes.com/es/genero/musica/temporada-2026-27/la-dolorosa-y-antologia-de-zarzuela-2392"
 },
 "manuel-de-la-nina": {
 "url": "",
@@ -5243,5 +5243,140 @@
 "url": "https://conciertos.club/img/CenG_Flyer2.png",
 "t": 1798773148.0706525,
 "src": "https://www.entradas.com/event/xoel-lopez-inverfest-madrid-2027-sala-la-riviera-22323225/"
+},
+"inverfest-yarea": {
+"url": "https://conciertos.club/img/CenG_Flyer2.png",
+"t": 1798786516.2004786,
+"src": "https://conciertos.club/madrid"
+},
+"inverfest-yawners": {
+"url": "https://conciertos.club/img/CenG_Flyer2.png",
+"t": 1798786517.535619,
+"src": "https://conciertos.club/madrid"
+},
+"j-m-boix-trio": {
+"url": "https://mutick.com/img/eventos/ab2d0641-0900-4e39-9fb0-d3082c578fae/ab2d0641-0900-4e39-9fb0-d3082c578fae_cartel.png",
+"t": 1798786519.148003,
+"src": "https://mutick.com/e/j-m-boix-trio-tempo-cliub-madrid"
+},
+"jam-de-cumbia": {
+"url": "https://applications-media.feverup.com/image/upload/f_auto,ar_15:8,c_fill/fever2/plan/photo/c60fbc9c-65a6-11f0-905a-f23c7cc342f3",
+"t": 1798786520.150586,
+"src": "https://feverup.com/m/309342"
+},
+"janus-lester": {
+"url": "",
+"t": 1798786520.682607,
+"src": ""
+},
+"javi-chapela": {
+"url": "",
+"t": 1798786521.3174844,
+"src": ""
+},
+"javier-botella": {
+"url": "https://applications-media.feverup.com/image/upload/f_auto,ar_15:8,c_fill/fever2/plan/photo/0cec41bb-5f76-4c42-94f9-0d472ebdd88f.jpg",
+"t": 1798786522.5067565,
+"src": "https://feverup.com/m/858884"
+},
+"javier-gijon-llanos-gomez": {
+"url": "https://conciertos.club/img/CenG_Flyer2.png",
+"t": 1798786523.963019,
+"src": "https://conciertos.club/madrid"
+},
+"javier-ruibal": {
+"url": "",
+"t": 1798786524.594709,
+"src": ""
+},
+"jersey-at-but-madrid-2027": {
+"url": "https://applications-media.feverup.com/image/upload/f_auto,ar_15:8,c_fill/fever2/plan/photo/4fed5c76-b11e-11f1-8806-02679200b756.jpg",
+"t": 1798786525.5391781,
+"src": "https://feverup.com/m/695475"
+},
+"jorge-atienza": {
+"url": "https://conciertos.club/img/CenG_Flyer2.png",
+"t": 1798786528.0753527,
+"src": "https://conciertos.club/madrid"
+},
+"jorge-bedoya": {
+"url": "https://applications-media.feverup.com/image/upload/f_auto,ar_15:8,c_fill/fever2/plan/photo/1ffafcfa-d399-11ed-a5e6-e272e4ecd4a4.jpg",
+"t": 1798786529.0539193,
+"src": "https://feverup.com/m/124464"
+},
+"jorge-pardo-6tet": {
+"url": "",
+"t": 1798786529.684699,
+"src": ""
+},
+"jorge-vercillo": {
+"url": "",
+"t": 1798786529.7289863,
+"src": ""
+},
+"jose-insaciable": {
+"url": "https://conciertos.club/img/CenG_Flyer2.png",
+"t": 1798786532.3890486,
+"src": "https://conciertos.club/madrid"
+},
+"juancho-marques": {
+"url": "",
+"t": 1798786533.0106325,
+"src": ""
+},
+"kariatides": {
+"url": "",
+"t": 1798786533.5620027,
+"src": ""
+},
+"kelipe-flamenco-show-in-madrid": {
+"url": "https://applications-media.feverup.com/image/upload/f_auto,ar_15:8,c_fill/fever2/plan/photo/fcc097e6-677b-11ee-b8c6-3ec1f7e12dff",
+"t": 1798786534.5252967,
+"src": "https://feverup.com/m/141765"
+},
+"la-banda-del-69": {
+"url": "https://conciertos.club/img/CenG_Flyer2.png",
+"t": 1798786535.794168,
+"src": "https://conciertos.club/madrid"
+},
+"la-cabra-mecanica": {
+"url": "",
+"t": 1798786536.4688463,
+"src": ""
+},
+"la-milagrosa": {
+"url": "",
+"t": 1798786538.3269145,
+"src": ""
+},
+"la-movida-madrilena": {
+"url": "https://applications-media.feverup.com/image/upload/f_auto,ar_15:8,c_fill/fever2/plan/photo/db360548-a086-11f0-9350-663509d491b5.jpg",
+"t": 1798786539.4200633,
+"src": "https://feverup.com/m/635999"
+},
+"la-pantera-bby": {
+"url": "",
+"t": 1798786539.7787313,
+"src": ""
+},
+"la-rodriguez-en-madrid": {
+"url": "https://mutick.com/img/eventos/b6726f53-55c1-448c-98b5-9acb50b12005/b6726f53-55c1-448c-98b5-9acb50b12005_cartel.jpeg",
+"t": 1798786540.5932112,
+"src": "https://mutick.com/e/la-rodriguez"
+},
+"la-sonrisa-de-julia": {
+"url": "",
+"t": 1798786541.1440039,
+"src": ""
+},
+"la-trinidad": {
+"url": "",
+"t": 1798786541.776861,
+"src": ""
+},
+"la-union-en-madrid": {
+"url": "https://mutick.com/img/eventos/72c68d78-a4f7-4a62-886f-7108a354d51c/72c68d78-a4f7-4a62-886f-7108a354d51c_cartel.jpg",
+"t": 1798786542.595348,
+"src": "https://mutick.com/e/la-union-en-concierto"
 }
 }
