@@ -11403,5 +11403,13 @@
 "https://entradas.ticketlop.es/events/harry-potter-sinfonico-la-magia-continua-malaga-fycma-palacio-de-ferias-y-congresos-de-malaga"
 ],
 "genre": "classical"
+},
+"teatro-musical-planeta-flamenco": {
+"name": "Teatro musical: Planeta flamenco",
+"mles": 0.0,
+"links": [
+"https://alhaurindelatorre.es/agenda/teatro-musical-planeta-flamenco/"
+],
+"genre": "flamenco"
 }
 }

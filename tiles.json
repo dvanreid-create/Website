@@ -379,46 +379,6 @@
    "credit": null
   },
   {
-   "photo": "/assets/tiles/ext-f0dd00b13ccd78e8.jpg",
-   "tint": "rgba(8,10,16,.34)",
-   "pos": "50% 30%",
-   "ribbon": {
-    "en": "Candlelight event",
-    "es": "Concierto Candlelight",
-    "de": "Candlelight-Konzert",
-    "fr": "Concert Candlelight",
-    "sv": "Candlelight-konsert",
-    "no": "Candlelight-konsert",
-    "da": "Candlelight-koncert",
-    "fi": "Candlelight-konsertti"
-   },
-   "head": "The Lord of the Rings",
-   "headBottom": true,
-   "expires": "2027-01-03",
-   "sub": {
-    "en": "Sun 3 Jan · Círculo de Bellas Artes · Madrid",
-    "es": "Dom 3 ene · Círculo de Bellas Artes · Madrid",
-    "de": "So 3 Jan · Círculo de Bellas Artes · Madrid",
-    "fr": "dim. 3 janv. · Círculo de Bellas Artes · Madrid",
-    "sv": "sön 3 jan · Círculo de Bellas Artes · Madrid",
-    "no": "søn 3 jan · Círculo de Bellas Artes · Madrid",
-    "da": "søn 3 jan · Círculo de Bellas Artes · Madrid",
-    "fi": "su 3 tammik. · Círculo de Bellas Artes · Madrid"
-   },
-   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=826471&u=https%3A%2F%2Ffeverup.com%2Fm%2F826471&intsrc=CATF_15532",
-   "cta": {
-    "en": "Get tickets →",
-    "es": "Entradas →",
-    "de": "Tickets →",
-    "fr": "Billets →",
-    "sv": "Biljetter →",
-    "no": "Billetter →",
-    "da": "Billetter →",
-    "fi": "Liput →"
-   },
-   "credit": null
-  },
-  {
    "photo": "/assets/tiles/ext-08fd74879285eff3.jpg",
    "tint": "rgba(8,10,16,.34)",
    "pos": "50% 30%",
@@ -2366,46 +2326,6 @@
     "fi": "la 23 tammik. · Four Seasons Hotel Madrid · Madrid"
    },
    "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=818966&u=https%3A%2F%2Ffeverup.com%2Fm%2F818966&intsrc=CATF_15532",
-   "cta": {
-    "en": "Get tickets →",
-    "es": "Entradas →",
-    "de": "Tickets →",
-    "fr": "Billets →",
-    "sv": "Biljetter →",
-    "no": "Billetter →",
-    "da": "Billetter →",
-    "fi": "Liput →"
-   },
-   "credit": null
-  },
-  {
-   "photo": "/assets/tiles/ext-f0dd00b13ccd78e8.jpg",
-   "tint": "rgba(8,10,16,.34)",
-   "pos": "50% 30%",
-   "ribbon": {
-    "en": "Candlelight event",
-    "es": "Concierto Candlelight",
-    "de": "Candlelight-Konzert",
-    "fr": "Concert Candlelight",
-    "sv": "Candlelight-konsert",
-    "no": "Candlelight-konsert",
-    "da": "Candlelight-koncert",
-    "fi": "Candlelight-konsertti"
-   },
-   "head": "The Lord of the Rings",
-   "headBottom": true,
-   "expires": "2027-01-23",
-   "sub": {
-    "en": "Sat 23 Jan · Círculo de Bellas Artes · Madrid",
-    "es": "Sáb 23 ene · Círculo de Bellas Artes · Madrid",
-    "de": "Sa 23 Jan · Círculo de Bellas Artes · Madrid",
-    "fr": "sam. 23 janv. · Círculo de Bellas Artes · Madrid",
-    "sv": "lör 23 jan · Círculo de Bellas Artes · Madrid",
-    "no": "lør 23 jan · Círculo de Bellas Artes · Madrid",
-    "da": "lør 23 jan · Círculo de Bellas Artes · Madrid",
-    "fi": "la 23 tammik. · Círculo de Bellas Artes · Madrid"
-   },
-   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=826471&u=https%3A%2F%2Ffeverup.com%2Fm%2F826471&intsrc=CATF_15532",
    "cta": {
     "en": "Get tickets →",
     "es": "Entradas →",

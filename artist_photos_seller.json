@@ -6,37 +6,37 @@
 },
 "abhir": {
 "url": "",
-"t": 1797563231.670563,
+"t": 1798773087.5048313,
 "src": ""
 },
 "abstract-halloween": {
 "url": "",
-"t": 1797563233.7257538,
+"t": 1798773089.2740655,
 "src": ""
 },
 "aidalai": {
 "url": "",
-"t": 1797563233.8854237,
+"t": 1798773089.3279428,
 "src": ""
 },
 "ainhoa-arteta-en-recital": {
-"url": "",
-"t": 1797563233.981278,
-"src": ""
+"url": "https://www.teatrocervantes.com/public/images/content/espectaculos/896/e2bc95a95f7ecb0fcbffff405133a8fd.jpg",
+"t": 1798773090.6111915,
+"src": "https://www.teatrocervantes.com/es/genero/lirica/xxxviii-temporada-lirica/ainhoa-arteta-en-recital-2232"
 },
 "airbag": {
 "url": "",
-"t": 1797563235.2117124,
+"t": 1798773091.668889,
 "src": ""
 },
 "aleron": {
 "url": "",
-"t": 1797563236.6265326,
+"t": 1798773093.010735,
 "src": ""
 },
 "antonio-jose": {
 "url": "",
-"t": 1797563237.436505,
+"t": 1798773093.8035016,
 "src": ""
 },
 "antonio-ortiz": {
@@ -56,12 +56,12 @@
 },
 "bendecida": {
 "url": "",
-"t": 1797563240.2383654,
+"t": 1798773096.471052,
 "src": ""
 },
 "bernaldez-latin-jazz-orchestra": {
 "url": "",
-"t": 1797563240.2793775,
+"t": 1798773096.53767,
 "src": ""
 },
 "blanca-la-almendrita": {
@@ -71,7 +71,7 @@
 },
 "blue-angel": {
 "url": "",
-"t": 1797563241.222996,
+"t": 1798773097.4419975,
 "src": ""
 },
 "blues-brothers-tribute-soul-mission": {
@@ -81,7 +81,7 @@
 },
 "arde-bogota": {
 "url": "",
-"t": 1797563239.2676513,
+"t": 1798773095.5190697,
 "src": ""
 },
 "brujeria": {
@@ -561,7 +561,7 @@
 },
 "alabama-gospel-choir": {
 "url": "",
-"t": 1797563235.3264165,
+"t": 1798773091.7127764,
 "src": ""
 },
 "milongas-extremas": {
@@ -5213,5 +5213,35 @@
 "url": "",
 "t": 1798700232.2272723,
 "src": ""
+},
+"inverfest-tanxugueiras": {
+"url": "",
+"t": 1798773112.5975695,
+"src": ""
+},
+"inverfest-the-crab-apples": {
+"url": "https://conciertos.club/img/CenG_Flyer2.png",
+"t": 1798773114.0083618,
+"src": "https://conciertos.club/madrid"
+},
+"inverfest-toundra": {
+"url": "https://conciertos.club/img/CenG_Flyer2.png",
+"t": 1798773115.3148203,
+"src": "https://conciertos.club/madrid"
+},
+"inverfest-vera-fauna": {
+"url": "",
+"t": 1798773130.388962,
+"src": ""
+},
+"inverfest-violeta-zeta": {
+"url": "https://conciertos.club/img/CenG_Flyer2.png",
+"t": 1798773131.7171493,
+"src": "https://conciertos.club/madrid"
+},
+"inverfest-xoel-lopez": {
+"url": "https://conciertos.club/img/CenG_Flyer2.png",
+"t": 1798773148.0706525,
+"src": "https://www.entradas.com/event/xoel-lopez-inverfest-madrid-2027-sala-la-riviera-22323225/"
 }
 }
