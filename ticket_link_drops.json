@@ -1,5 +1,8 @@
 {
  "_comment": "Events auto-removed by verify_ticket_links.py because their ticket link did not resolve to that event's buying page. Rebuilt every run; an event returns once its link verifies.",
- "generated": "2027-01-01",
- "drops": {}
+ "generated": "2027-01-02",
+ "drops": {
+  "Nacho Loring Noneto": "CANNOT_FIX — no verifiable buy page (candidate rejected (GENERIC: trusted host but the link is a homepage/venue listing, not one event's page)) [was GENERIC: tr",
+  "Albert Vila Quartet": "CANNOT_FIX — no verifiable buy page (no live buy page found) [was GENERIC: trusted host but the link is a homepage/venue listing, not one event's page -> https:"
+ }
 }

@@ -366,7 +366,7 @@
 },
 "holi-not-holi": {
 "url": "",
-"t": 1797663099.9487634,
+"t": 1798872765.1458883,
 "src": ""
 },
 "homenaje-especial-el-canto-del-loco-hombres-g": {
@@ -376,13 +376,13 @@
 },
 "homer-el-mero-mero": {
 "url": "",
-"t": 1797663115.0600064,
+"t": 1798872780.263787,
 "src": ""
 },
 "iberia-sumergida": {
-"url": "",
-"t": 1797663115.7269921,
-"src": ""
+"url": "https://mutick.com/img/eventos/86e5be4a-27d1-47a2-92ed-9ee5d750b28d/86e5be4a-27d1-47a2-92ed-9ee5d750b28d_cartel.jpeg",
+"t": 1798872781.1136322,
+"src": "https://mutick.com/e/entradas-iberia-sumergia-especial-reyes-madrid"
 },
 "jalezz": {
 "url": "https://doc.conciertos.club/doc/c/2026/conciertoj_20261211.jpg",
@@ -396,7 +396,7 @@
 },
 "josue-rarujo-obed-hernandez-y-los-nando-de-badajoz": {
 "url": "",
-"t": 1797663117.2804067,
+"t": 1798872782.7859588,
 "src": ""
 },
 "k-os-only-in-malaga": {
@@ -411,17 +411,17 @@
 },
 "kino-symphony-tribute": {
 "url": "",
-"t": 1797663119.9374442,
+"t": 1798872786.4499238,
 "src": ""
 },
 "kurt-elling-yellowjackets": {
 "url": "",
-"t": 1797663120.7160015,
+"t": 1798872786.5773191,
 "src": ""
 },
 "la-banda-sabinera": {
 "url": "",
-"t": 1797663121.4589946,
+"t": 1798872787.3995986,
 "src": ""
 },
 "la-dama-de-hierro": {
@@ -436,7 +436,7 @@
 },
 "las-pelotas": {
 "url": "",
-"t": 1797663123.6080909,
+"t": 1798872788.8731537,
 "src": ""
 },
 "los-canos": {
@@ -911,7 +911,7 @@
 },
 "fran-doblas": {
 "url": "",
-"t": 1797663099.817187,
+"t": 1798872765.098397,
 "src": ""
 },
 "ii-ciclo-de-jazz-en-el-aleixandre": {
@@ -921,7 +921,7 @@
 },
 "la-navidad-de-manuel-periquin": {
 "url": "",
-"t": 1797663121.5890946,
+"t": 1798872787.4490898,
 "src": ""
 },
 "raul-el-balilla": {
@@ -1266,7 +1266,7 @@
 },
 "lavanda-presenta-un-sueno-cercano": {
 "url": "",
-"t": 1797663123.713448,
+"t": 1798872789.7489533,
 "src": ""
 },
 "los-hombres-rana": {
@@ -1286,7 +1286,7 @@
 },
 "duo-balta": {
 "url": "",
-"t": 1797663097.9330082,
+"t": 1798872761.5037694,
 "src": ""
 },
 "cine-philharmonic-orchestra": {
@@ -1541,7 +1541,7 @@
 },
 "joseph-capriati": {
 "url": "",
-"t": 1797663116.516428,
+"t": 1798872781.912324,
 "src": ""
 },
 "los-humanos-y-su-antologia": {
@@ -1716,7 +1716,7 @@
 },
 "levitants": {
 "url": "",
-"t": 1797477402.4170814,
+"t": 1798872806.3668215,
 "src": ""
 },
 "musical-we-will-rock-you": {
@@ -1746,7 +1746,7 @@
 },
 "las-migas": {
 "url": "",
-"t": 1797663122.2728524,
+"t": 1798872787.6631632,
 "src": ""
 },
 "mescalina-raizlatina": {
@@ -2086,7 +2086,7 @@
 },
 "ke-personajes": {
 "url": "",
-"t": 1797663117.7205997,
+"t": 1798872783.0690932,
 "src": ""
 },
 "la-corredera": {
@@ -5403,5 +5403,20 @@
 "url": "https://s3.eu-central-1.amazonaws.com/images.jacksonlive.es/upload/concerts/high/534681791134812.jpg",
 "t": 1798860095.7948947,
 "src": "https://www.jacksonlive.es/concierto/concierto-de-laia-alcolea-en-madrid"
+},
+"flamenco-el-sagrado-camino": {
+"url": "https://alhaurindelatorre.es/wp-content/uploads/2026/11/50.jpg",
+"t": 1798872763.1233976,
+"src": "https://alhaurindelatorre.es/agenda/flamenco-el-sagrado-camino/"
+},
+"laura-rivera": {
+"url": "https://mutick.com/img/eventos/785c4808-c973-4fe3-8d90-73d6d99a213b/785c4808-c973-4fe3-8d90-73d6d99a213b_cartel.jpeg",
+"t": 1798872789.6808362,
+"src": "https://mutick.com/e/laura-rivera-el-perro-club-madrid"
+},
+"leo-leo": {
+"url": "https://conciertos.club/img/CenG_Flyer2.png",
+"t": 1798872791.3401515,
+"src": "https://conciertos.club/madrid"
 }
 }
