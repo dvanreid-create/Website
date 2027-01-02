@@ -923,16 +923,16 @@
     }
   },
   "viator:342727P4": {
-    "h": "234549ca7cc6fe115f3857bc2d0c622c",
+    "h": "2cd13675a83c643b3653cf3545127fe6",
     "names": {
-      "en": "Benalmádena Catamaran: Dolphins, Drinks and Bathing in the Sea 2h30min",
-      "es": "Catamarán en Benalmádena: Delfines, Bebidas y Baño en el Mar 2h30min",
-      "de": "Benalmádena Katamaran: Delfine, Drinks und Baden im Meer 2h30min",
-      "fr": "Catamaran à Benalmádena : dauphins, boissons et baignade en mer, 2h30",
-      "sv": "Benalmádena-katamaran: Delfiner, drinkar och bad i havet, 2 tim 30 min",
-      "no": "Benalmádena Katamaran: Delfiner, drinker og bading i havet 2t30min",
-      "da": "Benalmádena Katamaran: Delfiner, drinks og bad i havet 2t30min",
-      "fi": "Benalmádenan katamaraani: delfiinejä, drinkkejä ja uintia meressä, 2 t 30 min"
+      "en": "Benalmádena Catamaran: Dolphins, Drinks and Bathing in the Sea 2h",
+      "es": "Catamarán Benalmádena: Delfines, Bebidas y Baño en el Mar 2h",
+      "de": "Benalmádena Katamaran: Delfine, Drinks und Baden im Meer, 2 Std.",
+      "fr": "Catamaran à Benalmádena : dauphins, boissons et baignade en mer 2h",
+      "sv": "Katamaran i Benalmádena: Delfiner, drinkar och bad i havet, 2 timmar",
+      "no": "Katamaran i Benalmádena: Delfiner, drinker og bading i havet, 2t",
+      "da": "Benalmádena Katamaran: Delfiner, Drinks og Badning i Havet 2t",
+      "fi": "Benalmádena-katamaraani: delfiinejä, juomia ja uintia meressä 2h"
     }
   },
   "viator:303017P1": {
@@ -18642,16 +18642,16 @@
     }
   },
   "693799": {
-    "h": "9a1d20e408e4b77df0c0c2bea96c03bc",
+    "h": "094dea8e906103daf18606c6c9638bfd",
     "names": {
-      "en": "La Malagueta Bullring: Admission + Audio Guide",
-      "es": "Plaza de Toros de La Malagueta: Entrada + Audioguía",
-      "de": "Stierkampfarena La Malagueta: Eintritt + Audioguide",
-      "fr": "Les arènes de La Malagueta : Entrée + Audioguide",
-      "sv": "La Malagueta tjurfäktningsarena: Inträde + ljudguide",
-      "no": "La Malagueta tyrefekterarena: Inngang + lydguide",
-      "da": "La Malagueta Tyrefægterarena: Adgang + Lydguide",
-      "fi": "La Malagueta -härkätaisteluareena: Sisäänpääsy + ääniopas"
+      "en": "Plaza de Toros de La Malagueta: Ticket + audio guide",
+      "es": "Plaza de Toros de La Malagueta: Entrada + audioguía",
+      "de": "Plaza de Toros de La Malagueta: Ticket + Audioguide",
+      "fr": "Plaza de Toros de La Malagueta : Billet + audioguide",
+      "sv": "Plaza de Toros de La Malagueta: Biljett + ljudguide",
+      "no": "Plaza de Toros de La Malagueta: Billett + lydguide",
+      "da": "Plaza de Toros de La Malagueta: Billet + lydguide",
+      "fi": "Plaza de Toros de La Malagueta: Lippu + ääniopas"
     }
   },
   "672309": {
@@ -18915,16 +18915,16 @@
     }
   },
   "335976": {
-    "h": "f2c612e2fdf46f2b3b402ab24f3c04a9",
+    "h": "72c29d114aa7b5ddf549f897a6cf9865",
     "names": {
-      "en": "Tickets Spa Circuit + Relaxing Massage at La Zambra Resort 5*",
-      "es": "Entradas Circuito Spa + Masaje Relajante en La Zambra Resort 5*",
-      "de": "Tickets Spa-Circuit + entspannende Massage im La Zambra Resort 5*",
-      "fr": "Billets Circuit Spa + Massage Relaxant au La Zambra Resort 5*",
-      "sv": "Biljetter Spacirkel + Avslappnande massage på La Zambra Resort 5*",
-      "no": "Billetter Spa-sirkel + Avslappende massasje på La Zambra Resort 5*",
-      "da": "Billetter til spacircuit + afslappende massage på La Zambra Resort 5*",
-      "fi": "Liput kylpyläkierrokseen + rentouttava hieronta La Zambra Resort 5*:ssa"
+      "en": "Spa Circuit + Relaxing Massage at La Zambra Resort 5*",
+      "es": "Circuito Spa + Masaje Relajante en La Zambra Resort 5*",
+      "de": "Spa-Circuit + entspannende Massage im La Zambra Resort 5*",
+      "fr": "Circuit spa + Massage relaxant au La Zambra Resort 5*",
+      "sv": "Spa-rundtur + avkopplande massage på La Zambra Resort 5*",
+      "no": "Spasirkel + avslappende massasje på La Zambra Resort 5*",
+      "da": "Spa-kredsløb + Afslappende Massage på La Zambra Resort 5*",
+      "fi": "Spa-kierros + rentouttava hieronta La Zambra Resortissa 5*"
     }
   },
   "587444": {
@@ -19552,16 +19552,16 @@
     }
   },
   "viator:116174P37": {
-    "h": "28200a6ef1ccd0a62ba618c34e3e92bf",
+    "h": "63a274b1de5dc65d9bb1b2bc75606fdc",
     "names": {
-      "en": "From Malaga Tangier Guided Trip all inclusive with Small Group",
-      "es": "Desde Málaga: Viaje Guiado a Tánger Todo Incluido en Grupo Reducido",
-      "de": "Geführter Ausflug von Malaga nach Tanger, All-inclusive in kleiner Gruppe",
-      "fr": "Voyage guidé tout compris de Malaga à Tanger en petit groupe",
-      "sv": "Från Malaga allt-inkluderad guidad resa till Tanger i liten grupp",
-      "no": "Fra Malaga: Guidet tur til Tangier, alt inkludert, i liten gruppe",
-      "da": "Fra Malaga Guidet Tur til Tangier - Alt Inklusive med Lille Gruppe",
-      "fi": "Malagasta Tangeriin opastettu retki kaikki sisältäen, pienryhmä"
+      "en": "From Malaga Tangier Guided Trip all inclusive",
+      "es": "Desde Málaga Excursión Guiada a Tánger Todo Incluido",
+      "de": "Geführter Ausflug von Malaga nach Tanger, All-Inclusive",
+      "fr": "Excursion guidée tout compris de Malaga à Tanger",
+      "sv": "Guidad resa till Tanger från Malaga, allt inkluderat",
+      "no": "Guidet tur til Tangier fra Malaga, alt inkludert",
+      "da": "Fra Malaga Tangier Guidet Tur All-Inclusive",
+      "fi": "Opastettu retki Tangeriin Malagasta, kaikki sisältyen"
     }
   },
   "viator:208266P5": {
@@ -22503,16 +22503,16 @@
     }
   },
   "viator:5651819P18": {
-    "h": "f42041cd90d76ee2405e92eaa4001530",
+    "h": "2ef43c2310c4c98e0e869e359d4c5b73",
     "names": {
-      "en": "Luxury Private Tangier Day Trip from Marbella – All-Inclusive",
-      "es": "Excursión privada de lujo de un día a Tánger desde Marbella – Todo Incluido",
-      "de": "Luxuriöser privater Tagesausflug nach Tanger ab Marbella – Rundum-sorglos",
-      "fr": "Excursion privée de luxe à Tanger au départ de Marbella – Tout compris",
-      "sv": "Lyxig privat endagstur till Tanger från Marbella – Allt inkluderat",
-      "no": "Luksuriøs privat dagstur til Tanger fra Marbella – alt inkludert",
-      "da": "Luksus privat dagstur til Tangier fra Marbella – Alt inklusive",
-      "fi": "Luxuksen yksityinen Tangerin päiväretki Marbellasta – Kaikki sisältyy hintaan"
+      "en": "Luxury Private Tangier Day Trip from Marbella All-Inclusive",
+      "es": "Excursión Privada de Lujo de un Día a Tánger desde Marbella Todo Incluido",
+      "de": "Luxuriöser privater Tagesausflug nach Tanger ab Marbella, All-Inclusive",
+      "fr": "Excursion privée de luxe d'une journée à Tanger au départ de Marbella, tout compris",
+      "sv": "Exklusiv privat dagsutflykt till Tanger från Marbella, allt inkluderat",
+      "no": "Eksklusiv privat dagstur til Tangier fra Marbella, alt inkludert",
+      "da": "Luksus Privat Dagstur til Tangier fra Marbella All-Inclusive",
+      "fi": "Yksityinen luksuspäiväretki Tangeriin Marbellasta, kaikki sisältyen"
     }
   },
   "viator:5607081P14": {
@@ -22698,16 +22698,16 @@
     }
   },
   "viator:5651819P14": {
-    "h": "9379a48061eb36c9747f52e0831224d2",
+    "h": "ddd60f2aec7edd68285431f6af883def",
     "names": {
-      "en": "Luxury Private Tangier Day Trip from Malaga – All-Inclusive",
-      "es": "Excursión privada de lujo de un día a Tánger desde Malaga – Todo Incluido",
-      "de": "Luxuriöser privater Tagesausflug nach Tanger ab Malaga – Rundum-sorglos",
-      "fr": "Excursion privée de luxe à Tanger au départ de Malaga – Tout compris",
-      "sv": "Lyxig privat endagstur till Tanger från Malaga – Allt inkluderat",
-      "no": "Luksuriøs privat dagstur til Tanger fra Malaga – alt inkludert",
-      "da": "Luksus privat dagstur til Tangier fra Malaga – Alt inklusive",
-      "fi": "Luxuksen yksityinen Tangerin päiväretki Malagasta – Kaikki sisältyy hintaan"
+      "en": "Luxury Private Tangier Day Trip from Malaga All-Inclusive",
+      "es": "Excursión Privada de Lujo de un Día a Tánger desde Málaga Todo Incluido",
+      "de": "Luxuriöser privater Tagesausflug nach Tanger ab Malaga, All-Inclusive",
+      "fr": "Excursion privée de luxe d'une journée à Tanger au départ de Malaga, tout compris",
+      "sv": "Exklusiv privat dagsutflykt till Tanger från Malaga, allt inkluderat",
+      "no": "Eksklusiv privat dagstur til Tangier fra Malaga, alt inkludert",
+      "da": "Luksus Privat Dagstur til Tangier fra Malaga All-Inclusive",
+      "fi": "Yksityinen luksuspäiväretki Tangeriin Malagasta, kaikki sisältyen"
     }
   },
   "viator:9470P125": {
@@ -22750,16 +22750,16 @@
     }
   },
   "viator:5651819P16": {
-    "h": "14e95b7394f038e15702876c6c7443a7",
+    "h": "5c8823f61217700ca35e9d287aeefcc9",
     "names": {
-      "en": "Luxury Private Tangier Day Trip from Estepona – All-Inclusive",
-      "es": "Excursión privada de lujo de un día a Tánger desde Estepona – Todo Incluido",
-      "de": "Luxuriöser privater Tagesausflug nach Tanger ab Estepona – Rundum-sorglos",
-      "fr": "Excursion privée de luxe à Tanger au départ d'Estepona – Tout compris",
-      "sv": "Lyxig privat endagstur till Tanger från Estepona – Allt inkluderat",
-      "no": "Luksuriøs privat dagstur til Tanger fra Estepona – alt inkludert",
-      "da": "Luksus privat dagstur til Tangier fra Estepona – Alt inklusive",
-      "fi": "Luxuksen yksityinen Tangerin päiväretki Estepona­sta – Kaikki sisältyy hintaan"
+      "en": "Luxury Private Tangier Day Trip from Estepona All-Inclusive",
+      "es": "Excursión Privada de Lujo de un Día a Tánger desde Estepona Todo Incluido",
+      "de": "Luxuriöser privater Tagesausflug nach Tanger ab Estepona, All-Inclusive",
+      "fr": "Excursion privée de luxe d'une journée à Tanger au départ d'Estepona, tout compris",
+      "sv": "Exklusiv privat dagsutflykt till Tanger från Estepona, allt inkluderat",
+      "no": "Eksklusiv privat dagstur til Tangier fra Estepona, alt inkludert",
+      "da": "Luksus Privat Dagstur til Tangier fra Estepona All-Inclusive",
+      "fi": "Yksityinen luksuspäiväretki Tangeriin Esteponasta, kaikki sisältyen"
     }
   },
   "viator:412164P170": {
@@ -24413,16 +24413,16 @@
     }
   },
   "viator:414614P123": {
-    "h": "4955a6a7312e5b51c3392791b672b33a",
+    "h": "e8b0f4c7e4247d6b6566377b02ef60e1",
     "names": {
-      "en": "Half-day private tour to White Villages",
-      "es": "Tour privado de medio día a los Pueblos Blancos",
-      "de": "Private Halbtagestour zu den Weißen Dörfern",
-      "fr": "Excursion privée d'une demi-journée vers les villages blancs",
-      "sv": "Halvdagstur privat till vita byarna",
-      "no": "Privat halvdagstur til de hvite landsbyene",
-      "da": "Privat halvdagstur til de hvide landsbyer",
-      "fi": "Puolen päivän yksityinen kierros Valkoisiin kyliin"
+      "en": "Half-Day Private Excursion from Ronda to White Villages",
+      "es": "Excursión Privada de Medio Día desde Ronda a los Pueblos Blancos",
+      "de": "Privater Halbtagesausflug von Ronda zu den Weißen Dörfern",
+      "fr": "Excursion privée d'une demi-journée de Ronda aux villages blancs",
+      "sv": "Halvdags privat utflykt från Ronda till de vita byarna",
+      "no": "Privat halvdagsutflukt fra Ronda til de hvite landsbyene",
+      "da": "Privat Halvdagsudflugt fra Ronda til De Hvide Landsbyer",
+      "fi": "Puolen päivän yksityinen retki Rondasta Valkoisiin kyliin"
     }
   },
   "viator:5562753P10": {
@@ -24517,16 +24517,159 @@
     }
   },
   "viator:57410P17": {
-    "h": "ee6ad298475d669c48119b2ab8bb2a18",
+    "h": "136954a8c859b7af3113df44e053e07a",
     "names": {
-      "en": "2-Day Morocco VIP Escape: Tangier & The Blue Pearl Chefchaouen",
-      "es": "Escapada VIP de 2 días a Marruecos: Tánger y la Perla Azul Chefchaouen",
-      "de": "2-tägiger Marokko-VIP-Kurztrip: Tanger & die Blaue Perle Chefchaouen",
-      "fr": "Évasion VIP de 2 jours au Maroc : Tanger et la Perle Bleue Chefchaouen",
-      "sv": "2-dagars Marocko VIP-flykt: Tangier & Den blå pärlan Chefchaouen",
-      "no": "2-dagers VIP-eskapade til Marokko: Tangier og Den blå perlen Chefchaouen",
-      "da": "2-dages Marokko VIP-eskapade: Tanger & Den Blå Perle Chefchaouen",
-      "fi": "2 päivän Morocco VIP-pakomatka: Tangier & Sininen helmi Chefchaouen"
+      "en": "2-Day Private Morocco Tour: Tangier & Chefchaouen",
+      "es": "Tour Privado de 2 Días por Marruecos: Tánger y Chefchaouen",
+      "de": "2-tägige private Marokko-Tour: Tanger & Chefchaouen",
+      "fr": "Circuit privé de 2 jours au Maroc : Tanger et Chefchaouen",
+      "sv": "2-dagars privat Marocko-resa: Tanger och Chefchaouen",
+      "no": "2-dagers privat Marokko-tur: Tangier og Chefchaouen",
+      "da": "2-Dages Privat Marokko-tur: Tangier & Chefchaouen",
+      "fi": "2 päivän yksityinen Marokko-kierros: Tangier & Chefchaouen"
+    }
+  },
+  "889292": {
+    "h": "8af8305b53a5952b19789ec7124434c9",
+    "names": {
+      "en": "AÉREO EXPERIENCE: Aerial Yoga and Sensory Relaxation in Marbella",
+      "es": "AÉREO EXPERIENCE: Yoga Aéreo y Relajación Sensorial en Marbella",
+      "de": "AÉREO EXPERIENCE: Aerial Yoga und sensorische Entspannung in Marbella",
+      "fr": "AÉREO EXPERIENCE : Yoga aérien et relaxation sensorielle à Marbella",
+      "sv": "AÉREO EXPERIENCE: Luftyoga och sensorisk avkoppling i Marbella",
+      "no": "AÉREO EXPERIENCE: Aerial yoga og sensorisk avslapning i Marbella",
+      "da": "AÉREO EXPERIENCE: Aerial Yoga og Sensorisk Afslapning i Marbella",
+      "fi": "AÉREO EXPERIENCE: Ilmajooga ja aistirentoutus Marbellassa"
+    }
+  },
+  "555601": {
+    "h": "0b0b7ef1c3ee8a4ca9f56f94b8bd2f7c",
+    "names": {
+      "en": "DAYPASS: Body & Mind in Harmony at La Zambra Resort 5*.",
+      "es": "DAYPASS: Cuerpo y Mente en Armonía en La Zambra Resort 5*.",
+      "de": "DAYPASS: Körper & Geist im Einklang im La Zambra Resort 5*.",
+      "fr": "DAYPASS : Corps et esprit en harmonie au La Zambra Resort 5*.",
+      "sv": "DAYPASS: Kropp och själ i harmoni på La Zambra Resort 5*.",
+      "no": "DAYPASS: Kropp og sinn i harmoni på La Zambra Resort 5*.",
+      "da": "DAYPASS: Krop & Sind i Harmoni på La Zambra Resort 5*.",
+      "fi": "DAYPASS: Keho & mieli harmoniassa La Zambra Resortissa 5*."
+    }
+  },
+  "549981": {
+    "h": "51b1a7e78df61c697e8345adc6610250",
+    "names": {
+      "en": "DAYPASS: Dive, Taste & Spa at La Zambra Resort 5*.",
+      "es": "DAYPASS: Buceo, Sabor y Spa en La Zambra Resort 5*.",
+      "de": "DAYPASS: Tauchen, Genießen & Spa im La Zambra Resort 5*.",
+      "fr": "DAYPASS : Plongée, dégustation et spa au La Zambra Resort 5*.",
+      "sv": "DAYPASS: Dyk, smak och spa på La Zambra Resort 5*.",
+      "no": "DAYPASS: Dykk, smak og spa på La Zambra Resort 5*.",
+      "da": "DAYPASS: Dyk, Smag & Spa på La Zambra Resort 5*.",
+      "fi": "DAYPASS: Sukellus, maut & spa La Zambra Resortissa 5*."
+    }
+  },
+  "548573": {
+    "h": "fdb3a3c30676b8434a65d81185f7e49a",
+    "names": {
+      "en": "DAYPASS: The Ritual of Wellness at La Zambra Resort 5*.",
+      "es": "DAYPASS: El Ritual del Bienestar en La Zambra Resort 5*.",
+      "de": "DAYPASS: Das Wellness-Ritual im La Zambra Resort 5*.",
+      "fr": "DAYPASS : Le rituel du bien-être au La Zambra Resort 5*.",
+      "sv": "DAYPASS: Välmåendets ritual på La Zambra Resort 5*.",
+      "no": "DAYPASS: Velværeritualet på La Zambra Resort 5*.",
+      "da": "DAYPASS: Velværets Ritual på La Zambra Resort 5*.",
+      "fi": "DAYPASS: Hyvinvoinnin rituaali La Zambra Resortissa 5*."
+    }
+  },
+  "890213": {
+    "h": "f0e44ae5ae465b014b6fc5cad8708882",
+    "names": {
+      "en": "El Monólogo de los 80s y 90s - Valentine's Day Special",
+      "es": "El Monólogo de los 80s y 90s - Especial San Valentín",
+      "de": "Der Monolog der 80er und 90er - Valentinstag Special",
+      "fr": "El Monólogo de los 80s y 90s - Spécial Saint-Valentin",
+      "sv": "El Monólogo de los 80s y 90s - Alla hjärtans dag-special",
+      "no": "El Monólogo de los 80s y 90s - Alle hjertens dag-spesial",
+      "da": "El Monólogo de los 80s y 90s - Valentinsdag Special",
+      "fi": "El Monólogo de los 80s y 90s - Ystävänpäivän erikoisnäytös"
+    }
+  },
+  "141079": {
+    "h": "a2e343df7190b60c935abbd54e3bbc56",
+    "names": {
+      "en": "Hammam Al Ándalus Málaga + Massage with essential oils",
+      "es": "Hammam Al Ándalus Málaga + Masaje con aceites esenciales",
+      "de": "Hammam Al Ándalus Málaga + Massage mit ätherischen Ölen",
+      "fr": "Hammam Al Ándalus Málaga + Massage aux huiles essentielles",
+      "sv": "Hammam Al Ándalus Málaga + massage med eteriska oljor",
+      "no": "Hammam Al Ándalus Málaga + massasje med eteriske oljer",
+      "da": "Hammam Al Ándalus Málaga + Massage med æteriske olier",
+      "fi": "Hammam Al Ándalus Málaga + hieronta eteerisillä öljyillä"
+    }
+  },
+  "584804": {
+    "h": "e7d73ce5536831d864f90632bdd04485",
+    "names": {
+      "en": "Spa Circuit at Mood Spa - La Zambra Resort 5*.",
+      "es": "Circuito Spa en Mood Spa - La Zambra Resort 5*.",
+      "de": "Spa-Circuit im Mood Spa - La Zambra Resort 5*.",
+      "fr": "Circuit spa au Mood Spa - La Zambra Resort 5*.",
+      "sv": "Spa-rundtur på Mood Spa - La Zambra Resort 5*.",
+      "no": "Spasirkel på Mood Spa - La Zambra Resort 5*.",
+      "da": "Spa-kredsløb på Mood Spa - La Zambra Resort 5*.",
+      "fi": "Spa-kierros Mood Spassa - La Zambra Resort 5*."
+    }
+  },
+  "548574": {
+    "h": "0ff0c4c9b3a0755156f48dea4ab1f0e0",
+    "names": {
+      "en": "DAYPASS: Alma & Tapas at La Zambra Resort 5*.",
+      "es": "DAYPASS: Alma y Tapas en La Zambra Resort 5*.",
+      "de": "DAYPASS: Alma & Tapas im La Zambra Resort 5*.",
+      "fr": "DAYPASS : Alma & Tapas au La Zambra Resort 5*.",
+      "sv": "DAYPASS: Alma & tapas på La Zambra Resort 5*.",
+      "no": "DAYPASS: Alma og tapas på La Zambra Resort 5*.",
+      "da": "DAYPASS: Alma & Tapas på La Zambra Resort 5*.",
+      "fi": "DAYPASS: Alma & tapas La Zambra Resortissa 5*."
+    }
+  },
+  "viator:25043P81": {
+    "h": "98401134e8ec86fe5e59c77463ddae35",
+    "names": {
+      "en": "Malaga Sunset Cruise and Restaurant Dinner",
+      "es": "Crucero al Atardecer en Málaga y Cena en Restaurante",
+      "de": "Malaga Sonnenuntergangsfahrt und Abendessen im Restaurant",
+      "fr": "Croisière au coucher du soleil à Malaga et dîner au restaurant",
+      "sv": "Malaga: Solnedgångskryssning och restaurangmiddag",
+      "no": "Solnedgangscruise i Malaga og restaurantmiddag",
+      "da": "Malaga Solnedgangssejlads og Middag på Restaurant",
+      "fi": "Malagan auringonlaskuristeily ja illallinen ravintolassa"
+    }
+  },
+  "viator:5711274P4": {
+    "h": "57fdade07fea6d396d6ba86ebd9432cb",
+    "names": {
+      "en": "Málaga Tour Centuries of Maritime History",
+      "es": "Tour por Málaga: Siglos de Historia Marítima",
+      "de": "Malaga-Tour: Jahrhunderte maritimer Geschichte",
+      "fr": "Circuit à Malaga : des siècles d'histoire maritime",
+      "sv": "Malaga-tur: Århundraden av maritim historia",
+      "no": "Malaga-tur: Århundrer med maritim historie",
+      "da": "Málaga-tur: Århundreders Maritim Historie",
+      "fi": "Málaga-kierros: vuosisatojen merihistoria"
+    }
+  },
+  "viator:189147P39": {
+    "h": "88b55c14c11d6e41dfa0b5d61f2b7c88",
+    "names": {
+      "en": "Design and Craft a Raffia Bag in Marbella",
+      "es": "Diseña y Crea un Bolso de Rafia en Marbella",
+      "de": "Gestaltung und Fertigung einer Raffia-Tasche in Marbella",
+      "fr": "Créez votre sac en raphia à Marbella",
+      "sv": "Designa och skapa en rafiaväska i Marbella",
+      "no": "Design og lag en raffiaveske i Marbella",
+      "da": "Design og Håndlav en Raffiataske i Marbella",
+      "fi": "Suunnittele ja valmista raffialaukku Marbellassa"
     }
   }
 }

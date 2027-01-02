@@ -1,13 +1,13 @@
-=== tours_debug Fri Jan  1 08:59:57 PM UTC 2027 ===
-srchash=c284223458ae46811559fe98d53ae7a1
+=== tours_debug Sat Jan  2 03:11:51 AM UTC 2027 ===
+srchash=3dcae2b1802424acbab9ac6344d81cdf
 --- rebuild procs ---
 none
 --- tours_rebuild.log (tail 80) ---
-HEAD is now at ba02109c4f Tours rebuild 2026-12-26T09:48:24Z [vps]
+HEAD is now at a40cdc1092 Tours rebuild 2027-01-02T02:06:47Z [vps]
 [tours] HOME_ONLY=1 -> rebuild home pages + Top 10 only (no scrape, no copy/i18n, no per-offering pages)
 [tours] area override: 'Off-Road Guided Quad Tour in Costa del Sol from Mijas' 'Marbella' -> 'Mijas'
 [tours] hotel_scores.json overlaid 100 live Booking.com scores (/app/runtime/Website/hotel_scores.json, generated 2026-09-04T05:38:47)
-[build] tours heroes auto-pulled Top 10 (malaga): Malaga Wine and Tapas Small Gr | Alcazaba Malaga Guided Tour | Malaga city tour: 2-Hour Monum | Taste of Malaga Tour : Tapas,  | From Malaga Caminito del Rey G | Benahavis Marbella Countryside | Natural Park Jeep Eco Tour fro | Nerja Free Kayaking Route No T | Estepona Boat Trip: Dolphin Se | Malaga Private Eco Tuk Tuk Exp
+[build] tours heroes auto-pulled Top 10 (malaga): Malaga Wine and Tapas Small Gr | Alcazaba Malaga Guided Tour | Malaga city tour: 2-Hour Monum | Taste of Malaga Tour : Tapas,  | From Malaga Caminito del Rey G | Benahavis Marbella Countryside | Natural Park Jeep Eco Tour fro | Nerja Free Kayaking Route No T | Malaga Private Eco Tuk Tuk Exp | Estepona Boat Trip: Dolphin Se
 [press] malaga: /press/ + 7 translated pages + assets emitted
 [paco] seasonal couple image -> winter
 [paco] loader media shipped: pp-costa.mp4
@@ -17,9 +17,9 @@ HEAD is now at ba02109c4f Tours rebuild 2026-12-26T09:48:24Z [vps]
 [guides] resized boardwalk-senda-litoral.jpg 1200x900 -> 1120x720
 [guides] resized butibamba-lomo-la-cala-de-mijas.jpg 4624x2084 -> 1120x720
 [bygo] gallery self-hosted images: 44 of 62
-[viator] wrote reviews for 794 products -> /_vdata/ (robots-blocked)
-Built 8 languages · 200 landing pages · 1409 tour pages · 28 guide pages · 2144 URLs in sitemap → /app/runtime/tours_repo
-Experiences: 1409 (featured: 10) · landings: ronda, marbella, benalmadena, fuengirola, torremolinos, malaga-tours, day-trips-from-malaga, walking-tours-malaga, city-tours-malaga, malaga-museums, boat-trips-costa-del-sol, experiences-malaga, family-attractions-malaga, immersive-shows-malaga, food-drink-malaga, games-mystery-malaga, cinema-malaga, sports-adventure-malaga, wellness-spa-malaga, workshops-malaga, water-sports-malaga, transportation-malaga, musicals-theatre-malaga, nerja-tours, flamenco-shows-malaga
-To github.com:dvanreid-create/malagatoursandmore.git
-   ba02109c4f..1843fc96be  main -> main
+[viator] wrote reviews for 799 products -> /_vdata/ (robots-blocked)
+Built 8 languages · 192 landing pages · 1414 tour pages · 28 guide pages · 2152 URLs in sitemap → /app/runtime/tours_repo
+Experiences: 1414 (featured: 10) · landings: ronda, marbella, benalmadena, fuengirola, torremolinos, malaga-tours, day-trips-from-malaga, walking-tours-malaga, city-tours-malaga, malaga-museums, boat-trips-costa-del-sol, experiences-malaga, family-attractions-malaga, immersive-shows-malaga, food-drink-malaga, games-mystery-malaga, sports-adventure-malaga, wellness-spa-malaga, workshops-malaga, water-sports-malaga, transportation-malaga, musicals-theatre-malaga, nerja-tours, flamenco-shows-malaga
+[tours] no changes to publish
+Everything up-to-date
 [tours] push complete -> Netlify deploys any new commit (~1-2 min)
